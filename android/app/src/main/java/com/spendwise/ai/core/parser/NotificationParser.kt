@@ -60,6 +60,10 @@ object NotificationParser {
     private val AMT_STR = """(?:\brs\.?|\binr\b|₹)\s*"""
     private val NUM_STR = """([0-9]{1,3}(?:,[0-9]{2,3})+|[0-9]+)(?:\.([0-9]{1,2}))?"""
     private val AMOUNT_PATTERN = Pattern.compile(AMT_STR + NUM_STR, Pattern.CASE_INSENSITIVE)
+    private val CONTEXT_AMOUNT_PATTERN = Pattern.compile(
+        """\b(?:debited|credited|paid|sent|spent)\s+(?:by|for|of)?\s*([0-9]{1,3}(?:,[0-9]{2,3})+|[0-9]+)(?:\.([0-9]{1,2}))?\b""",
+        Pattern.CASE_INSENSITIVE
+    )
 
     private val BALANCE_PATTERN = Pattern.compile(
         """\b(?:avl\.?\s*|available\s*|ledger\s*|closing\s*|total\s*)?(?:bal(?:ance)?)\b\.?\s*(?:is|of|:|-)?\s*(?:rs\.?\s*|inr\s*|₹\s*)?[0-9][0-9,]*(?:\.[0-9]+)?""",
@@ -96,25 +100,27 @@ object NotificationParser {
     )
 
     private val TXN_ANCHOR = Pattern.compile(
-        """\b(debited|credited|(?:paid|sent|spent)\s+(?:(?:rs\.?|inr|₹)\s*[0-9,.]+\s+)?(?:to|at))\b""",
+        """\b(debited|credited|transferred|withdrawn|(?:paid|sent|spent)\s+(?:(?:rs\.?|inr|₹)\s*[0-9,.]+(?:\s+|$)|[A-Za-z0-9 &'.]{2,30}\s+(?:rs\.?|inr|₹)|(?:[A-Za-z0-9 &'.]{0,30}\s+)?(?:to|at|via)\b))\b""",
         Pattern.CASE_INSENSITIVE
     )
 
     private val REFUND_PATTERN = Pattern.compile("""\brefund(?:ed)?\b""", Pattern.CASE_INSENSITIVE)
     private val REVERSAL_PATTERN = Pattern.compile("""\brevers(?:ed|al)\b""", Pattern.CASE_INSENSITIVE)
-    private val DEBITED_PATTERN = Pattern.compile("""\bdebited\b""", Pattern.CASE_INSENSITIVE)
-    private val STRONG_DEBIT = Pattern.compile("""\b(paid|sent|spent|purchase[d]?|withdrawn|deducted|charged|transferred\s+to)\b""", Pattern.CASE_INSENSITIVE)
+    private val DEBITED_PATTERN = Pattern.compile("""\b(?:debited|debit\s+of)\b""", Pattern.CASE_INSENSITIVE)
+    private val STRONG_DEBIT = Pattern.compile("""\b(paid|sent|spent|purchase[d]?|withdrawn|deducted|charged|transferred(?:\s+to)?|trf\s+to|payment\s+(?:of|to)|money\s+transfer)\b""", Pattern.CASE_INSENSITIVE)
     private val STRONG_CREDIT = Pattern.compile("""\b(credited|received|deposited)\b""", Pattern.CASE_INSENSITIVE)
+    private val CREDITED_TO_BENEFICIARY = Pattern.compile("""\bcredited\s+to\s+(?:vpa\s+|a/c|acct|account|beneficiary|[A-Za-z0-9@._-]+)""", Pattern.CASE_INSENSITIVE)
 
-    private val TERM = """(?=\s+(?:on|via|using|from|through|ref|upi|utr|txn|transaction|vpa|a/c|acct|avl|with|for|at|is|has|was|dated|towards)\b|[.,;(]|\s*$)"""
+    private val TERM = """(?=\s+(?:on|via|using|from|through|ref|refno|upi|utr|txn|transaction|vpa|a/c|acct|avl|with|for|at|is|has|was|dated|towards|successful|completed)\b|[.,;(]|\s*$)"""
     private val M_NAME = """(?<m>[A-Za-z0-9@&'*\-_/ ]{2,60}?)"""
     private val AMT_OPT = """(?:(?:rs\.?|inr|₹)\s*[0-9,]+(?:\.[0-9]+)?\s+)?"""
 
     private val MERCH_DEBIT = listOf(
-        Pattern.compile("""\b(?:paid|sent|transferred|payment)\s+""" + AMT_OPT + """to\s+(?:vpa\s+)?""" + M_NAME + TERM, Pattern.CASE_INSENSITIVE),
+        Pattern.compile("""\b(?:paid|sent|transferred|trf|payment)\s+""" + AMT_OPT + """to\s+(?:vpa\s+)?""" + M_NAME + TERM, Pattern.CASE_INSENSITIVE),
+        Pattern.compile("""\b(?:paid|sent)\s+(?<m>[A-Za-z][A-Za-z0-9 &'.]{1,40}?)\s+(?:rs\.?|inr|₹)\s*[0-9,]""", Pattern.CASE_INSENSITIVE),
         Pattern.compile("""\b(?:spent|purchase[d]?|transaction|txn)\b.*?\bat\s+""" + M_NAME + TERM, Pattern.CASE_INSENSITIVE),
         Pattern.compile("""\bcredited\s+to\s+(?:vpa\s+)?""" + M_NAME + TERM, Pattern.CASE_INSENSITIVE),
-        Pattern.compile("""\bdebited\b.*?\bto\s+(?:vpa\s+)?""" + M_NAME + TERM, Pattern.CASE_INSENSITIVE)
+        Pattern.compile("""\bdebited\b.*?\b(?:to|trf\s+to)\s+(?:vpa\s+)?""" + M_NAME + TERM, Pattern.CASE_INSENSITIVE)
     )
 
     private val MERCH_CREDIT = listOf(
@@ -202,7 +208,8 @@ object NotificationParser {
         if (DEBITED_PATTERN.matcher(text).find()) return "debit"
 
         val d = STRONG_DEBIT.matcher(text).find()
-        val c = STRONG_CREDIT.matcher(text).find()
+        val hasReceived = Pattern.compile("""\b(?:received|deposited)\b""", Pattern.CASE_INSENSITIVE).matcher(text).find()
+        val c = STRONG_CREDIT.matcher(text).find() && !(d && !hasReceived && CREDITED_TO_BENEFICIARY.matcher(text).find())
 
         return when {
             d && c -> "ambiguous"
@@ -253,9 +260,22 @@ object NotificationParser {
             val frac = amountMatcher.group(2)
             val amtStr = if (!frac.isNullOrEmpty()) "$whole.$frac" else whole
             try {
-                values.add(BigDecimal(amtStr))
+                values.add(BigDecimal(amtStr).setScale(2, RoundingMode.HALF_UP))
             } catch (_: Exception) {
                 return NotificationParseResult(ParseReason.INVALID_AMOUNT)
+            }
+        }
+        if (values.isEmpty()) {
+            val ctxMatcher = CONTEXT_AMOUNT_PATTERN.matcher(stripped)
+            while (ctxMatcher.find()) {
+                val whole = ctxMatcher.group(1)?.replace(",", "") ?: ""
+                val frac = ctxMatcher.group(2)
+                val amtStr = if (!frac.isNullOrEmpty()) "$whole.$frac" else whole
+                try {
+                    values.add(BigDecimal(amtStr).setScale(2, RoundingMode.HALF_UP))
+                } catch (_: Exception) {
+                    return NotificationParseResult(ParseReason.INVALID_AMOUNT)
+                }
             }
         }
 

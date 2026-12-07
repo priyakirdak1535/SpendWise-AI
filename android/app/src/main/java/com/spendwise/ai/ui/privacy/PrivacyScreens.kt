@@ -34,9 +34,11 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.spendwise.ai.domain.Consents
 import com.spendwise.ai.domain.MonitoringState
 import com.spendwise.ai.domain.SecurityStatus
+import com.spendwise.ai.service.ListenerDiagnostics
 import com.spendwise.ai.ui.UiState
 import com.spendwise.ai.ui.components.NoticeBanner
 import com.spendwise.ai.ui.components.PrivacyShieldIllustration
@@ -63,6 +65,7 @@ fun PrivacyScreen(s: UiState, a: PrivacyActions, modifier: Modifier = Modifier) 
     var confirmClear by remember { mutableStateOf(false) }
     var confirmDelete by remember { mutableStateOf(false) }
     val mon = s.monitoring
+    val diag by ListenerDiagnostics.state.collectAsStateWithLifecycle()
 
     LazyColumn(modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         if (s.isDemoBuild) item {
@@ -109,6 +112,11 @@ fun PrivacyScreen(s: UiState, a: PrivacyActions, modifier: Modifier = Modifier) 
                         "When you turn this off, new notifications are no longer processed. Transactions already saved stay until you clear them below.",
                         style = MaterialTheme.typography.bodySmall,
                         color = SW.Muted,
+                    )
+                    Text(
+                        "Service status: ${if (diag.bound) "Connected" else "Waiting for OS bind"} · ${diag.lastEventSummary}",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = if (diag.bound) SW.Emerald else SW.Muted,
                     )
                 }
             }

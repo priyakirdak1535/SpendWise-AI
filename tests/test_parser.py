@@ -168,6 +168,36 @@ class ParserTests(unittest.TestCase):
         if r.ok and r.txn.merchant:
             self.assertLessEqual(len(r.txn.merchant), 40)
 
+    def test_sbi_sms_debited_by_without_rs_and_trf_to(self):
+        sms = "Dear UPI user A/c X1234 debited by 100.0 on date 07Dec26 trf to RAHUL SHARMA Refno 634123456789"
+        r = P(sms, pkg="com.google.android.apps.messaging", title="AD-SBIBNK")
+        self.assertTrue(r.ok)
+        self.assertEqual(r.txn.amount, Dm("100.00"))
+        self.assertEqual(r.txn.kind, "debit")
+        self.assertEqual(r.txn.merchant, "RAHUL SHARMA")
+        self.assertIsNotNone(r.txn.ref_hash)
+
+    def test_gpay_friend_payment_without_to_before_name(self):
+        r = P("Paid Rahul Verma ₹250.00", pkg=GPAY, title="Google Pay")
+        self.assertTrue(r.ok)
+        self.assertEqual(r.txn.amount, Dm("250.00"))
+        self.assertEqual(r.txn.kind, "debit")
+        self.assertEqual(r.txn.merchant, "Rahul Verma")
+
+    def test_paid_and_credited_to_vpa_is_debit(self):
+        r = P("Paid Rs 300.00 and credited to VPA friend@okaxis. Ref 998877665544")
+        self.assertTrue(r.ok)
+        self.assertEqual(r.txn.kind, "debit")
+        self.assertEqual(r.txn.merchant, "friend")
+
+    def test_personal_sms_in_messages_app_ignored(self):
+        r = P("Hey bro I will reach in 10 mins", pkg="com.google.android.apps.messaging", title="Amit")
+        self.assertFalse(r.ok)
+
+    def test_otp_sms_in_messages_app_rejected_sensitive(self):
+        r = P("Your OTP for payment of Rs 500 is 482913", pkg="com.google.android.apps.messaging", title="VM-HDFCBK")
+        self.assertEqual(r.reason, Reason.SENSITIVE)
+
 
 if __name__ == "__main__":
     unittest.main()

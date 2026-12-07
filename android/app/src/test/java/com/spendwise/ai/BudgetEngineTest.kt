@@ -93,6 +93,13 @@ class BudgetEngineTest {
         assertEquals(bd("30000"), s.availableBudget)
     }
 
+    @Test fun rolloverWithoutPreviousMonthHistoryDoesNotAddPhantomBudget() {
+        val p = profile.copy(method = BudgetMethod.ROLLOVER)
+        val s = BudgetEngine.compute(p, emptyList(), LocalDate.of(2025, 6, 1))
+        assertEquals(bd("25000"), s.availableBudget)
+        assertEquals(bd("0"), s.rollover)
+    }
+
     @Test fun labelsNeverClaimBankBalance() {
         val all = listOf(BudgetLabels.AVAILABLE, BudgetLabels.REMAINING, BudgetLabels.DAILY).joinToString(" ").lowercase()
         assertFalse(all.contains("bank balance"))

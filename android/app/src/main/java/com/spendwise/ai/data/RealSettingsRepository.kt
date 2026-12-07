@@ -85,12 +85,12 @@ class RealSettingsRepository(
         val incomeStr = prefs.getString(KEY_INCOME, "60000.00") ?: "60000.00"
         val fixedStr = prefs.getString(KEY_FIXED, "25000.00") ?: "25000.00"
         val savingsStr = prefs.getString(KEY_SAVINGS, "10000.00") ?: "10000.00"
-        val methodStr = prefs.getString(KEY_METHOD, BudgetMethod.ROLLOVER.name) ?: BudgetMethod.ROLLOVER.name
+        val methodStr = prefs.getString(KEY_METHOD, BudgetMethod.FIXED.name) ?: BudgetMethod.FIXED.name
 
         val method = try {
             BudgetMethod.valueOf(methodStr)
         } catch (_: Exception) {
-            BudgetMethod.ROLLOVER
+            BudgetMethod.FIXED
         }
 
         return BudgetProfile(

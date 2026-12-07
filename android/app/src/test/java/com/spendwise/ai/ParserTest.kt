@@ -266,5 +266,45 @@ class ParserTest {
             assertTrue(r.txn!!.merchant!!.length <= 40)
         }
     }
+
+    @Test
+    fun test_sbi_sms_debited_by_without_rs_and_trf_to() {
+        val sms = "Dear UPI user A/c X1234 debited by 100.0 on date 07Dec26 trf to RAHUL SHARMA Refno 634123456789"
+        val r = p(sms, pkg = "com.google.android.apps.messaging", title = "AD-SBIBNK")
+        assertTrue(r.ok)
+        assertEquals(BigDecimal("100.00"), r.txn!!.amount)
+        assertEquals("debit", r.txn!!.kind)
+        assertEquals("RAHUL SHARMA", r.txn!!.merchant)
+        assertNotNull(r.txn!!.refHash)
+    }
+
+    @Test
+    fun test_gpay_friend_payment_without_to_before_name() {
+        val r = p("Paid Rahul Verma ₹250.00", pkg = GPAY, title = "Google Pay")
+        assertTrue(r.ok)
+        assertEquals(BigDecimal("250.00"), r.txn!!.amount)
+        assertEquals("debit", r.txn!!.kind)
+        assertEquals("Rahul Verma", r.txn!!.merchant)
+    }
+
+    @Test
+    fun test_paid_and_credited_to_vpa_is_debit() {
+        val r = p("Paid Rs 300.00 and credited to VPA friend@okaxis. Ref 998877665544")
+        assertTrue(r.ok)
+        assertEquals("debit", r.txn!!.kind)
+        assertEquals("friend", r.txn!!.merchant)
+    }
+
+    @Test
+    fun test_personal_sms_in_messages_app_is_ignored() {
+        val r = p("Hey bro I will reach in 10 mins", pkg = "com.google.android.apps.messaging", title = "Amit")
+        assertFalse(r.ok)
+    }
+
+    @Test
+    fun test_otp_sms_in_messages_app_is_rejected_as_sensitive() {
+        val r = p("Your OTP for payment of Rs 500 is 482913", pkg = "com.google.android.apps.messaging", title = "VM-HDFCBK")
+        assertEquals(ParseReason.SENSITIVE, r.reason)
+    }
 }
 

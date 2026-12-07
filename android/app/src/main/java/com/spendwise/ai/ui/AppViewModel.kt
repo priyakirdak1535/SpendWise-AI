@@ -17,6 +17,7 @@ import com.spendwise.ai.domain.MonitoringState
 import com.spendwise.ai.domain.Origin
 import com.spendwise.ai.domain.SecurityStatus
 import com.spendwise.ai.domain.Txn
+import com.spendwise.ai.service.ListenerDiagnostics
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -110,10 +111,14 @@ class AppViewModel(private val c: AppContainer, private val clock: () -> LocalDa
         refreshPermission()
     }
 
-    fun disableMonitoring() = viewModelScope.launch { c.settings.setMonitoringEnabled(false) }
+    fun disableMonitoring() = viewModelScope.launch {
+        ListenerDiagnostics.clear()
+        c.settings.setMonitoringEnabled(false)
+    }
     fun clearTransactions() = viewModelScope.launch { c.transactions.clearAll() }
 
     fun deleteEverything() = viewModelScope.launch {
+        ListenerDiagnostics.clear()
         c.transactions.clearAll()
         c.settings.deleteEverything()
         _chat.value = _chat.value.take(1)

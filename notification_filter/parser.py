@@ -24,15 +24,33 @@ from enum import Enum
 from typing import Optional
 
 SUPPORTED_PACKAGES = {
+    # UPI & Payment Apps
     "com.google.android.apps.nbu.paisa.user": "Google Pay",
     "com.phonepe.app": "PhonePe",
     "net.one97.paytm": "Paytm",
     "in.org.npci.upiapp": "BHIM",
     "com.dreamplug.androidapp": "CRED",
+    "in.amazon.mShop.android.shopping": "Amazon Pay",
+    "money.super.payments": "super.money",
+    "com.naviapp": "Navi",
+    "com.fampay.in": "FamPay",
+    # Major Indian Bank Apps
     "com.snapwork.hdfc": "HDFC Bank",
     "com.sbi.lotusintouch": "SBI YONO",
     "com.csam.icici.bank.imobile": "ICICI iMobile",
     "com.axis.mobile": "Axis Mobile",
+    "com.msf.kbank.mobile": "Kotak Bank",
+    "com.bankofbaroda.mconnect": "Bank of Baroda",
+    "com.idfcfirstbank.optimus": "IDFC First Bank",
+    "com.canarabank.mobility": "Canara ai1",
+    "com.Version1": "PNB One",
+    # System SMS / Messages Apps
+    "com.google.android.apps.messaging": "Messages (Google)",
+    "com.samsung.android.messaging": "Messages (Samsung)",
+    "com.android.mms": "Messages",
+    "com.android.messaging": "Messaging",
+    "com.oneplus.mms": "Messages (OnePlus)",
+    "com.oplus.mms": "Messages (ColorOS)",
 }
 
 MIN_AMOUNT = Decimal("0.01")
@@ -83,6 +101,10 @@ class ParseResult:
 _AMT = r"(?:\brs\.?|\binr\b|₹)\s*"
 _NUM = r"([0-9]{1,3}(?:,[0-9]{2,3})+|[0-9]+)(?:\.([0-9]{1,2}))?"
 _AMOUNT_RE = re.compile(_AMT + _NUM, re.I)
+_CONTEXT_AMOUNT_RE = re.compile(
+    r"\b(?:debited|credited|paid|sent|spent)\s+(?:by|for|of)?\s*([0-9]{1,3}(?:,[0-9]{2,3})+|[0-9]+)(?:\.([0-9]{1,2}))?\b",
+    re.I,
+)
 _BALANCE_RE = re.compile(
     r"\b(?:avl\.?\s*|available\s*|ledger\s*|closing\s*|total\s*)?(?:bal(?:ance)?)\b\.?\s*(?:is|of|:|-)?\s*"
     r"(?:rs\.?\s*|inr\s*|₹\s*)?[0-9][0-9,]*(?:\.[0-9]+)?", re.I)
@@ -106,23 +128,28 @@ _PROMO = re.compile(r"\b(offer|win|coupon|voucher|use\s+code|apply\s+code|flat\s
                     r"http|www\.|download|limited\s+time)\b", re.I)
 
 # a promo-looking message is only accepted if it also contains a concrete transaction phrase
-_TXN_ANCHOR = re.compile(r"\b(debited|credited|(?:paid|sent|spent)\s+(?:(?:rs\.?|inr|₹)\s*[0-9,.]+\s+)?(?:to|at))\b", re.I)
+_TXN_ANCHOR = re.compile(
+    r"\b(debited|credited|transferred|withdrawn|(?:paid|sent|spent)\s+(?:(?:rs\.?|inr|₹)\s*[0-9,.]+(?:\s+|$)|[A-Za-z0-9 &'.]{2,30}\s+(?:rs\.?|inr|₹)|(?:[A-Za-z0-9 &'.]{0,30}\s+)?(?:to|at|via)\b))\b",
+    re.I,
+)
 
 _REFUND = re.compile(r"\brefund(?:ed)?\b", re.I)
 _REVERSAL = re.compile(r"\brevers(?:ed|al)\b", re.I)
-_DEBITED = re.compile(r"\bdebited\b", re.I)
-_STRONG_DEBIT = re.compile(r"\b(paid|sent|spent|purchase[d]?|withdrawn|deducted|charged|transferred\s+to)\b", re.I)
+_DEBITED = re.compile(r"\b(?:debited|debit\s+of)\b", re.I)
+_STRONG_DEBIT = re.compile(r"\b(paid|sent|spent|purchase[d]?|withdrawn|deducted|charged|transferred(?:\s+to)?|trf\s+to|payment\s+(?:of|to)|money\s+transfer)\b", re.I)
 _STRONG_CREDIT = re.compile(r"\b(credited|received|deposited)\b", re.I)
+_CREDITED_TO_BENEFICIARY = re.compile(r"\bcredited\s+to\s+(?:vpa\s+|a/c|acct|account|beneficiary|[A-Za-z0-9@._-]+)", re.I)
 
-_TERM = (r"(?=\s+(?:on|via|using|from|through|ref|upi|utr|txn|transaction|vpa|a/c|acct|avl|with|for|at|"
-         r"is|has|was|dated|towards)\b|[.,;(]|\s*$)")
+_TERM = (r"(?=\s+(?:on|via|using|from|through|ref|refno|upi|utr|txn|transaction|vpa|a/c|acct|avl|with|for|at|"
+         r"is|has|was|dated|towards|successful|completed)\b|[.,;(]|\s*$)")
 _M = r"(?P<m>[A-Za-z0-9@&'*\-_/ ]{2,60}?)"
 _AMT_OPT = r"(?:(?:rs\.?|inr|₹)\s*[0-9,]+(?:\.[0-9]+)?\s+)?"
 _MERCH_DEBIT = [
-    re.compile(r"\b(?:paid|sent|transferred|payment)\s+" + _AMT_OPT + r"to\s+(?:vpa\s+)?" + _M + _TERM, re.I),
+    re.compile(r"\b(?:paid|sent|transferred|trf|payment)\s+" + _AMT_OPT + r"to\s+(?:vpa\s+)?" + _M + _TERM, re.I),
+    re.compile(r"\b(?:paid|sent)\s+(?P<m>[A-Za-z][A-Za-z0-9 &'.]{1,40}?)\s+(?:rs\.?|inr|₹)\s*[0-9,]", re.I),
     re.compile(r"\b(?:spent|purchase[d]?|transaction|txn)\b.*?\bat\s+" + _M + _TERM, re.I),
     re.compile(r"\bcredited\s+to\s+(?:vpa\s+)?" + _M + _TERM, re.I),
-    re.compile(r"\bdebited\b.*?\bto\s+(?:vpa\s+)?" + _M + _TERM, re.I),
+    re.compile(r"\bdebited\b.*?\b(?:to|trf\s+to)\s+(?:vpa\s+)?" + _M + _TERM, re.I),
 ]
 _MERCH_CREDIT = [
     re.compile(r"\b(?:from|by)\s+(?:vpa\s+)?" + _M + _TERM, re.I),
@@ -183,7 +210,9 @@ def _decide_kind(text: str) -> Optional[str]:
         return "reversal"
     if _DEBITED.search(text):
         return "debit"
-    d, c = bool(_STRONG_DEBIT.search(text)), bool(_STRONG_CREDIT.search(text))
+    d = bool(_STRONG_DEBIT.search(text))
+    has_received = bool(re.search(r"\b(?:received|deposited)\b", text, re.I))
+    c = bool(_STRONG_CREDIT.search(text)) and not (d and not has_received and _CREDITED_TO_BENEFICIARY.search(text))
     if d and c:
         return "ambiguous"
     if d:
@@ -216,11 +245,13 @@ def parse_notification(package: str, title: Optional[str], text: Optional[str],
     stripped = _LIMIT_RE.sub(" ", _BALANCE_RE.sub(" ", body))
     matches = _AMOUNT_RE.findall(stripped)
     if not matches:
+        matches = _CONTEXT_AMOUNT_RE.findall(stripped)
+    if not matches:
         return ParseResult(Reason.NO_AMOUNT)
     values = set()
     for whole, frac in matches:
         try:
-            values.add(Decimal(whole.replace(",", "") + ("." + frac if frac else "")))
+            values.add(Decimal(whole.replace(",", "") + ("." + frac if frac else "")).quantize(Decimal("0.01")))
         except InvalidOperation:
             return ParseResult(Reason.INVALID_AMOUNT)
     if len(values) > 1:

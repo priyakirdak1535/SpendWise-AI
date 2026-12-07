@@ -13,10 +13,19 @@ android {
         applicationId = "com.spendwise.ai"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.1.0-ui"
+        versionCode = 3
+        versionName = "0.2.1"
+    }
+    signingConfigs {
+        getByName("debug") {
+            enableV1Signing = true
+            enableV2Signing = true
+        }
     }
     buildTypes {
+        getByName("debug") {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true

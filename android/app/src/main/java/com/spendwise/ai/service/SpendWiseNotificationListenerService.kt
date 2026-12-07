@@ -2,12 +2,12 @@ package com.spendwise.ai.service
 
 import android.app.Notification
 import android.content.ComponentName
-import android.content.pm.PackageManager
 import android.os.Build
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification
 import com.spendwise.ai.SpendWiseApplication
 import com.spendwise.ai.core.parser.NotificationPipeline
+import com.spendwise.ai.core.parser.PipelineStatus
 import com.spendwise.ai.core.parser.SupportedPackages
 import com.spendwise.ai.data.RealAppContainer
 import com.spendwise.ai.data.RealTransactionRepository
@@ -15,8 +15,43 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import java.time.LocalTime
+import java.time.format.DateTimeFormatter
+
+/**
+ * In-memory, zero-retention listener diagnostics: stores ONLY listener binding state,
+ * package display label, PipelineStatus/ParseReason code, and time. Never holds raw text,
+ * merchant names, or amounts, and is never persisted to disk.
+ */
+data class ListenerDiagSnapshot(
+    val bound: Boolean = false,
+    val lastEventSummary: String = "No payment notification received in this session yet"
+)
+
+object ListenerDiagnostics {
+    private val _state = MutableStateFlow(ListenerDiagSnapshot())
+    val state: StateFlow<ListenerDiagSnapshot> = _state.asStateFlow()
+    private val fmt = DateTimeFormatter.ofPattern("HH:mm:ss")
+
+    fun setBound(bound: Boolean) {
+        _state.value = _state.value.copy(bound = bound)
+    }
+
+    fun record(appLabel: String, status: PipelineStatus, reasonCode: String) {
+        val ts = LocalTime.now().format(fmt)
+        val detail = if (status == PipelineStatus.SAVED) "Recorded ($ts)" else "${status.name} [$reasonCode] ($ts)"
+        _state.value = _state.value.copy(lastEventSummary = "$appLabel: $detail")
+    }
+
+    fun clear() {
+        _state.value = _state.value.copy(lastEventSummary = "Cleared")
+    }
+}
 
 /**
  * Android NotificationListenerService for local expense detection.
@@ -47,16 +82,18 @@ class SpendWiseNotificationListenerService : NotificationListenerService() {
 
     override fun onDestroy() {
         super.onDestroy()
+        ListenerDiagnostics.setBound(false)
         serviceScope.cancel()
     }
 
     override fun onListenerConnected() {
         super.onListenerConnected()
-        // Connected to notification subsystem
+        ListenerDiagnostics.setBound(true)
     }
 
     override fun onListenerDisconnected() {
         super.onListenerDisconnected()
+        ListenerDiagnostics.setBound(false)
         // Try to request rebind on Android 7.0+
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
             requestRebind(ComponentName(this, SpendWiseNotificationListenerService::class.java))
@@ -100,19 +137,25 @@ class SpendWiseNotificationListenerService : NotificationListenerService() {
                 val title = extras.getCharSequence(Notification.EXTRA_TITLE)?.toString()?.trim()
                 val bigText = extras.getCharSequence(Notification.EXTRA_BIG_TEXT)?.toString()?.trim()
                 val shortText = extras.getCharSequence(Notification.EXTRA_TEXT)?.toString()?.trim()
+                val subText = extras.getCharSequence(Notification.EXTRA_SUB_TEXT)?.toString()?.trim()
                 val linesText = extras.getCharSequenceArray(Notification.EXTRA_TEXT_LINES)
                     ?.mapNotNull { it?.toString()?.trim()?.takeIf { s -> s.isNotEmpty() } }
                     ?.joinToString(" ")
                     ?.trim()
 
-                // Prefer BigTextStyle expanded content when present so truncated summaries do not drop amounts/refs
-                val text = listOfNotNull(bigText, shortText, linesText)
-                    .firstOrNull { it.isNotEmpty() }
+                // Combine unique non-empty parts so BigText never masks shortText or subText
+                val parts = mutableListOf<String>()
+                for (candidate in listOfNotNull(bigText, shortText, linesText, subText)) {
+                    if (candidate.isNotEmpty() && parts.none { it.contains(candidate, ignoreCase = true) }) {
+                        parts.add(candidate)
+                    }
+                }
+                val text = parts.joinToString(" ").ifEmpty { null }
 
                 val postTime = sbn.postTime
 
                 // STEP 4: Process through secure pipeline (dedupes, sanitizes, categorizes)
-                currentPipeline.processNotification(
+                val result = currentPipeline.processNotification(
                     monitoringEnabled = true,
                     consentGiven = true,
                     packageId = pkg,
@@ -120,6 +163,11 @@ class SpendWiseNotificationListenerService : NotificationListenerService() {
                     text = text,
                     postTimeMs = postTime,
                     nowMs = System.currentTimeMillis()
+                )
+                ListenerDiagnostics.record(
+                    appLabel = SupportedPackages.getAppName(pkg) ?: pkg,
+                    status = result.status,
+                    reasonCode = result.reason.code
                 )
             } catch (_: Exception) {
                 // Never log notification content or crash listener coroutine on transient DB/constraint errors

@@ -88,9 +88,14 @@ object BudgetEngine {
         return if (diff.signum() < 0 && !carryOverspend) ZERO else m(diff)
     }
 
-    /** Unspent (+) or overspent (-) amount for the month before [today]'s month, using the same profile. */
-    fun previousMonthUnspent(profile: BudgetProfile, txns: List<Txn>, today: LocalDate, origins: Set<Origin>): BigDecimal {
+    /** Unspent (+) or overspent (-) amount for the month before [today]'s month, or null when no prior-month history exists. */
+    fun previousMonthUnspent(profile: BudgetProfile, txns: List<Txn>, today: LocalDate, origins: Set<Origin>): BigDecimal? {
         val prev = YearMonth.from(today).minusMonths(1)
+        val hasPrevData = txns.any {
+            val d = it.at.toLocalDate()
+            it.origin in origins && !d.isBefore(prev.atDay(1)) && !d.isAfter(prev.atEndOfMonth())
+        }
+        if (!hasPrevData) return null
         val spent = totalSpending(txns, prev.atDay(1), prev.atEndOfMonth(), origins)
         val avail = availableMonthlyBudget(profile.monthlyIncome, profile.fixedExpenses, profile.savingsTarget)
         return rolloverAmount(avail, spent)
