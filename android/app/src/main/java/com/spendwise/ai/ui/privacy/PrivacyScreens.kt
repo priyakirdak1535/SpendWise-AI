@@ -99,6 +99,11 @@ fun PrivacyScreen(s: UiState, a: PrivacyActions, modifier: Modifier = Modifier) 
                         OutlinedButton(onClick = a.openAndroidSettings, shape = RoundedCornerShape(14.dp)) {
                             Text("Open Android notification access", color = SW.Emerald)
                         }
+                        Text(
+                            "Android 13+: If SpendWise AI is greyed out as a 'Restricted setting', open phone Settings > Apps > SpendWise AI > 3-dots menu > Allow restricted settings first.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = SW.Amber,
+                        )
                     }
                     Text(
                         "When you turn this off, new notifications are no longer processed. Transactions already saved stay until you clear them below.",

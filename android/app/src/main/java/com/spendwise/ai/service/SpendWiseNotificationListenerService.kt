@@ -74,36 +74,56 @@ class SpendWiseNotificationListenerService : NotificationListenerService() {
         }
 
         val app = application as? SpendWiseApplication ?: return
-        val currentPipeline = pipeline ?: return
+        val currentPipeline = pipeline ?: run {
+            val realRepo = (app.container as? RealAppContainer)?.transactions as? RealTransactionRepository
+            realRepo?.let { NotificationPipeline(it).also { p -> pipeline = p } }
+        } ?: return
 
         serviceScope.launch {
-            // STEP 2: Strict consent and monitoring switch checks
-            val settings = app.container.settings
-            val isEnabled = settings.monitoringEnabled.first()
-            val isConsentAck = settings.monitoringConsentAcknowledged.first()
+            try {
+                // STEP 2: Strict consent and monitoring switch checks
+                val settings = app.container.settings
+                val isEnabled = settings.monitoringEnabled.first()
+                val isConsentAck = settings.monitoringConsentAcknowledged.first()
 
-            if (!isEnabled || !isConsentAck) {
-                return@launch
+                if (!isEnabled || !isConsentAck) {
+                    return@launch
+                }
+
+                // STEP 3: Read extras only after package is allowed and consent confirmed
+                val notification = sbn.notification ?: return@launch
+                if ((notification.flags and Notification.FLAG_GROUP_SUMMARY) != 0) {
+                    return@launch
+                }
+                val extras = notification.extras ?: return@launch
+
+                val title = extras.getCharSequence(Notification.EXTRA_TITLE)?.toString()?.trim()
+                val bigText = extras.getCharSequence(Notification.EXTRA_BIG_TEXT)?.toString()?.trim()
+                val shortText = extras.getCharSequence(Notification.EXTRA_TEXT)?.toString()?.trim()
+                val linesText = extras.getCharSequenceArray(Notification.EXTRA_TEXT_LINES)
+                    ?.mapNotNull { it?.toString()?.trim()?.takeIf { s -> s.isNotEmpty() } }
+                    ?.joinToString(" ")
+                    ?.trim()
+
+                // Prefer BigTextStyle expanded content when present so truncated summaries do not drop amounts/refs
+                val text = listOfNotNull(bigText, shortText, linesText)
+                    .firstOrNull { it.isNotEmpty() }
+
+                val postTime = sbn.postTime
+
+                // STEP 4: Process through secure pipeline (dedupes, sanitizes, categorizes)
+                currentPipeline.processNotification(
+                    monitoringEnabled = true,
+                    consentGiven = true,
+                    packageId = pkg,
+                    title = title,
+                    text = text,
+                    postTimeMs = postTime,
+                    nowMs = System.currentTimeMillis()
+                )
+            } catch (_: Exception) {
+                // Never log notification content or crash listener coroutine on transient DB/constraint errors
             }
-
-            // STEP 3: Read extras only after package is allowed and consent confirmed
-            val notification = sbn.notification ?: return@launch
-            val extras = notification.extras ?: return@launch
-
-            val title = extras.getCharSequence(Notification.EXTRA_TITLE)?.toString()
-            val text = extras.getCharSequence(Notification.EXTRA_TEXT)?.toString()
-            val postTime = sbn.postTime
-
-            // STEP 4: Process through secure pipeline (dedupes, sanitizes, categorizes)
-            currentPipeline.processNotification(
-                monitoringEnabled = true,
-                consentGiven = true,
-                packageId = pkg,
-                title = title,
-                text = text,
-                postTimeMs = postTime,
-                nowMs = System.currentTimeMillis()
-            )
         }
     }
 }
