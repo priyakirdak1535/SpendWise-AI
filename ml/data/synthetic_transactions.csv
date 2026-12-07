@@ -1,0 +1,1253 @@
+txn_id,timestamp,merchant,base_merchant,amount,category,kind,is_injected_anomaly,origin
+SYN-000001,2025-04-01 08:49:09,Barbeque Nation UPI,Barbeque Nation,311.33,Food & Dining,debit,0,demo
+SYN-000002,2025-04-01 11:12:59,FASTAG RECHARGE PVT LTD,FASTag Recharge,124.82,Transport,debit,0,demo
+SYN-000003,2025-04-01 11:28:27,BIGBASKET,BigBasket,1279.67,Groceries,debit,0,demo
+SYN-000004,2025-04-01 11:40:49,Blinkit,Blinkit,743.32,Groceries,debit,0,demo
+SYN-000005,2025-04-01 15:26:46,LOCAL KIRANA STORE PVT LTD,Local Kirana Store,900.42,Groceries,debit,0,demo
+SYN-000006,2025-04-01 17:08:26,Uber*ORDER,Uber,343.3,Transport,debit,0,demo
+SYN-000007,2025-04-01 18:38:05,PMPML BUS PASS BLR,PMPML Bus Pass,199.01,Transport,debit,0,demo
+SYN-000008,2025-04-01 21:46:21,BURGER KING MUMBAI,Burger King,263.66,Food & Dining,debit,0,demo
+SYN-000009,2025-04-01 22:38:32,Barbeque Nation MUMBAI,Barbeque Nation,594.85,Food & Dining,debit,0,demo
+SYN-000010,2025-04-01 22:45:30,BURGER KING,Burger King,268.91,Food & Dining,debit,0,demo
+SYN-000011,2025-04-02 08:43:43,BURGER KING,Burger King,418.28,Food & Dining,debit,0,demo
+SYN-000012,2025-04-02 08:54:42,Indian Oil,Indian Oil,1610.31,Fuel,debit,0,demo
+SYN-000013,2025-04-02 10:58:15,SHELL FUEL STATION UPI,Shell Fuel Station,1059.32,Fuel,debit,0,demo
+SYN-000014,2025-04-02 20:25:08,HOTSTAR BLR,Hotstar,354.62,Entertainment,debit,0,demo
+SYN-000015,2025-04-02 20:26:14,STARBUCKS PUNE,Starbucks,303.13,Food & Dining,debit,0,demo
+SYN-000016,2025-04-03 07:33:39,Ola*ORDER,Ola,51.26,Transport,debit,0,demo
+SYN-000017,2025-04-03 09:31:17,PMPML Bus Pass,PMPML Bus Pass,96.97,Transport,debit,0,demo
+SYN-000018,2025-04-03 14:29:09,PUNE METRO BLR,Pune Metro,179.52,Transport,debit,0,demo
+SYN-000019,2025-04-03 15:22:44,HDFC Home Loan EMI UPI,HDFC Home Loan EMI,16267.0,Rent & EMI,debit,0,demo
+SYN-000020,2025-04-03 16:53:06,OYO Rooms BLR,OYO Rooms,1656.55,Travel,debit,0,demo
+SYN-000021,2025-04-03 18:10:59,Barbeque Nation BLR,Barbeque Nation,192.23,Food & Dining,debit,0,demo
+SYN-000022,2025-04-03 22:13:08,Croma BLR,Croma,508.25,Shopping,debit,0,demo
+SYN-000023,2025-04-03 22:17:54,HOTSTAR,Hotstar,318.6,Entertainment,debit,0,demo
+SYN-000024,2025-04-04 06:13:01,Blinkit*ORDER,Blinkit,686.31,Groceries,debit,0,demo
+SYN-000025,2025-04-04 08:49:27,Indian Oil,Indian Oil,954.44,Fuel,debit,0,demo
+SYN-000026,2025-04-04 09:07:04,DMart PUNE,DMart,871.38,Groceries,debit,0,demo
+SYN-000027,2025-04-04 10:10:43,BURGER KING PVT LTD,Burger King,714.88,Food & Dining,debit,0,demo
+SYN-000028,2025-04-04 10:57:10,Uber ONLINE,Uber,431.71,Transport,debit,0,demo
+SYN-000029,2025-04-04 15:34:51,More Supermarket PVT LTD,More Supermarket,383.78,Groceries,debit,0,demo
+SYN-000030,2025-04-04 17:22:06,Amazon*ORDER,Amazon,2703.1,Shopping,debit,0,demo
+SYN-000031,2025-04-04 20:01:08,RAPIDO*ORDER,Rapido,161.93,Transport,debit,0,demo
+SYN-000032,2025-04-05 07:10:13,PHARMEASY,PharmEasy,3226.35,Health,debit,0,demo
+SYN-000033,2025-04-05 09:03:30,ACT FIBERNET*ORDER,ACT Fibernet,886.12,Bills & Utilities,debit,0,demo
+SYN-000034,2025-04-05 10:49:55,ZOMATO,Zomato,185.96,Food & Dining,debit,0,demo
+SYN-000035,2025-04-06 08:44:35,OLA*ORDER,Ola,69.04,Transport,debit,0,demo
+SYN-000036,2025-04-06 11:21:26,DMART PUNE,DMart,533.71,Groceries,debit,0,demo
+SYN-000037,2025-04-06 14:10:00,HP Petrol Pump BLR,HP Petrol Pump,1798.01,Fuel,debit,0,demo
+SYN-000038,2025-04-06 14:15:26,BLINKIT MUMBAI,Blinkit,520.0,Groceries,debit,0,demo
+SYN-000039,2025-04-06 16:47:05,SHELL FUEL STATION,Shell Fuel Station,841.58,Fuel,debit,0,demo
+SYN-000040,2025-04-06 16:50:12,FASTag Recharge PVT LTD,FASTag Recharge,182.19,Transport,debit,0,demo
+SYN-000041,2025-04-06 17:05:34,PMPML BUS PASS,PMPML Bus Pass,417.39,Transport,debit,0,demo
+SYN-000042,2025-04-06 17:46:43,Croma PUNE,Croma,2109.23,Shopping,debit,0,demo
+SYN-000043,2025-04-06 19:55:47,Amazon,Amazon,1764.8,Shopping,debit,0,demo
+SYN-000044,2025-04-06 20:38:44,McDonald's,McDonald's,272.5,Food & Dining,debit,0,demo
+SYN-000045,2025-04-06 22:05:48,Burger King ONLINE,Burger King,532.94,Food & Dining,debit,0,demo
+SYN-000046,2025-04-07 07:48:07,Bajaj Finserv EMI UPI,Bajaj Finserv EMI,12671.0,Rent & EMI,debit,0,demo
+SYN-000047,2025-04-07 08:08:48,Rapido,Rapido,157.54,Transport,debit,0,demo
+SYN-000048,2025-04-07 11:55:32,DMart,DMart,767.19,Groceries,debit,0,demo
+SYN-000049,2025-04-07 18:41:05,SWIGGY MUMBAI,Swiggy,339.56,Food & Dining,debit,0,demo
+SYN-000050,2025-04-07 18:56:36,Paradise Biryani MUMBAI,Paradise Biryani,357.66,Food & Dining,debit,0,demo
+SYN-000051,2025-04-07 20:57:16,BARBEQUE NATION PVT LTD,Barbeque Nation,434.02,Food & Dining,debit,0,demo
+SYN-000052,2025-04-07 23:39:37,UBER,Uber,152.11,Transport,debit,0,demo
+SYN-000053,2025-04-08 16:38:26,COURSERA,Coursera,1096.19,Education,debit,0,demo
+SYN-000054,2025-04-08 17:44:05,Starbucks PVT LTD,Starbucks,336.63,Food & Dining,debit,0,demo
+SYN-000055,2025-04-08 22:36:04,Pune Metro*ORDER,Pune Metro,2564.19,Transport,debit,1,demo
+SYN-000056,2025-04-09 06:25:08,Ola,Ola,447.64,Transport,debit,0,demo
+SYN-000057,2025-04-09 13:25:24,MCDONALD'S*ORDER,McDonald's,384.33,Food & Dining,debit,0,demo
+SYN-000058,2025-04-09 13:47:31,IRCTC PVT LTD,IRCTC,2432.69,Travel,debit,0,demo
+SYN-000059,2025-04-09 16:47:11,FLIPKART MUMBAI,Flipkart,2576.4,Shopping,debit,0,demo
+SYN-000060,2025-04-09 17:24:07,BURGER KING,Burger King,935.78,Food & Dining,debit,0,demo
+SYN-000061,2025-04-10 09:36:30,Blinkit PUNE,Blinkit,263.87,Groceries,debit,0,demo
+SYN-000062,2025-04-10 12:20:43,MCDONALD'S PUNE,McDonald's,270.03,Food & Dining,debit,0,demo
+SYN-000063,2025-04-10 13:09:14,SNEHA IYER ONLINE,Sneha Iyer,214.35,Transfers,debit,0,demo
+SYN-000064,2025-04-10 16:18:08,Zepto UPI,Zepto,859.22,Groceries,debit,0,demo
+SYN-000065,2025-04-10 17:59:30,OYO ROOMS MUMBAI,OYO Rooms,1574.36,Travel,debit,0,demo
+SYN-000066,2025-04-11 11:35:24,Apollo Pharmacy,Apollo Pharmacy,429.09,Health,debit,0,demo
+SYN-000067,2025-04-11 13:31:01,More Supermarket PUNE,More Supermarket,381.34,Groceries,debit,0,demo
+SYN-000068,2025-04-11 13:45:30,Bookstore Pune UPI,Bookstore Pune,1119.31,Education,debit,0,demo
+SYN-000069,2025-04-11 17:05:50,Swiggy PVT LTD,Swiggy,126.57,Food & Dining,debit,0,demo
+SYN-000070,2025-04-11 17:30:18,ZEPTO BLR,Zepto,540.62,Groceries,debit,0,demo
+SYN-000071,2025-04-11 19:45:43,BARBEQUE NATION PUNE,Barbeque Nation,357.88,Food & Dining,debit,0,demo
+SYN-000072,2025-04-12 03:36:00,DMart,DMart,1427.94,Groceries,debit,1,demo
+SYN-000073,2025-04-12 07:21:21,Uber,Uber,72.2,Transport,debit,0,demo
+SYN-000074,2025-04-12 07:34:03,Uber PUNE,Uber,49.56,Transport,debit,0,demo
+SYN-000075,2025-04-12 08:33:15,ZOMATO ONLINE,Zomato,225.47,Food & Dining,debit,0,demo
+SYN-000076,2025-04-12 10:19:20,Airtel Postpaid PVT LTD,Airtel Postpaid,833.6,Bills & Utilities,debit,0,demo
+SYN-000077,2025-04-12 13:02:55,Paradise Biryani*ORDER,Paradise Biryani,181.17,Food & Dining,debit,0,demo
+SYN-000078,2025-04-12 16:54:59,Croma UPI,Croma,724.07,Shopping,debit,0,demo
+SYN-000079,2025-04-12 17:20:53,FASTag Recharge ONLINE,FASTag Recharge,115.28,Transport,debit,0,demo
+SYN-000080,2025-04-12 17:20:54,DMART,DMart,3000.6,Groceries,debit,0,demo
+SYN-000081,2025-04-12 17:28:35,Inox*ORDER,Inox,741.72,Entertainment,debit,0,demo
+SYN-000082,2025-04-12 17:59:19,Barbeque Nation ONLINE,Barbeque Nation,365.49,Food & Dining,debit,0,demo
+SYN-000083,2025-04-12 20:44:00,Paradise Biryani,Paradise Biryani,253.45,Food & Dining,debit,0,demo
+SYN-000084,2025-04-12 21:00:15,CHAI POINT*ORDER,Chai Point,371.01,Food & Dining,debit,0,demo
+SYN-000085,2025-04-12 21:44:22,Burger King,Burger King,473.86,Food & Dining,debit,0,demo
+SYN-000086,2025-04-13 09:51:06,CHAI POINT BLR,Chai Point,317.88,Food & Dining,debit,0,demo
+SYN-000087,2025-04-13 17:15:35,DMart,DMart,1278.94,Groceries,debit,0,demo
+SYN-000088,2025-04-13 17:18:51,BARBEQUE NATION,Barbeque Nation,279.65,Food & Dining,debit,0,demo
+SYN-000089,2025-04-13 17:42:36,Croma,Croma,12737.23,Shopping,debit,1,demo
+SYN-000090,2025-04-13 20:12:29,STARBUCKS PUNE,Starbucks,435.08,Food & Dining,debit,0,demo
+SYN-000091,2025-04-13 22:06:03,Burger King,Burger King,208.09,Food & Dining,debit,0,demo
+SYN-000092,2025-04-14 11:47:17,DMART,DMart,847.68,Groceries,debit,0,demo
+SYN-000093,2025-04-14 21:00:31,Starbucks*ORDER,Starbucks,533.94,Food & Dining,debit,0,demo
+SYN-000094,2025-04-14 21:15:33,Domino's Pizza MUMBAI,Domino's Pizza,271.44,Food & Dining,debit,0,demo
+SYN-000095,2025-04-15 05:47:25,Uber MUMBAI,Uber,162.94,Transport,debit,0,demo
+SYN-000096,2025-04-15 07:59:23,Starbucks,Starbucks,523.29,Food & Dining,debit,0,demo
+SYN-000097,2025-04-15 09:41:47,BURGER KING BLR,Burger King,398.09,Food & Dining,debit,0,demo
+SYN-000098,2025-04-15 12:40:45,More Supermarket BLR,More Supermarket,1407.22,Groceries,debit,0,demo
+SYN-000099,2025-04-15 14:13:50,Blinkit,Blinkit,1202.88,Groceries,debit,0,demo
+SYN-000100,2025-04-15 18:37:43,ZOMATO,Zomato,294.49,Food & Dining,debit,0,demo
+SYN-000101,2025-04-15 22:10:55,FLIPKART PVT LTD,Flipkart,3474.78,Shopping,debit,0,demo
+SYN-000102,2025-04-16 03:11:00,SWIGGY PUNE,Swiggy,1401.34,Food & Dining,debit,1,demo
+SYN-000103,2025-04-16 07:58:48,ZOMATO UPI,Zomato,326.32,Food & Dining,debit,0,demo
+SYN-000104,2025-04-16 13:06:08,Sneha Iyer,Sneha Iyer,494.49,Transfers,debit,0,demo
+SYN-000105,2025-04-16 13:36:23,Chai Point MUMBAI,Chai Point,511.08,Food & Dining,debit,0,demo
+SYN-000106,2025-04-16 19:14:28,MORE SUPERMARKET UPI,More Supermarket,273.58,Groceries,debit,0,demo
+SYN-000107,2025-04-16 21:51:30,Burger King,Burger King,195.67,Food & Dining,debit,0,demo
+SYN-000108,2025-04-17 08:14:02,Ola ONLINE,Ola,115.69,Transport,debit,0,demo
+SYN-000109,2025-04-17 09:18:25,Paradise Biryani,Paradise Biryani,252.42,Food & Dining,debit,0,demo
+SYN-000110,2025-04-17 11:56:13,MCDONALD'S PVT LTD,McDonald's,993.75,Food & Dining,debit,0,demo
+SYN-000111,2025-04-17 12:26:52,BigBasket UPI,BigBasket,447.5,Groceries,debit,0,demo
+SYN-000112,2025-04-17 18:09:27,Starbucks,Starbucks,326.86,Food & Dining,debit,0,demo
+SYN-000113,2025-04-17 20:17:50,Burger King MUMBAI,Burger King,137.51,Food & Dining,debit,0,demo
+SYN-000114,2025-04-18 11:47:03,BIGBASKET UPI,BigBasket,2496.7,Groceries,debit,0,demo
+SYN-000115,2025-04-18 13:36:58,PARADISE BIRYANI MUMBAI,Paradise Biryani,619.24,Food & Dining,debit,0,demo
+SYN-000116,2025-04-18 17:23:38,Rapido PUNE,Rapido,202.7,Transport,debit,0,demo
+SYN-000117,2025-04-18 17:53:45,Myntra*ORDER,Myntra,863.48,Shopping,debit,0,demo
+SYN-000118,2025-04-18 18:12:52,Paradise Biryani,Paradise Biryani,304.9,Food & Dining,debit,0,demo
+SYN-000119,2025-04-18 18:35:36,PMPML BUS PASS ONLINE,PMPML Bus Pass,182.72,Transport,debit,0,demo
+SYN-000120,2025-04-18 22:16:23,OLA MUMBAI,Ola,89.69,Transport,debit,0,demo
+SYN-000121,2025-04-18 23:49:22,Zomato MUMBAI,Zomato,43.02,Food & Dining,debit,0,demo
+SYN-000122,2025-04-19 09:00:27,PRIYA PATIL UPI,Priya Patil,190.54,Transfers,debit,0,demo
+SYN-000123,2025-04-19 12:40:52,PARADISE BIRYANI,Paradise Biryani,329.32,Food & Dining,debit,0,demo
+SYN-000124,2025-04-19 12:56:19,Ola PUNE,Ola,210.2,Transport,debit,0,demo
+SYN-000125,2025-04-19 14:19:31,BIGBASKET PUNE,BigBasket,1325.51,Groceries,debit,0,demo
+SYN-000126,2025-04-19 14:26:49,Starbucks,Starbucks,320.53,Food & Dining,debit,0,demo
+SYN-000127,2025-04-19 16:45:37,HP Petrol Pump MUMBAI,HP Petrol Pump,2823.89,Fuel,debit,0,demo
+SYN-000128,2025-04-19 17:20:24,Pune Metro ONLINE,Pune Metro,83.61,Transport,debit,0,demo
+SYN-000129,2025-04-19 19:01:48,Domino's Pizza,Domino's Pizza,162.26,Food & Dining,debit,0,demo
+SYN-000130,2025-04-19 19:54:57,Paradise Biryani BLR,Paradise Biryani,400.91,Food & Dining,debit,0,demo
+SYN-000131,2025-04-20 09:44:10,OLA MUMBAI,Ola,118.94,Transport,debit,0,demo
+SYN-000132,2025-04-20 17:10:30,Reliance Smart BLR,Reliance Smart,550.57,Groceries,debit,0,demo
+SYN-000133,2025-04-20 18:21:40,PUNE METRO PVT LTD,Pune Metro,213.17,Transport,debit,0,demo
+SYN-000134,2025-04-20 18:58:17,UBER MUMBAI,Uber,294.95,Transport,debit,0,demo
+SYN-000135,2025-04-20 19:05:18,FASTAG RECHARGE BLR,FASTag Recharge,112.72,Transport,debit,0,demo
+SYN-000136,2025-04-20 23:04:35,McDonald's UPI,McDonald's,294.46,Food & Dining,debit,0,demo
+SYN-000137,2025-04-20 23:11:01,Domino's Pizza MUMBAI,Domino's Pizza,362.51,Food & Dining,debit,0,demo
+SYN-000138,2025-04-21 01:12:46,Amazon*ORDER,Amazon,854.15,Shopping,debit,0,demo
+SYN-000139,2025-04-21 06:36:37,FASTag Recharge,FASTag Recharge,44.56,Transport,debit,0,demo
+SYN-000140,2025-04-21 08:10:02,Chai Point PVT LTD,Chai Point,560.48,Food & Dining,debit,0,demo
+SYN-000141,2025-04-21 09:39:55,Paradise Biryani PUNE,Paradise Biryani,469.71,Food & Dining,debit,0,demo
+SYN-000142,2025-04-21 10:35:18,COURSERA*ORDER,Coursera,430.78,Education,debit,0,demo
+SYN-000143,2025-04-21 10:39:15,DMart UPI,DMart,557.92,Groceries,debit,0,demo
+SYN-000144,2025-04-21 14:44:19,Starbucks UPI,Starbucks,331.05,Food & Dining,debit,0,demo
+SYN-000145,2025-04-21 16:22:37,DOMINO'S PIZZA,Domino's Pizza,106.43,Food & Dining,debit,0,demo
+SYN-000146,2025-04-21 19:33:45,RAPIDO,Rapido,153.06,Transport,debit,0,demo
+SYN-000147,2025-04-22 17:31:26,BHARAT PETROLEUM,Bharat Petroleum,1578.09,Fuel,debit,0,demo
+SYN-000148,2025-04-22 18:55:45,BigBasket,BigBasket,132.42,Groceries,debit,0,demo
+SYN-000149,2025-04-22 21:10:19,Croma MUMBAI,Croma,448.03,Shopping,debit,0,demo
+SYN-000150,2025-04-22 21:19:14,ZOMATO,Zomato,216.27,Food & Dining,debit,0,demo
+SYN-000151,2025-04-23 11:20:31,Local Kirana Store,Local Kirana Store,635.14,Groceries,debit,0,demo
+SYN-000152,2025-04-23 11:27:23,Blinkit MUMBAI,Blinkit,1614.93,Groceries,debit,0,demo
+SYN-000153,2025-04-23 17:45:31,Pune Metro PVT LTD,Pune Metro,130.63,Transport,debit,0,demo
+SYN-000154,2025-04-23 21:35:40,Swiggy MUMBAI,Swiggy,807.78,Food & Dining,debit,0,demo
+SYN-000155,2025-04-23 22:34:36,Inox,Inox,354.94,Entertainment,debit,0,demo
+SYN-000156,2025-04-24 09:06:30,Uber MUMBAI,Uber,202.39,Transport,debit,0,demo
+SYN-000157,2025-04-24 11:52:56,Amit Kulkarni BLR,Amit Kulkarni,416.53,Transfers,debit,0,demo
+SYN-000158,2025-04-24 20:19:59,PARADISE BIRYANI PUNE,Paradise Biryani,315.94,Food & Dining,debit,0,demo
+SYN-000159,2025-04-24 21:57:51,Uber,Uber,94.14,Transport,debit,0,demo
+SYN-000160,2025-04-25 13:37:34,BARBEQUE NATION MUMBAI,Barbeque Nation,362.91,Food & Dining,debit,0,demo
+SYN-000161,2025-04-25 21:58:34,BookMyShow*ORDER,BookMyShow,463.62,Entertainment,debit,0,demo
+SYN-000162,2025-04-26 09:03:56,Domino's Pizza,Domino's Pizza,916.39,Food & Dining,debit,0,demo
+SYN-000163,2025-04-26 12:03:17,LOCAL KIRANA STORE PUNE,Local Kirana Store,229.76,Groceries,debit,0,demo
+SYN-000164,2025-04-26 18:53:26,Croma UPI,Croma,3575.84,Shopping,debit,0,demo
+SYN-000165,2025-04-26 19:42:07,Uber ONLINE,Uber,56.42,Transport,debit,0,demo
+SYN-000166,2025-04-26 20:18:23,Starbucks,Starbucks,301.36,Food & Dining,debit,0,demo
+SYN-000167,2025-04-27 10:12:49,Barbeque Nation,Barbeque Nation,891.22,Food & Dining,debit,0,demo
+SYN-000168,2025-04-27 12:13:54,MORE SUPERMARKET,More Supermarket,962.73,Groceries,debit,0,demo
+SYN-000169,2025-04-27 16:32:36,BigBasket PUNE,BigBasket,821.63,Groceries,debit,0,demo
+SYN-000170,2025-04-27 17:59:30,FLIPKART MUMBAI,Flipkart,405.54,Shopping,debit,0,demo
+SYN-000171,2025-04-27 18:28:48,Priya Patil PVT LTD,Priya Patil,373.01,Transfers,debit,0,demo
+SYN-000172,2025-04-27 18:54:39,Chai Point*ORDER,Chai Point,457.96,Food & Dining,debit,0,demo
+SYN-000173,2025-04-27 19:51:07,MCDONALD'S PUNE,McDonald's,640.24,Food & Dining,debit,0,demo
+SYN-000174,2025-04-27 23:14:21,SWIGGY,Swiggy,267.77,Food & Dining,debit,0,demo
+SYN-000175,2025-04-28 08:45:21,PMPML Bus Pass MUMBAI,PMPML Bus Pass,91.17,Transport,debit,0,demo
+SYN-000176,2025-04-28 09:10:20,Ola PUNE,Ola,123.3,Transport,debit,0,demo
+SYN-000177,2025-04-28 09:16:00,OLA MUMBAI,Ola,145.82,Transport,debit,0,demo
+SYN-000178,2025-04-28 10:47:46,Rahul Sharma ONLINE,Rahul Sharma,109.51,Transfers,debit,0,demo
+SYN-000179,2025-04-28 11:28:23,MORE SUPERMARKET,More Supermarket,791.55,Groceries,debit,0,demo
+SYN-000180,2025-04-28 11:37:13,CHAI POINT PVT LTD,Chai Point,92.3,Food & Dining,debit,0,demo
+SYN-000181,2025-04-28 13:42:25,More Supermarket MUMBAI,More Supermarket,525.74,Groceries,debit,0,demo
+SYN-000182,2025-04-28 17:44:31,SWIGGY,Swiggy,151.44,Food & Dining,debit,0,demo
+SYN-000183,2025-04-28 18:54:21,SHELL FUEL STATION MUMBAI,Shell Fuel Station,1034.34,Fuel,debit,0,demo
+SYN-000184,2025-04-28 19:40:42,Barbeque Nation PUNE,Barbeque Nation,214.82,Food & Dining,debit,0,demo
+SYN-000185,2025-04-28 22:09:23,Barbeque Nation,Barbeque Nation,817.74,Food & Dining,debit,0,demo
+SYN-000186,2025-04-29 05:34:52,Hotstar,Hotstar,92.7,Entertainment,debit,0,demo
+SYN-000187,2025-04-29 11:03:45,Burger King MUMBAI,Burger King,232.38,Food & Dining,debit,0,demo
+SYN-000188,2025-04-29 17:25:46,CROMA UPI,Croma,1122.34,Shopping,debit,0,demo
+SYN-000189,2025-04-29 18:08:59,SHELL FUEL STATION PVT LTD,Shell Fuel Station,901.69,Fuel,debit,0,demo
+SYN-000190,2025-04-29 19:56:59,MCDONALD'S BLR,McDonald's,120.17,Food & Dining,debit,0,demo
+SYN-000191,2025-04-30 07:09:26,HP Petrol Pump UPI,HP Petrol Pump,1219.71,Fuel,debit,0,demo
+SYN-000192,2025-04-30 08:15:01,UBER ONLINE,Uber,146.76,Transport,debit,0,demo
+SYN-000193,2025-04-30 10:11:14,Blinkit,Blinkit,1468.28,Groceries,debit,0,demo
+SYN-000194,2025-04-30 10:52:05,CROMA*ORDER,Croma,414.54,Shopping,debit,0,demo
+SYN-000195,2025-04-30 11:24:44,McDonald's PVT LTD,McDonald's,149.27,Food & Dining,debit,0,demo
+SYN-000196,2025-04-30 18:14:05,BigBasket UPI,BigBasket,342.55,Groceries,debit,0,demo
+SYN-000197,2025-04-30 20:56:58,Flipkart MUMBAI,Flipkart,267.97,Shopping,debit,0,demo
+SYN-000198,2025-05-01 03:57:00,DMART ONLINE,DMart,2325.18,Groceries,debit,1,demo
+SYN-000199,2025-05-01 14:03:49,RAPIDO PVT LTD,Rapido,205.57,Transport,debit,0,demo
+SYN-000200,2025-05-01 14:28:13,Reliance Smart,Reliance Smart,1328.5,Groceries,debit,0,demo
+SYN-000201,2025-05-01 14:44:06,Priya Patil MUMBAI,Priya Patil,618.78,Transfers,debit,0,demo
+SYN-000202,2025-05-01 16:15:13,BHARAT PETROLEUM UPI,Bharat Petroleum,739.81,Fuel,debit,0,demo
+SYN-000203,2025-05-01 18:23:57,Barbeque Nation ONLINE,Barbeque Nation,218.45,Food & Dining,debit,0,demo
+SYN-000204,2025-05-01 18:49:27,FASTag Recharge,FASTag Recharge,118.31,Transport,debit,0,demo
+SYN-000205,2025-05-01 19:31:20,Domino's Pizza UPI,Domino's Pizza,135.15,Food & Dining,debit,0,demo
+SYN-000206,2025-05-02 08:07:44,Swiggy BLR,Swiggy,190.76,Food & Dining,debit,0,demo
+SYN-000207,2025-05-02 10:09:47,Zepto PVT LTD,Zepto,1577.2,Groceries,debit,0,demo
+SYN-000208,2025-05-02 11:12:11,Domino's Pizza,Domino's Pizza,569.26,Food & Dining,debit,0,demo
+SYN-000209,2025-05-02 15:26:10,Zepto MUMBAI,Zepto,1125.23,Groceries,debit,0,demo
+SYN-000210,2025-05-02 18:08:10,ZOMATO ONLINE,Zomato,183.34,Food & Dining,debit,0,demo
+SYN-000211,2025-05-02 18:18:27,OLA*ORDER,Ola,239.21,Transport,debit,0,demo
+SYN-000212,2025-05-03 07:00:21,PMPML BUS PASS UPI,PMPML Bus Pass,165.0,Transport,debit,0,demo
+SYN-000213,2025-05-03 12:49:02,Barbeque Nation UPI,Barbeque Nation,249.65,Food & Dining,debit,0,demo
+SYN-000214,2025-05-03 14:28:30,PMPML BUS PASS MUMBAI,PMPML Bus Pass,272.37,Transport,debit,0,demo
+SYN-000215,2025-05-03 15:24:59,Swiggy,Swiggy,163.88,Food & Dining,debit,0,demo
+SYN-000216,2025-05-03 16:50:48,PHARMEASY,PharmEasy,114.7,Health,debit,0,demo
+SYN-000217,2025-05-03 19:19:18,SPOTIFY MUMBAI,Spotify,291.57,Entertainment,debit,0,demo
+SYN-000218,2025-05-03 19:55:57,Burger King BLR,Burger King,152.56,Food & Dining,debit,0,demo
+SYN-000219,2025-05-03 20:59:20,Monthly Rent Landlord*ORDER,Monthly Rent Landlord,16584.0,Rent & EMI,debit,0,demo
+SYN-000220,2025-05-04 10:10:34,Uber ONLINE,Uber,73.42,Transport,debit,0,demo
+SYN-000221,2025-05-04 11:28:44,LOCAL KIRANA STORE,Local Kirana Store,1528.7,Groceries,debit,0,demo
+SYN-000222,2025-05-04 12:19:04,Swiggy BLR,Swiggy,401.96,Food & Dining,debit,0,demo
+SYN-000223,2025-05-04 13:10:53,ZOMATO,Zomato,363.41,Food & Dining,debit,0,demo
+SYN-000224,2025-05-04 13:36:10,PMPML Bus Pass,PMPML Bus Pass,38.4,Transport,debit,0,demo
+SYN-000225,2025-05-04 14:44:25,BURGER KING PUNE,Burger King,194.99,Food & Dining,debit,0,demo
+SYN-000226,2025-05-04 15:01:32,Zepto*ORDER,Zepto,194.85,Groceries,debit,0,demo
+SYN-000227,2025-05-04 15:04:37,CHAI POINT PVT LTD,Chai Point,562.04,Food & Dining,debit,0,demo
+SYN-000228,2025-05-04 18:01:06,BARBEQUE NATION,Barbeque Nation,568.15,Food & Dining,debit,0,demo
+SYN-000229,2025-05-04 20:50:43,Spotify BLR,Spotify,689.06,Entertainment,debit,0,demo
+SYN-000230,2025-05-04 20:58:13,DECATHLON ONLINE,Decathlon,1558.43,Shopping,debit,0,demo
+SYN-000231,2025-05-04 21:26:06,PARADISE BIRYANI UPI,Paradise Biryani,104.33,Food & Dining,debit,0,demo
+SYN-000232,2025-05-04 21:32:53,Chai Point,Chai Point,364.27,Food & Dining,debit,0,demo
+SYN-000233,2025-05-04 21:36:28,AMAZON MUMBAI,Amazon,96.06,Shopping,debit,0,demo
+SYN-000234,2025-05-05 05:14:19,RAPIDO PUNE,Rapido,187.7,Transport,debit,0,demo
+SYN-000235,2025-05-05 09:41:32,BLINKIT,Blinkit,869.6,Groceries,debit,0,demo
+SYN-000236,2025-05-05 12:31:25,DMART,DMart,540.75,Groceries,debit,0,demo
+SYN-000237,2025-05-05 12:41:32,Swiggy,Swiggy,96.46,Food & Dining,debit,0,demo
+SYN-000238,2025-05-05 13:04:45,DOMINO'S PIZZA UPI,Domino's Pizza,961.84,Food & Dining,debit,0,demo
+SYN-000239,2025-05-05 13:20:44,ACT Fibernet,ACT Fibernet,467.75,Bills & Utilities,debit,0,demo
+SYN-000240,2025-05-05 18:58:21,SNEHA IYER MUMBAI,Sneha Iyer,332.9,Transfers,debit,0,demo
+SYN-000241,2025-05-05 19:39:21,BLINKIT PVT LTD,Blinkit,457.3,Groceries,debit,0,demo
+SYN-000242,2025-05-05 21:22:47,McDonald's,McDonald's,168.89,Food & Dining,debit,0,demo
+SYN-000243,2025-05-06 09:03:59,ZOMATO,Zomato,767.35,Food & Dining,debit,0,demo
+SYN-000244,2025-05-06 15:50:00,Swiggy MUMBAI,Swiggy,451.44,Food & Dining,debit,0,demo
+SYN-000245,2025-05-06 17:23:54,LOCAL KIRANA STORE ONLINE,Local Kirana Store,487.91,Groceries,debit,0,demo
+SYN-000246,2025-05-06 19:15:43,LOCAL KIRANA STORE PVT LTD,Local Kirana Store,623.34,Groceries,debit,0,demo
+SYN-000247,2025-05-07 08:16:16,RAPIDO,Rapido,144.83,Transport,debit,0,demo
+SYN-000248,2025-05-07 13:18:04,Sneha Iyer UPI,Sneha Iyer,761.77,Transfers,debit,0,demo
+SYN-000249,2025-05-07 17:00:36,RAPIDO,Rapido,192.49,Transport,debit,0,demo
+SYN-000250,2025-05-07 17:07:40,Starbucks UPI,Starbucks,1540.58,Food & Dining,debit,0,demo
+SYN-000251,2025-05-07 21:34:02,SWIGGY ONLINE,Swiggy,420.81,Food & Dining,debit,0,demo
+SYN-000252,2025-05-07 22:36:24,DOMINO'S PIZZA UPI,Domino's Pizza,229.71,Food & Dining,debit,0,demo
+SYN-000253,2025-05-08 08:46:48,BURGER KING*ORDER,Burger King,241.46,Food & Dining,debit,0,demo
+SYN-000254,2025-05-08 12:24:39,PARADISE BIRYANI MUMBAI,Paradise Biryani,420.44,Food & Dining,debit,0,demo
+SYN-000255,2025-05-08 13:09:36,BigBasket BLR,BigBasket,2442.77,Groceries,debit,0,demo
+SYN-000256,2025-05-08 17:15:56,Ola,Ola,114.7,Transport,debit,0,demo
+SYN-000257,2025-05-08 18:15:22,Spotify,Spotify,542.85,Entertainment,debit,0,demo
+SYN-000258,2025-05-08 18:25:44,LOCAL KIRANA STORE BLR,Local Kirana Store,906.93,Groceries,debit,0,demo
+SYN-000259,2025-05-08 21:50:55,PMPML Bus Pass BLR,PMPML Bus Pass,113.38,Transport,debit,0,demo
+SYN-000260,2025-05-08 22:05:26,Starbucks UPI,Starbucks,747.88,Food & Dining,debit,0,demo
+SYN-000261,2025-05-09 09:59:18,Burger King PVT LTD,Burger King,440.04,Food & Dining,debit,0,demo
+SYN-000262,2025-05-09 11:27:18,BHARAT PETROLEUM,Bharat Petroleum,1080.52,Fuel,debit,0,demo
+SYN-000263,2025-05-09 15:04:06,Bharat Petroleum*ORDER,Bharat Petroleum,1481.97,Fuel,debit,0,demo
+SYN-000264,2025-05-09 21:08:56,BOOKMYSHOW PUNE,BookMyShow,264.25,Entertainment,debit,0,demo
+SYN-000265,2025-05-10 08:33:42,DMart UPI,DMart,655.44,Groceries,debit,0,demo
+SYN-000266,2025-05-10 10:17:09,1MG UPI,1mg,1064.02,Health,debit,0,demo
+SYN-000267,2025-05-10 13:20:59,Domino's Pizza UPI,Domino's Pizza,237.83,Food & Dining,debit,0,demo
+SYN-000268,2025-05-10 17:11:42,NETFLIX UPI,Netflix,161.71,Entertainment,debit,0,demo
+SYN-000269,2025-05-10 17:37:26,Reliance Smart UPI,Reliance Smart,409.92,Groceries,debit,0,demo
+SYN-000270,2025-05-10 22:31:54,DOMINO'S PIZZA UPI,Domino's Pizza,249.0,Food & Dining,debit,0,demo
+SYN-000271,2025-05-11 08:45:36,UBER ONLINE,Uber,46.24,Transport,debit,0,demo
+SYN-000272,2025-05-11 10:04:23,PUNE METRO ONLINE,Pune Metro,151.07,Transport,debit,0,demo
+SYN-000273,2025-05-11 11:19:33,Uber MUMBAI,Uber,170.86,Transport,debit,0,demo
+SYN-000274,2025-05-11 22:04:00,PUNE METRO,Pune Metro,152.1,Transport,debit,0,demo
+SYN-000275,2025-05-12 07:00:17,PMPML BUS PASS UPI,PMPML Bus Pass,104.24,Transport,debit,0,demo
+SYN-000276,2025-05-12 10:21:48,LOCAL KIRANA STORE PVT LTD,Local Kirana Store,886.25,Groceries,debit,0,demo
+SYN-000277,2025-05-12 11:04:56,BURGER KING,Burger King,620.05,Food & Dining,debit,0,demo
+SYN-000278,2025-05-12 12:21:15,BIGBASKET MUMBAI,BigBasket,552.66,Groceries,debit,0,demo
+SYN-000279,2025-05-12 12:32:17,Starbucks UPI,Starbucks,392.08,Food & Dining,debit,0,demo
+SYN-000280,2025-05-12 13:07:36,Ajio BLR,Ajio,2003.46,Shopping,debit,0,demo
+SYN-000281,2025-05-12 18:04:20,UBER UPI,Uber,340.13,Transport,debit,0,demo
+SYN-000282,2025-05-12 18:17:32,PVR Cinemas ONLINE,PVR Cinemas,723.06,Entertainment,debit,0,demo
+SYN-000283,2025-05-12 21:50:18,Burger King,Burger King,242.08,Food & Dining,debit,0,demo
+SYN-000284,2025-05-12 23:09:56,Chai Point,Chai Point,504.14,Food & Dining,debit,0,demo
+SYN-000285,2025-05-13 03:35:00,DMart BLR,DMart,770.21,Groceries,debit,1,demo
+SYN-000286,2025-05-13 13:36:06,Rahul Sharma,Rahul Sharma,113.51,Transfers,debit,0,demo
+SYN-000287,2025-05-13 15:57:11,Blinkit*ORDER,Blinkit,247.57,Groceries,debit,0,demo
+SYN-000288,2025-05-13 20:04:50,Swiggy*ORDER,Swiggy,217.86,Food & Dining,debit,0,demo
+SYN-000289,2025-05-13 22:07:45,Burger King UPI,Burger King,280.67,Food & Dining,debit,0,demo
+SYN-000290,2025-05-14 02:53:00,Nykaa BLR,Nykaa,2889.92,Shopping,debit,1,demo
+SYN-000291,2025-05-14 09:03:22,Ola,Ola,148.74,Transport,debit,0,demo
+SYN-000292,2025-05-14 13:12:40,Bharat Petroleum MUMBAI,Bharat Petroleum,1598.54,Fuel,debit,0,demo
+SYN-000293,2025-05-14 15:14:13,FASTAG RECHARGE PUNE,FASTag Recharge,56.17,Transport,debit,0,demo
+SYN-000294,2025-05-14 17:07:42,CROMA,Croma,237.41,Shopping,debit,0,demo
+SYN-000295,2025-05-14 18:13:53,Zomato PVT LTD,Zomato,144.83,Food & Dining,debit,0,demo
+SYN-000296,2025-05-14 19:48:11,Pune Metro MUMBAI,Pune Metro,77.62,Transport,debit,0,demo
+SYN-000297,2025-05-15 07:30:00,BARBEQUE NATION MUMBAI,Barbeque Nation,339.42,Food & Dining,debit,0,demo
+SYN-000298,2025-05-15 18:01:15,FASTag Recharge MUMBAI,FASTag Recharge,162.55,Transport,debit,0,demo
+SYN-000299,2025-05-15 18:44:40,UBER*ORDER,Uber,173.63,Transport,debit,0,demo
+SYN-000300,2025-05-15 18:45:22,Nykaa BLR,Nykaa,3469.83,Shopping,debit,0,demo
+SYN-000301,2025-05-15 19:10:56,DMart,DMart,1029.21,Groceries,debit,0,demo
+SYN-000302,2025-05-15 20:00:54,STARBUCKS BLR,Starbucks,869.06,Food & Dining,debit,0,demo
+SYN-000303,2025-05-15 21:07:22,CROMA,Croma,1699.12,Shopping,debit,0,demo
+SYN-000304,2025-05-15 22:54:15,Swiggy*ORDER,Swiggy,194.25,Food & Dining,debit,0,demo
+SYN-000305,2025-05-16 08:29:23,Ola PVT LTD,Ola,77.16,Transport,debit,0,demo
+SYN-000306,2025-05-16 09:17:29,Barbeque Nation,Barbeque Nation,198.82,Food & Dining,debit,0,demo
+SYN-000307,2025-05-16 10:04:49,Local Kirana Store PVT LTD,Local Kirana Store,1573.44,Groceries,debit,0,demo
+SYN-000308,2025-05-16 10:36:47,Starbucks*ORDER,Starbucks,123.23,Food & Dining,debit,0,demo
+SYN-000309,2025-05-16 12:27:14,Blinkit PVT LTD,Blinkit,1389.58,Groceries,debit,0,demo
+SYN-000310,2025-05-16 13:36:17,Ola PUNE,Ola,97.5,Transport,debit,0,demo
+SYN-000311,2025-05-16 16:34:15,Local Kirana Store,Local Kirana Store,856.71,Groceries,debit,0,demo
+SYN-000312,2025-05-16 16:39:04,BigBasket ONLINE,BigBasket,394.26,Groceries,debit,0,demo
+SYN-000313,2025-05-16 16:48:16,HOTSTAR,Hotstar,880.37,Entertainment,debit,0,demo
+SYN-000314,2025-05-16 17:06:18,PMPML BUS PASS PVT LTD,PMPML Bus Pass,101.03,Transport,debit,0,demo
+SYN-000315,2025-05-16 18:34:42,LOCAL KIRANA STORE BLR,Local Kirana Store,733.46,Groceries,debit,0,demo
+SYN-000316,2025-05-16 21:29:05,STARBUCKS,Starbucks,396.35,Food & Dining,debit,0,demo
+SYN-000317,2025-05-16 22:24:31,CHAI POINT MUMBAI,Chai Point,268.28,Food & Dining,debit,0,demo
+SYN-000318,2025-05-17 10:27:03,Reliance Smart BLR,Reliance Smart,562.96,Groceries,debit,0,demo
+SYN-000319,2025-05-17 11:38:04,MCDONALD'S,McDonald's,1193.08,Food & Dining,debit,0,demo
+SYN-000320,2025-05-17 13:48:01,BURGER KING MUMBAI,Burger King,189.06,Food & Dining,debit,0,demo
+SYN-000321,2025-05-17 16:21:10,Shell Fuel Station,Shell Fuel Station,942.5,Fuel,debit,0,demo
+SYN-000322,2025-05-17 17:41:34,Amit Kulkarni BLR,Amit Kulkarni,780.83,Transfers,debit,0,demo
+SYN-000323,2025-05-17 17:48:40,Paradise Biryani MUMBAI,Paradise Biryani,183.78,Food & Dining,debit,0,demo
+SYN-000324,2025-05-17 20:08:31,DOMINO'S PIZZA PVT LTD,Domino's Pizza,256.87,Food & Dining,refund,0,demo
+SYN-000325,2025-05-17 21:01:56,Starbucks PVT LTD,Starbucks,284.48,Food & Dining,debit,0,demo
+SYN-000326,2025-05-17 21:13:31,Paradise Biryani ONLINE,Paradise Biryani,316.38,Food & Dining,debit,0,demo
+SYN-000327,2025-05-18 07:06:13,Pune Metro PUNE,Pune Metro,155.56,Transport,debit,0,demo
+SYN-000328,2025-05-18 07:35:16,Priya Patil,Priya Patil,236.57,Transfers,debit,0,demo
+SYN-000329,2025-05-18 08:56:05,McDonald's*ORDER,McDonald's,359.35,Food & Dining,debit,0,demo
+SYN-000330,2025-05-18 09:09:12,SNEHA IYER PVT LTD,Sneha Iyer,430.31,Transfers,debit,0,demo
+SYN-000331,2025-05-18 17:50:27,Ajio UPI,Ajio,400.02,Shopping,debit,0,demo
+SYN-000332,2025-05-18 18:21:33,PMPML BUS PASS BLR,PMPML Bus Pass,128.61,Transport,debit,0,demo
+SYN-000333,2025-05-19 08:03:43,PMPML BUS PASS PUNE,PMPML Bus Pass,148.16,Transport,debit,0,demo
+SYN-000334,2025-05-19 14:26:45,BLINKIT,Blinkit,953.58,Groceries,debit,0,demo
+SYN-000335,2025-05-19 16:56:57,Indian Oil MUMBAI,Indian Oil,1001.62,Fuel,debit,0,demo
+SYN-000336,2025-05-19 18:38:29,RAPIDO,Rapido,126.9,Transport,debit,0,demo
+SYN-000337,2025-05-19 19:25:45,Rapido,Rapido,76.33,Transport,debit,0,demo
+SYN-000338,2025-05-19 19:44:51,PMPML Bus Pass MUMBAI,PMPML Bus Pass,400.71,Transport,debit,0,demo
+SYN-000339,2025-05-20 12:24:32,ZOMATO,Zomato,238.59,Food & Dining,debit,0,demo
+SYN-000340,2025-05-20 12:55:25,MSEDCL Electricity ONLINE,MSEDCL Electricity,785.58,Bills & Utilities,debit,0,demo
+SYN-000341,2025-05-20 15:59:52,SNEHA IYER,Sneha Iyer,473.28,Transfers,debit,0,demo
+SYN-000342,2025-05-20 18:19:19,Domino's Pizza,Domino's Pizza,508.81,Food & Dining,debit,0,demo
+SYN-000343,2025-05-20 19:27:25,PARADISE BIRYANI,Paradise Biryani,372.93,Food & Dining,debit,0,demo
+SYN-000344,2025-05-20 19:59:23,Ajio ONLINE,Ajio,528.95,Shopping,debit,0,demo
+SYN-000345,2025-05-20 22:34:52,BookMyShow,BookMyShow,186.94,Entertainment,debit,0,demo
+SYN-000346,2025-05-21 06:14:08,ZEPTO UPI,Zepto,443.21,Groceries,debit,0,demo
+SYN-000347,2025-05-21 11:32:02,SNEHA IYER MUMBAI,Sneha Iyer,641.46,Transfers,debit,0,demo
+SYN-000348,2025-05-21 12:48:39,ZOMATO,Zomato,202.58,Food & Dining,debit,0,demo
+SYN-000349,2025-05-21 14:15:20,BigBasket PUNE,BigBasket,387.34,Groceries,debit,0,demo
+SYN-000350,2025-05-21 15:05:11,PVR CINEMAS,PVR Cinemas,900.98,Entertainment,debit,0,demo
+SYN-000351,2025-05-21 16:08:47,BLINKIT BLR,Blinkit,512.17,Groceries,debit,0,demo
+SYN-000352,2025-05-21 16:19:54,Burger King,Burger King,177.3,Food & Dining,debit,0,demo
+SYN-000353,2025-05-21 20:35:54,Starbucks BLR,Starbucks,423.65,Food & Dining,debit,0,demo
+SYN-000354,2025-05-21 22:30:11,Croma*ORDER,Croma,421.48,Shopping,debit,0,demo
+SYN-000355,2025-05-22 08:45:19,More Supermarket PVT LTD,More Supermarket,545.08,Groceries,debit,0,demo
+SYN-000356,2025-05-22 21:05:26,Ola,Ola,220.21,Transport,debit,0,demo
+SYN-000357,2025-05-22 21:35:16,McDonald's UPI,McDonald's,70.92,Food & Dining,debit,0,demo
+SYN-000358,2025-05-23 02:59:00,Croma BLR,Croma,2981.71,Shopping,debit,1,demo
+SYN-000359,2025-05-23 10:42:00,PRIYA PATIL MUMBAI,Priya Patil,468.63,Transfers,debit,0,demo
+SYN-000360,2025-05-23 11:38:14,MCDONALD'S ONLINE,McDonald's,314.63,Food & Dining,debit,0,demo
+SYN-000361,2025-05-23 12:00:04,Ola PVT LTD,Ola,296.21,Transport,debit,0,demo
+SYN-000362,2025-05-23 12:13:07,CHAI POINT UPI,Chai Point,694.9,Food & Dining,debit,0,demo
+SYN-000363,2025-05-23 14:36:14,HP Petrol Pump,HP Petrol Pump,1091.64,Fuel,debit,0,demo
+SYN-000364,2025-05-23 14:55:12,Reliance Smart PVT LTD,Reliance Smart,2583.17,Groceries,debit,0,demo
+SYN-000365,2025-05-23 16:36:11,RELIANCE SMART,Reliance Smart,497.07,Groceries,debit,0,demo
+SYN-000366,2025-05-23 19:22:54,Ola MUMBAI,Ola,104.63,Transport,debit,0,demo
+SYN-000367,2025-05-23 19:45:03,Unacademy*ORDER,Unacademy,847.67,Education,debit,0,demo
+SYN-000368,2025-05-23 22:27:15,NETFLIX,Netflix,445.45,Entertainment,debit,0,demo
+SYN-000369,2025-05-24 00:35:48,UBER,Uber,65.78,Transport,debit,0,demo
+SYN-000370,2025-05-24 07:03:27,FASTag Recharge PUNE,FASTag Recharge,105.55,Transport,debit,0,demo
+SYN-000371,2025-05-24 07:52:41,Udemy,Udemy,1692.53,Education,debit,0,demo
+SYN-000372,2025-05-24 08:43:34,Domino's Pizza PVT LTD,Domino's Pizza,357.06,Food & Dining,debit,0,demo
+SYN-000373,2025-05-24 09:41:07,MCDONALD'S MUMBAI,McDonald's,171.1,Food & Dining,debit,0,demo
+SYN-000374,2025-05-24 09:59:16,DMart PVT LTD,DMart,391.42,Groceries,debit,0,demo
+SYN-000375,2025-05-24 13:19:03,Barbeque Nation,Barbeque Nation,700.14,Food & Dining,debit,0,demo
+SYN-000376,2025-05-24 20:05:32,Flipkart,Flipkart,587.43,Shopping,debit,0,demo
+SYN-000377,2025-05-25 07:05:10,FASTag Recharge UPI,FASTag Recharge,299.2,Transport,debit,0,demo
+SYN-000378,2025-05-25 08:16:50,Decathlon,Decathlon,800.19,Shopping,debit,0,demo
+SYN-000379,2025-05-25 08:43:08,PARADISE BIRYANI,Paradise Biryani,491.3,Food & Dining,debit,0,demo
+SYN-000380,2025-05-25 16:05:34,PMPML Bus Pass ONLINE,PMPML Bus Pass,161.94,Transport,debit,0,demo
+SYN-000381,2025-05-25 20:38:50,PUNE METRO MUMBAI,Pune Metro,209.07,Transport,debit,0,demo
+SYN-000382,2025-05-26 07:04:17,BIGBASKET,BigBasket,360.8,Groceries,debit,0,demo
+SYN-000383,2025-05-26 09:33:16,Barbeque Nation PVT LTD,Barbeque Nation,467.34,Food & Dining,debit,0,demo
+SYN-000384,2025-05-26 13:02:05,Reliance Smart,Reliance Smart,359.51,Groceries,debit,0,demo
+SYN-000385,2025-05-26 13:19:56,BURGER KING BLR,Burger King,4944.55,Food & Dining,debit,1,demo
+SYN-000386,2025-05-26 17:05:00,CHAI POINT,Chai Point,217.96,Food & Dining,debit,0,demo
+SYN-000387,2025-05-26 18:32:57,MYNTRA,Myntra,2661.54,Shopping,debit,0,demo
+SYN-000388,2025-05-26 22:35:41,Myntra UPI,Myntra,932.54,Shopping,debit,0,demo
+SYN-000389,2025-05-27 07:03:28,Local Kirana Store BLR,Local Kirana Store,496.53,Groceries,debit,0,demo
+SYN-000390,2025-05-27 07:56:26,BigBasket,BigBasket,375.49,Groceries,debit,0,demo
+SYN-000391,2025-05-27 14:21:43,Starbucks BLR,Starbucks,1343.36,Food & Dining,debit,1,demo
+SYN-000392,2025-05-27 18:32:26,DMart,DMart,1255.6,Groceries,debit,0,demo
+SYN-000393,2025-05-28 06:51:21,FASTAG RECHARGE BLR,FASTag Recharge,182.54,Transport,debit,0,demo
+SYN-000394,2025-05-28 08:41:51,Udemy,Udemy,993.97,Education,debit,0,demo
+SYN-000395,2025-05-28 09:41:23,PMPML Bus Pass,PMPML Bus Pass,122.9,Transport,debit,0,demo
+SYN-000396,2025-05-28 10:06:27,Zomato*ORDER,Zomato,313.22,Food & Dining,debit,0,demo
+SYN-000397,2025-05-28 14:28:10,LOCAL KIRANA STORE*ORDER,Local Kirana Store,1030.85,Groceries,debit,0,demo
+SYN-000398,2025-05-28 17:30:52,RedBus BLR,RedBus,1824.09,Travel,debit,0,demo
+SYN-000399,2025-05-28 17:52:54,McDonald's BLR,McDonald's,175.5,Food & Dining,debit,0,demo
+SYN-000400,2025-05-28 19:17:28,HP PETROL PUMP ONLINE,HP Petrol Pump,3537.08,Fuel,debit,0,demo
+SYN-000401,2025-05-28 20:23:31,DOMINO'S PIZZA,Domino's Pizza,260.05,Food & Dining,debit,0,demo
+SYN-000402,2025-05-28 22:16:04,STARBUCKS,Starbucks,386.23,Food & Dining,debit,0,demo
+SYN-000403,2025-05-28 22:26:52,Ajio,Ajio,956.93,Shopping,debit,0,demo
+SYN-000404,2025-05-29 08:04:59,PUNE METRO PUNE,Pune Metro,102.21,Transport,debit,0,demo
+SYN-000405,2025-05-29 09:40:15,Uber PUNE,Uber,150.88,Transport,debit,0,demo
+SYN-000406,2025-05-29 12:13:03,McDonald's UPI,McDonald's,130.7,Food & Dining,debit,0,demo
+SYN-000407,2025-05-29 12:42:54,Priya Patil BLR,Priya Patil,127.8,Transfers,debit,0,demo
+SYN-000408,2025-05-29 15:18:48,Ajio MUMBAI,Ajio,276.38,Shopping,debit,0,demo
+SYN-000409,2025-05-29 15:24:21,BigBasket BLR,BigBasket,723.09,Groceries,debit,0,demo
+SYN-000410,2025-05-29 15:44:37,PRIYA PATIL MUMBAI,Priya Patil,779.53,Transfers,debit,0,demo
+SYN-000411,2025-05-29 16:00:09,PMPML Bus Pass ONLINE,PMPML Bus Pass,97.19,Transport,debit,0,demo
+SYN-000412,2025-05-29 16:27:20,Indian Oil,Indian Oil,949.52,Fuel,debit,0,demo
+SYN-000413,2025-05-29 17:15:02,Ola,Ola,80.21,Transport,debit,0,demo
+SYN-000414,2025-05-30 14:10:48,More Supermarket UPI,More Supermarket,439.72,Groceries,debit,0,demo
+SYN-000415,2025-05-30 18:00:58,Chai Point UPI,Chai Point,300.33,Food & Dining,debit,0,demo
+SYN-000416,2025-05-30 19:42:14,Reliance Smart ONLINE,Reliance Smart,248.13,Groceries,debit,0,demo
+SYN-000417,2025-05-30 21:43:20,DOMINO'S PIZZA PUNE,Domino's Pizza,331.74,Food & Dining,debit,0,demo
+SYN-000418,2025-05-31 07:51:38,Ola BLR,Ola,328.42,Transport,debit,0,demo
+SYN-000419,2025-05-31 16:09:17,Swiggy UPI,Swiggy,930.57,Food & Dining,debit,0,demo
+SYN-000420,2025-05-31 17:28:13,APOLLO PHARMACY PUNE,Apollo Pharmacy,751.66,Health,debit,0,demo
+SYN-000421,2025-05-31 20:13:39,Rapido MUMBAI,Rapido,63.6,Transport,debit,0,demo
+SYN-000422,2025-05-31 22:37:31,Ajio UPI,Ajio,920.4,Shopping,debit,0,demo
+SYN-000423,2025-06-01 09:09:17,RAPIDO ONLINE,Rapido,185.75,Transport,debit,0,demo
+SYN-000424,2025-06-01 09:14:15,BLINKIT,Blinkit,374.17,Groceries,debit,0,demo
+SYN-000425,2025-06-01 12:50:20,Uber BLR,Uber,155.69,Transport,debit,0,demo
+SYN-000426,2025-06-01 13:29:23,ZOMATO,Zomato,289.64,Food & Dining,debit,0,demo
+SYN-000427,2025-06-01 18:11:45,UBER ONLINE,Uber,366.84,Transport,debit,0,demo
+SYN-000428,2025-06-01 20:47:35,McDonald's UPI,McDonald's,279.89,Food & Dining,debit,0,demo
+SYN-000429,2025-06-01 21:05:28,Starbucks ONLINE,Starbucks,226.84,Food & Dining,debit,0,demo
+SYN-000430,2025-06-01 21:32:42,HOTSTAR,Hotstar,308.28,Entertainment,debit,0,demo
+SYN-000431,2025-06-01 22:26:15,DOMINO'S PIZZA,Domino's Pizza,409.07,Food & Dining,debit,0,demo
+SYN-000432,2025-06-02 09:47:22,FASTAG RECHARGE PUNE,FASTag Recharge,135.9,Transport,debit,0,demo
+SYN-000433,2025-06-02 11:18:45,PARADISE BIRYANI PUNE,Paradise Biryani,510.96,Food & Dining,debit,0,demo
+SYN-000434,2025-06-02 12:12:58,ZEPTO PUNE,Zepto,681.33,Groceries,debit,0,demo
+SYN-000435,2025-06-02 14:52:13,Burger King,Burger King,229.0,Food & Dining,debit,0,demo
+SYN-000436,2025-06-02 17:29:45,Decathlon,Decathlon,3360.81,Shopping,debit,0,demo
+SYN-000437,2025-06-03 08:01:25,STARBUCKS BLR,Starbucks,115.51,Food & Dining,debit,0,demo
+SYN-000438,2025-06-03 08:51:00,UBER,Uber,121.75,Transport,debit,0,demo
+SYN-000439,2025-06-03 10:05:45,Shell Fuel Station MUMBAI,Shell Fuel Station,1131.14,Fuel,debit,0,demo
+SYN-000440,2025-06-03 10:19:48,McDonald's MUMBAI,McDonald's,383.32,Food & Dining,debit,0,demo
+SYN-000441,2025-06-03 10:42:32,DMart ONLINE,DMart,615.71,Groceries,debit,0,demo
+SYN-000442,2025-06-03 11:39:39,Monthly Rent Landlord ONLINE,Monthly Rent Landlord,14686.0,Rent & EMI,debit,0,demo
+SYN-000443,2025-06-03 13:42:48,PRIYA PATIL UPI,Priya Patil,954.44,Transfers,debit,0,demo
+SYN-000444,2025-06-03 13:51:43,Reliance Smart PVT LTD,Reliance Smart,554.92,Groceries,debit,0,demo
+SYN-000445,2025-06-03 14:10:13,Local Kirana Store,Local Kirana Store,1476.48,Groceries,debit,0,demo
+SYN-000446,2025-06-03 20:19:18,Coursera,Coursera,2941.01,Education,debit,0,demo
+SYN-000447,2025-06-03 20:59:53,Paradise Biryani PVT LTD,Paradise Biryani,328.26,Food & Dining,debit,0,demo
+SYN-000448,2025-06-04 13:01:06,Swiggy BLR,Swiggy,290.07,Food & Dining,debit,0,demo
+SYN-000449,2025-06-04 20:24:07,MCDONALD'S,McDonald's,295.13,Food & Dining,debit,0,demo
+SYN-000450,2025-06-04 22:47:50,FLIPKART,Flipkart,2280.27,Shopping,debit,0,demo
+SYN-000451,2025-06-04 22:57:55,ZOMATO PUNE,Zomato,311.24,Food & Dining,debit,0,demo
+SYN-000452,2025-06-05 07:40:13,Tata Power ONLINE,Tata Power,1207.51,Bills & Utilities,debit,0,demo
+SYN-000453,2025-06-05 09:23:15,FASTAG RECHARGE,FASTag Recharge,282.45,Transport,debit,0,demo
+SYN-000454,2025-06-05 16:37:33,CHAI POINT MUMBAI,Chai Point,261.56,Food & Dining,debit,0,demo
+SYN-000455,2025-06-05 19:02:26,Paradise Biryani,Paradise Biryani,226.06,Food & Dining,debit,0,demo
+SYN-000456,2025-06-05 19:36:22,SWIGGY UPI,Swiggy,295.5,Food & Dining,debit,0,demo
+SYN-000457,2025-06-05 20:32:07,Chai Point PUNE,Chai Point,246.55,Food & Dining,debit,0,demo
+SYN-000458,2025-06-06 11:24:32,MakeMyTrip,MakeMyTrip,1679.65,Travel,debit,0,demo
+SYN-000459,2025-06-06 13:58:34,Ola ONLINE,Ola,203.1,Transport,debit,0,demo
+SYN-000460,2025-06-06 21:01:21,Uber UPI,Uber,105.16,Transport,debit,0,demo
+SYN-000461,2025-06-07 07:08:58,HDFC HOME LOAN EMI*ORDER,HDFC Home Loan EMI,9931.0,Rent & EMI,debit,0,demo
+SYN-000462,2025-06-07 08:11:19,Paradise Biryani*ORDER,Paradise Biryani,212.77,Food & Dining,debit,0,demo
+SYN-000463,2025-06-07 09:54:47,SWIGGY BLR,Swiggy,291.5,Food & Dining,debit,0,demo
+SYN-000464,2025-06-07 11:29:11,Myntra MUMBAI,Myntra,796.34,Shopping,debit,0,demo
+SYN-000465,2025-06-07 12:57:45,Indian Oil UPI,Indian Oil,1540.74,Fuel,debit,0,demo
+SYN-000466,2025-06-07 13:55:18,Domino's Pizza BLR,Domino's Pizza,208.97,Food & Dining,debit,0,demo
+SYN-000467,2025-06-07 17:15:17,SWIGGY*ORDER,Swiggy,88.63,Food & Dining,debit,0,demo
+SYN-000468,2025-06-07 17:18:07,MYNTRA*ORDER,Myntra,1115.54,Shopping,debit,0,demo
+SYN-000469,2025-06-07 17:28:17,SWIGGY PUNE,Swiggy,630.12,Food & Dining,debit,0,demo
+SYN-000470,2025-06-07 17:32:46,Paradise Biryani MUMBAI,Paradise Biryani,363.35,Food & Dining,debit,0,demo
+SYN-000471,2025-06-08 08:19:14,Barbeque Nation,Barbeque Nation,138.52,Food & Dining,debit,0,demo
+SYN-000472,2025-06-08 08:36:59,OLA,Ola,159.89,Transport,debit,0,demo
+SYN-000473,2025-06-08 12:28:28,ZOMATO ONLINE,Zomato,150.78,Food & Dining,debit,0,demo
+SYN-000474,2025-06-08 15:21:24,BLINKIT,Blinkit,1463.42,Groceries,debit,0,demo
+SYN-000475,2025-06-08 17:05:53,CROMA,Croma,352.71,Shopping,debit,0,demo
+SYN-000476,2025-06-08 19:32:39,SPOTIFY PUNE,Spotify,211.71,Entertainment,debit,0,demo
+SYN-000477,2025-06-08 19:39:38,PVR CINEMAS ONLINE,PVR Cinemas,718.94,Entertainment,debit,0,demo
+SYN-000478,2025-06-09 12:22:26,Chai Point ONLINE,Chai Point,106.35,Food & Dining,debit,0,demo
+SYN-000479,2025-06-09 15:49:11,MCDONALD'S,McDonald's,668.78,Food & Dining,debit,0,demo
+SYN-000480,2025-06-09 15:54:46,MORE SUPERMARKET PUNE,More Supermarket,776.37,Groceries,debit,0,demo
+SYN-000481,2025-06-09 21:58:45,STARBUCKS,Starbucks,180.17,Food & Dining,debit,0,demo
+SYN-000482,2025-06-10 08:42:35,LOCAL KIRANA STORE ONLINE,Local Kirana Store,1827.44,Groceries,debit,0,demo
+SYN-000483,2025-06-10 09:45:26,BURGER KING,Burger King,223.86,Food & Dining,debit,0,demo
+SYN-000484,2025-06-10 15:01:04,Rapido PVT LTD,Rapido,137.39,Transport,debit,0,demo
+SYN-000485,2025-06-10 17:51:31,Rapido MUMBAI,Rapido,82.2,Transport,debit,0,demo
+SYN-000486,2025-06-10 18:17:26,DMart BLR,DMart,861.6,Groceries,debit,0,demo
+SYN-000487,2025-06-10 18:55:01,BARBEQUE NATION*ORDER,Barbeque Nation,270.59,Food & Dining,debit,0,demo
+SYN-000488,2025-06-10 19:54:46,PMPML Bus Pass*ORDER,PMPML Bus Pass,523.72,Transport,debit,0,demo
+SYN-000489,2025-06-10 20:23:36,Rapido,Rapido,67.16,Transport,debit,0,demo
+SYN-000490,2025-06-11 07:04:14,Ola,Ola,68.76,Transport,debit,0,demo
+SYN-000491,2025-06-11 08:27:39,Burger King BLR,Burger King,226.49,Food & Dining,debit,0,demo
+SYN-000492,2025-06-11 14:38:42,Zomato,Zomato,94.62,Food & Dining,debit,0,demo
+SYN-000493,2025-06-11 15:53:46,Reliance Smart,Reliance Smart,1203.14,Groceries,debit,0,demo
+SYN-000494,2025-06-11 18:26:43,Domino's Pizza BLR,Domino's Pizza,473.77,Food & Dining,refund,0,demo
+SYN-000495,2025-06-11 19:16:55,FASTAG RECHARGE,FASTag Recharge,122.71,Transport,debit,0,demo
+SYN-000496,2025-06-11 19:44:13,NETFLIX,Netflix,356.32,Entertainment,debit,0,demo
+SYN-000497,2025-06-11 20:17:07,Blinkit BLR,Blinkit,512.65,Groceries,debit,0,demo
+SYN-000498,2025-06-12 07:27:55,PharmEasy,PharmEasy,177.63,Health,debit,0,demo
+SYN-000499,2025-06-12 08:52:53,PMPML BUS PASS,PMPML Bus Pass,257.74,Transport,debit,0,demo
+SYN-000500,2025-06-12 13:48:16,Hotstar,Hotstar,211.58,Entertainment,debit,0,demo
+SYN-000501,2025-06-12 15:04:15,ZEPTO*ORDER,Zepto,356.73,Groceries,debit,0,demo
+SYN-000502,2025-06-12 15:46:33,Indian Oil,Indian Oil,842.92,Fuel,debit,0,demo
+SYN-000503,2025-06-12 16:49:27,TATA POWER BLR,Tata Power,278.82,Bills & Utilities,debit,0,demo
+SYN-000504,2025-06-13 07:33:46,Rapido ONLINE,Rapido,274.49,Transport,debit,0,demo
+SYN-000505,2025-06-13 08:56:52,MEDPLUS MUMBAI,MedPlus,229.65,Health,debit,0,demo
+SYN-000506,2025-06-13 12:35:17,Blinkit*ORDER,Blinkit,786.78,Groceries,debit,0,demo
+SYN-000507,2025-06-13 14:51:35,PARADISE BIRYANI UPI,Paradise Biryani,207.72,Food & Dining,refund,0,demo
+SYN-000508,2025-06-13 17:33:40,Shell Fuel Station,Shell Fuel Station,3770.4,Fuel,debit,0,demo
+SYN-000509,2025-06-13 19:07:56,BARBEQUE NATION,Barbeque Nation,395.32,Food & Dining,debit,0,demo
+SYN-000510,2025-06-13 19:15:26,Ola*ORDER,Ola,130.27,Transport,debit,0,demo
+SYN-000511,2025-06-13 23:28:42,STARBUCKS PVT LTD,Starbucks,212.28,Food & Dining,debit,0,demo
+SYN-000512,2025-06-13 23:36:15,Paradise Biryani,Paradise Biryani,502.9,Food & Dining,debit,0,demo
+SYN-000513,2025-06-14 08:16:54,NYKAA BLR,Nykaa,2643.82,Shopping,debit,0,demo
+SYN-000514,2025-06-14 09:43:32,Shell Fuel Station,Shell Fuel Station,934.61,Fuel,debit,0,demo
+SYN-000515,2025-06-14 11:07:05,LOCAL KIRANA STORE,Local Kirana Store,582.02,Groceries,debit,0,demo
+SYN-000516,2025-06-14 13:44:45,Reliance Smart BLR,Reliance Smart,1609.46,Groceries,debit,0,demo
+SYN-000517,2025-06-14 15:21:36,HP PETROL PUMP,HP Petrol Pump,886.32,Fuel,debit,0,demo
+SYN-000518,2025-06-14 16:07:46,RELIANCE SMART BLR,Reliance Smart,1094.05,Groceries,debit,0,demo
+SYN-000519,2025-06-14 17:49:59,CHAI POINT,Chai Point,226.62,Food & Dining,debit,0,demo
+SYN-000520,2025-06-14 18:14:20,Swiggy ONLINE,Swiggy,179.76,Food & Dining,debit,0,demo
+SYN-000521,2025-06-14 20:01:46,Ola PUNE,Ola,121.26,Transport,debit,0,demo
+SYN-000522,2025-06-14 21:09:38,DECATHLON,Decathlon,5862.91,Shopping,debit,0,demo
+SYN-000523,2025-06-15 12:01:48,DOMINO'S PIZZA ONLINE,Domino's Pizza,568.56,Food & Dining,debit,0,demo
+SYN-000524,2025-06-15 12:22:17,Pune Metro BLR,Pune Metro,104.66,Transport,debit,0,demo
+SYN-000525,2025-06-15 17:14:20,ZEPTO PUNE,Zepto,919.08,Groceries,debit,0,demo
+SYN-000526,2025-06-15 17:19:39,BOOKMYSHOW,BookMyShow,1130.88,Entertainment,debit,0,demo
+SYN-000527,2025-06-15 18:16:04,Bookstore Pune,Bookstore Pune,828.87,Education,debit,0,demo
+SYN-000528,2025-06-15 19:13:15,DOMINO'S PIZZA PUNE,Domino's Pizza,215.85,Food & Dining,debit,0,demo
+SYN-000529,2025-06-15 21:39:19,PMPML BUS PASS BLR,PMPML Bus Pass,191.16,Transport,debit,0,demo
+SYN-000530,2025-06-16 09:45:44,PMPML Bus Pass,PMPML Bus Pass,83.22,Transport,debit,0,demo
+SYN-000531,2025-06-16 14:43:50,HP Petrol Pump,HP Petrol Pump,940.67,Fuel,debit,0,demo
+SYN-000532,2025-06-16 16:29:05,Swiggy UPI,Swiggy,168.89,Food & Dining,debit,0,demo
+SYN-000533,2025-06-16 17:51:44,BARBEQUE NATION,Barbeque Nation,130.63,Food & Dining,debit,0,demo
+SYN-000534,2025-06-16 19:27:27,BARBEQUE NATION PUNE,Barbeque Nation,311.58,Food & Dining,debit,0,demo
+SYN-000535,2025-06-16 20:19:46,ZOMATO BLR,Zomato,238.66,Food & Dining,debit,0,demo
+SYN-000536,2025-06-16 21:16:10,McDonald's,McDonald's,415.49,Food & Dining,debit,0,demo
+SYN-000537,2025-06-17 08:01:41,ZOMATO MUMBAI,Zomato,501.83,Food & Dining,debit,0,demo
+SYN-000538,2025-06-17 11:50:18,PharmEasy PVT LTD,PharmEasy,554.35,Health,debit,0,demo
+SYN-000539,2025-06-17 18:46:23,FASTag Recharge,FASTag Recharge,62.5,Transport,debit,0,demo
+SYN-000540,2025-06-17 19:45:38,INOX BLR,Inox,671.64,Entertainment,debit,0,demo
+SYN-000541,2025-06-17 20:40:04,Amit Kulkarni BLR,Amit Kulkarni,607.13,Transfers,debit,0,demo
+SYN-000542,2025-06-17 23:15:27,Zomato,Zomato,182.58,Food & Dining,debit,0,demo
+SYN-000543,2025-06-18 08:08:33,PMPML BUS PASS MUMBAI,PMPML Bus Pass,300.36,Transport,debit,0,demo
+SYN-000544,2025-06-18 13:23:20,Swiggy ONLINE,Swiggy,150.38,Food & Dining,debit,0,demo
+SYN-000545,2025-06-18 17:13:06,LOCAL KIRANA STORE ONLINE,Local Kirana Store,8927.57,Groceries,debit,1,demo
+SYN-000546,2025-06-18 20:12:07,SWIGGY ONLINE,Swiggy,268.32,Food & Dining,debit,0,demo
+SYN-000547,2025-06-18 20:38:30,Pune Metro,Pune Metro,117.72,Transport,debit,0,demo
+SYN-000548,2025-06-19 07:25:24,PMPML Bus Pass PVT LTD,PMPML Bus Pass,295.11,Transport,debit,0,demo
+SYN-000549,2025-06-19 07:41:24,Ola MUMBAI,Ola,173.58,Transport,debit,0,demo
+SYN-000550,2025-06-19 10:59:11,DMart,DMart,983.69,Groceries,debit,0,demo
+SYN-000551,2025-06-19 13:41:58,SWIGGY,Swiggy,375.36,Food & Dining,debit,0,demo
+SYN-000552,2025-06-19 21:16:26,NYKAA PUNE,Nykaa,1841.59,Shopping,debit,0,demo
+SYN-000553,2025-06-20 09:20:27,Jio Recharge,Jio Recharge,839.54,Bills & Utilities,debit,0,demo
+SYN-000554,2025-06-20 13:46:58,LOCAL KIRANA STORE MUMBAI,Local Kirana Store,880.51,Groceries,debit,0,demo
+SYN-000555,2025-06-20 16:14:47,Burger King PVT LTD,Burger King,246.14,Food & Dining,debit,0,demo
+SYN-000556,2025-06-20 20:44:16,Chai Point MUMBAI,Chai Point,379.77,Food & Dining,debit,0,demo
+SYN-000557,2025-06-21 08:02:34,BLINKIT*ORDER,Blinkit,349.66,Groceries,debit,0,demo
+SYN-000558,2025-06-21 08:39:44,PMPML Bus Pass,PMPML Bus Pass,79.43,Transport,debit,0,demo
+SYN-000559,2025-06-21 09:38:01,ZEPTO,Zepto,1079.93,Groceries,debit,0,demo
+SYN-000560,2025-06-21 10:31:11,Blinkit MUMBAI,Blinkit,316.5,Groceries,debit,0,demo
+SYN-000561,2025-06-21 12:36:46,PARADISE BIRYANI PUNE,Paradise Biryani,653.08,Food & Dining,debit,0,demo
+SYN-000562,2025-06-21 19:24:24,BURGER KING ONLINE,Burger King,221.85,Food & Dining,debit,0,demo
+SYN-000563,2025-06-21 20:30:28,OLA ONLINE,Ola,136.49,Transport,debit,0,demo
+SYN-000564,2025-06-22 08:27:58,Domino's Pizza UPI,Domino's Pizza,158.0,Food & Dining,debit,0,demo
+SYN-000565,2025-06-22 09:40:10,UBER PUNE,Uber,373.72,Transport,debit,0,demo
+SYN-000566,2025-06-22 10:10:50,FASTag Recharge UPI,FASTag Recharge,194.94,Transport,debit,0,demo
+SYN-000567,2025-06-22 10:25:00,MedPlus PUNE,MedPlus,359.31,Health,debit,0,demo
+SYN-000568,2025-06-22 10:30:54,MORE SUPERMARKET BLR,More Supermarket,1045.95,Groceries,debit,0,demo
+SYN-000569,2025-06-22 11:28:33,STARBUCKS UPI,Starbucks,777.5,Food & Dining,debit,0,demo
+SYN-000570,2025-06-22 14:34:12,Chai Point*ORDER,Chai Point,370.27,Food & Dining,debit,0,demo
+SYN-000571,2025-06-22 17:01:55,BARBEQUE NATION ONLINE,Barbeque Nation,372.35,Food & Dining,debit,0,demo
+SYN-000572,2025-06-22 22:52:42,Paradise Biryani UPI,Paradise Biryani,207.57,Food & Dining,debit,0,demo
+SYN-000573,2025-06-23 08:56:41,ZOMATO*ORDER,Zomato,500.5,Food & Dining,debit,0,demo
+SYN-000574,2025-06-23 17:26:31,Rapido*ORDER,Rapido,59.38,Transport,debit,0,demo
+SYN-000575,2025-06-23 17:53:56,ZOMATO UPI,Zomato,288.57,Food & Dining,debit,0,demo
+SYN-000576,2025-06-24 09:16:39,MORE SUPERMARKET MUMBAI,More Supermarket,644.43,Groceries,debit,0,demo
+SYN-000577,2025-06-24 09:43:31,FASTAG RECHARGE,FASTag Recharge,128.16,Transport,debit,0,demo
+SYN-000578,2025-06-24 10:51:04,COURSERA PUNE,Coursera,268.69,Education,debit,0,demo
+SYN-000579,2025-06-24 17:17:53,McDonald's PVT LTD,McDonald's,380.15,Food & Dining,debit,0,demo
+SYN-000580,2025-06-24 17:44:35,ZEPTO ONLINE,Zepto,852.08,Groceries,debit,0,demo
+SYN-000581,2025-06-24 18:37:16,FASTAG RECHARGE,FASTag Recharge,111.01,Transport,debit,0,demo
+SYN-000582,2025-06-24 20:23:59,BARBEQUE NATION,Barbeque Nation,74.49,Food & Dining,debit,0,demo
+SYN-000583,2025-06-24 20:28:59,Zomato BLR,Zomato,156.03,Food & Dining,debit,0,demo
+SYN-000584,2025-06-24 21:07:27,Starbucks,Starbucks,440.06,Food & Dining,debit,0,demo
+SYN-000585,2025-06-24 21:35:48,AMAZON*ORDER,Amazon,765.84,Shopping,debit,0,demo
+SYN-000586,2025-06-25 07:22:34,Swiggy,Swiggy,525.64,Food & Dining,debit,0,demo
+SYN-000587,2025-06-25 08:18:14,PMPML Bus Pass PUNE,PMPML Bus Pass,208.81,Transport,debit,0,demo
+SYN-000588,2025-06-25 08:51:29,MYNTRA PUNE,Myntra,1270.71,Shopping,debit,0,demo
+SYN-000589,2025-06-25 10:27:46,Uber PVT LTD,Uber,58.1,Transport,debit,0,demo
+SYN-000590,2025-06-26 08:26:41,MCDONALD'S*ORDER,McDonald's,264.14,Food & Dining,debit,0,demo
+SYN-000591,2025-06-26 09:18:25,HP PETROL PUMP,HP Petrol Pump,1281.23,Fuel,debit,0,demo
+SYN-000592,2025-06-26 09:35:06,PUNE METRO,Pune Metro,102.91,Transport,debit,0,demo
+SYN-000593,2025-06-26 12:31:58,MCDONALD'S UPI,McDonald's,142.78,Food & Dining,debit,0,demo
+SYN-000594,2025-06-26 14:26:22,Local Kirana Store PVT LTD,Local Kirana Store,497.48,Groceries,debit,0,demo
+SYN-000595,2025-06-26 16:36:22,Ola PVT LTD,Ola,287.07,Transport,debit,0,demo
+SYN-000596,2025-06-26 23:13:29,Decathlon BLR,Decathlon,1900.68,Shopping,debit,0,demo
+SYN-000597,2025-06-27 09:27:35,Ola ONLINE,Ola,133.64,Transport,debit,0,demo
+SYN-000598,2025-06-27 13:08:17,CHAI POINT BLR,Chai Point,211.03,Food & Dining,debit,0,demo
+SYN-000599,2025-06-28 07:36:13,BARBEQUE NATION MUMBAI,Barbeque Nation,910.16,Food & Dining,debit,0,demo
+SYN-000600,2025-06-28 08:28:31,OLA,Ola,382.34,Transport,debit,0,demo
+SYN-000601,2025-06-28 09:55:48,Swiggy UPI,Swiggy,578.79,Food & Dining,debit,0,demo
+SYN-000602,2025-06-28 12:33:34,BLINKIT,Blinkit,840.55,Groceries,debit,0,demo
+SYN-000603,2025-06-28 14:45:27,Swiggy PUNE,Swiggy,147.07,Food & Dining,debit,0,demo
+SYN-000604,2025-06-28 17:50:25,Burger King*ORDER,Burger King,504.37,Food & Dining,debit,0,demo
+SYN-000605,2025-06-28 19:37:33,PUNE METRO PUNE,Pune Metro,237.86,Transport,debit,0,demo
+SYN-000606,2025-06-28 19:53:35,Uber PVT LTD,Uber,29.0,Transport,debit,0,demo
+SYN-000607,2025-06-28 20:38:58,PARADISE BIRYANI PVT LTD,Paradise Biryani,435.82,Food & Dining,debit,0,demo
+SYN-000608,2025-06-29 08:11:01,Domino's Pizza BLR,Domino's Pizza,325.53,Food & Dining,debit,0,demo
+SYN-000609,2025-06-29 08:27:08,BOOKSTORE PUNE ONLINE,Bookstore Pune,380.18,Education,debit,0,demo
+SYN-000610,2025-06-29 12:20:12,BLINKIT BLR,Blinkit,665.41,Groceries,debit,0,demo
+SYN-000611,2025-06-29 13:00:20,MCDONALD'S,McDonald's,179.77,Food & Dining,debit,0,demo
+SYN-000612,2025-06-29 13:42:42,MCDONALD'S PVT LTD,McDonald's,319.47,Food & Dining,debit,0,demo
+SYN-000613,2025-06-29 14:38:30,MCDONALD'S PUNE,McDonald's,118.37,Food & Dining,debit,0,demo
+SYN-000614,2025-06-29 14:40:09,Blinkit*ORDER,Blinkit,1351.47,Groceries,debit,0,demo
+SYN-000615,2025-07-01 12:24:35,INDIAN OIL*ORDER,Indian Oil,1105.26,Fuel,debit,0,demo
+SYN-000616,2025-07-02 05:37:57,RAPIDO,Rapido,845.04,Transport,debit,0,demo
+SYN-000617,2025-07-02 08:05:04,FASTAG RECHARGE*ORDER,FASTag Recharge,323.03,Transport,debit,0,demo
+SYN-000618,2025-07-02 09:45:55,FASTag Recharge UPI,FASTag Recharge,315.52,Transport,debit,0,demo
+SYN-000619,2025-07-02 09:49:39,Burger King,Burger King,681.0,Food & Dining,debit,0,demo
+SYN-000620,2025-07-02 11:05:51,PRIYA PATIL PVT LTD,Priya Patil,533.13,Transfers,debit,0,demo
+SYN-000621,2025-07-02 19:33:30,PMPML BUS PASS*ORDER,PMPML Bus Pass,92.06,Transport,debit,0,demo
+SYN-000622,2025-07-02 19:35:52,DOMINO'S PIZZA PVT LTD,Domino's Pizza,414.14,Food & Dining,debit,0,demo
+SYN-000623,2025-07-02 19:40:59,RAPIDO BLR,Rapido,132.48,Transport,debit,0,demo
+SYN-000624,2025-07-02 20:52:21,MCDONALD'S MUMBAI,McDonald's,150.87,Food & Dining,debit,0,demo
+SYN-000625,2025-07-02 21:18:10,OLA PUNE,Ola,39.3,Transport,debit,0,demo
+SYN-000626,2025-07-03 10:43:35,Bajaj Finserv EMI PVT LTD,Bajaj Finserv EMI,25467.0,Rent & EMI,debit,0,demo
+SYN-000627,2025-07-03 10:46:11,Rahul Sharma,Rahul Sharma,800.7,Transfers,debit,0,demo
+SYN-000628,2025-07-03 17:17:41,FASTag Recharge UPI,FASTag Recharge,243.97,Transport,debit,0,demo
+SYN-000629,2025-07-03 18:49:52,Ola PUNE,Ola,193.27,Transport,debit,0,demo
+SYN-000630,2025-07-03 19:54:37,DECATHLON BLR,Decathlon,2202.54,Shopping,debit,0,demo
+SYN-000631,2025-07-03 20:49:35,NETFLIX,Netflix,659.12,Entertainment,debit,0,demo
+SYN-000632,2025-07-03 21:38:50,Myntra,Myntra,542.94,Shopping,debit,0,demo
+SYN-000633,2025-07-03 22:26:35,BURGER KING UPI,Burger King,129.05,Food & Dining,debit,0,demo
+SYN-000634,2025-07-04 11:23:45,City Diagnostics Lab UPI,City Diagnostics Lab,1252.05,Health,debit,0,demo
+SYN-000635,2025-07-04 13:09:30,Zomato PVT LTD,Zomato,185.15,Food & Dining,debit,0,demo
+SYN-000636,2025-07-04 14:24:17,MCDONALD'S PUNE,McDonald's,517.08,Food & Dining,debit,0,demo
+SYN-000637,2025-07-04 18:36:00,MAKEMYTRIP MUMBAI,MakeMyTrip,5187.68,Travel,debit,0,demo
+SYN-000638,2025-07-04 19:12:44,Domino's Pizza,Domino's Pizza,342.46,Food & Dining,debit,0,demo
+SYN-000639,2025-07-05 11:53:46,JIO RECHARGE PVT LTD,Jio Recharge,564.78,Bills & Utilities,debit,0,demo
+SYN-000640,2025-07-05 13:05:38,BHARAT PETROLEUM,Bharat Petroleum,1166.7,Fuel,debit,0,demo
+SYN-000641,2025-07-05 13:27:39,AMAZON ONLINE,Amazon,2431.38,Shopping,debit,0,demo
+SYN-000642,2025-07-05 18:06:45,PMPML Bus Pass UPI,PMPML Bus Pass,225.67,Transport,debit,0,demo
+SYN-000643,2025-07-05 19:14:27,Inox PVT LTD,Inox,251.62,Entertainment,debit,0,demo
+SYN-000644,2025-07-05 20:31:01,PMPML BUS PASS*ORDER,PMPML Bus Pass,176.66,Transport,debit,0,demo
+SYN-000645,2025-07-05 22:09:22,Burger King PVT LTD,Burger King,315.38,Food & Dining,debit,0,demo
+SYN-000646,2025-07-05 22:16:24,STARBUCKS PUNE,Starbucks,468.9,Food & Dining,debit,0,demo
+SYN-000647,2025-07-06 09:32:43,McDonald's PUNE,McDonald's,394.24,Food & Dining,debit,0,demo
+SYN-000648,2025-07-06 11:50:50,PharmEasy PUNE,PharmEasy,361.69,Health,debit,0,demo
+SYN-000649,2025-07-06 14:25:03,FLIPKART,Flipkart,566.92,Shopping,debit,0,demo
+SYN-000650,2025-07-06 21:21:28,Starbucks MUMBAI,Starbucks,268.86,Food & Dining,debit,0,demo
+SYN-000651,2025-07-07 09:58:13,Apollo Pharmacy PVT LTD,Apollo Pharmacy,274.19,Health,debit,0,demo
+SYN-000652,2025-07-07 12:17:19,Local Kirana Store PUNE,Local Kirana Store,314.35,Groceries,debit,0,demo
+SYN-000653,2025-07-07 14:33:03,BigBasket ONLINE,BigBasket,1133.78,Groceries,debit,0,demo
+SYN-000654,2025-07-07 15:57:04,HDFC Home Loan EMI,HDFC Home Loan EMI,10861.0,Rent & EMI,debit,0,demo
+SYN-000655,2025-07-07 18:08:15,OLA PUNE,Ola,256.08,Transport,debit,0,demo
+SYN-000656,2025-07-07 20:14:52,Pune Metro,Pune Metro,79.72,Transport,debit,0,demo
+SYN-000657,2025-07-08 06:42:55,RAPIDO*ORDER,Rapido,209.35,Transport,debit,0,demo
+SYN-000658,2025-07-08 11:50:58,UBER,Uber,440.06,Transport,debit,0,demo
+SYN-000659,2025-07-08 18:04:27,Chai Point ONLINE,Chai Point,271.75,Food & Dining,debit,0,demo
+SYN-000660,2025-07-08 18:38:02,Domino's Pizza MUMBAI,Domino's Pizza,187.16,Food & Dining,debit,0,demo
+SYN-000661,2025-07-09 08:12:47,FASTag Recharge UPI,FASTag Recharge,86.31,Transport,debit,0,demo
+SYN-000662,2025-07-09 08:33:07,ZOMATO UPI,Zomato,351.58,Food & Dining,debit,0,demo
+SYN-000663,2025-07-09 14:04:16,MORE SUPERMARKET,More Supermarket,509.07,Groceries,debit,0,demo
+SYN-000664,2025-07-09 14:04:25,Zomato*ORDER,Zomato,175.64,Food & Dining,debit,0,demo
+SYN-000665,2025-07-10 07:04:57,Burger King UPI,Burger King,225.94,Food & Dining,debit,0,demo
+SYN-000666,2025-07-10 09:32:09,DOMINO'S PIZZA UPI,Domino's Pizza,152.86,Food & Dining,debit,0,demo
+SYN-000667,2025-07-10 10:53:46,NYKAA PVT LTD,Nykaa,497.22,Shopping,debit,0,demo
+SYN-000668,2025-07-10 13:52:51,BARBEQUE NATION,Barbeque Nation,550.79,Food & Dining,debit,0,demo
+SYN-000669,2025-07-10 15:38:18,MAKEMYTRIP PVT LTD,MakeMyTrip,1932.41,Travel,debit,0,demo
+SYN-000670,2025-07-10 15:53:45,Hotstar PVT LTD,Hotstar,227.74,Entertainment,debit,0,demo
+SYN-000671,2025-07-10 18:30:34,Domino's Pizza,Domino's Pizza,392.43,Food & Dining,debit,0,demo
+SYN-000672,2025-07-10 18:50:37,DMart*ORDER,DMart,943.59,Groceries,debit,0,demo
+SYN-000673,2025-07-10 20:41:24,Local Kirana Store,Local Kirana Store,1203.31,Groceries,debit,0,demo
+SYN-000674,2025-07-10 21:51:20,BURGER KING PVT LTD,Burger King,209.15,Food & Dining,debit,0,demo
+SYN-000675,2025-07-11 07:46:39,FASTag Recharge BLR,FASTag Recharge,1300.94,Transport,debit,1,demo
+SYN-000676,2025-07-11 08:59:10,ZEPTO MUMBAI,Zepto,1280.14,Groceries,debit,0,demo
+SYN-000677,2025-07-11 13:13:41,Zepto UPI,Zepto,808.6,Groceries,debit,0,demo
+SYN-000678,2025-07-11 13:45:11,DOMINO'S PIZZA,Domino's Pizza,325.61,Food & Dining,debit,0,demo
+SYN-000679,2025-07-11 15:52:47,More Supermarket PVT LTD,More Supermarket,823.05,Groceries,debit,0,demo
+SYN-000680,2025-07-11 17:14:40,Chai Point,Chai Point,245.09,Food & Dining,debit,0,demo
+SYN-000681,2025-07-11 22:28:56,BARBEQUE NATION PUNE,Barbeque Nation,463.61,Food & Dining,debit,0,demo
+SYN-000682,2025-07-12 07:38:59,Airtel Postpaid*ORDER,Airtel Postpaid,297.63,Bills & Utilities,debit,0,demo
+SYN-000683,2025-07-12 08:22:36,Ola,Ola,77.07,Transport,debit,0,demo
+SYN-000684,2025-07-12 10:02:50,Indian Oil BLR,Indian Oil,1724.7,Fuel,debit,0,demo
+SYN-000685,2025-07-12 11:09:43,DMart,DMart,379.68,Groceries,debit,0,demo
+SYN-000686,2025-07-12 13:38:34,HOTSTAR,Hotstar,286.08,Entertainment,debit,0,demo
+SYN-000687,2025-07-12 15:17:20,LOCAL KIRANA STORE*ORDER,Local Kirana Store,2434.83,Groceries,debit,0,demo
+SYN-000688,2025-07-12 20:18:20,Domino's Pizza PUNE,Domino's Pizza,238.89,Food & Dining,debit,0,demo
+SYN-000689,2025-07-12 20:30:38,Barbeque Nation*ORDER,Barbeque Nation,267.16,Food & Dining,debit,0,demo
+SYN-000690,2025-07-12 20:56:42,Pune Metro,Pune Metro,235.56,Transport,debit,0,demo
+SYN-000691,2025-07-13 17:17:42,RAHUL SHARMA,Rahul Sharma,313.75,Transfers,debit,0,demo
+SYN-000692,2025-07-13 17:38:34,Bharat Petroleum,Bharat Petroleum,1828.77,Fuel,debit,0,demo
+SYN-000693,2025-07-13 19:31:12,RAPIDO PVT LTD,Rapido,97.93,Transport,debit,0,demo
+SYN-000694,2025-07-13 20:57:22,BURGER KING,Burger King,140.15,Food & Dining,debit,0,demo
+SYN-000695,2025-07-13 21:05:50,Paradise Biryani BLR,Paradise Biryani,601.84,Food & Dining,debit,0,demo
+SYN-000696,2025-07-14 15:03:31,SPOTIFY PUNE,Spotify,190.82,Entertainment,debit,0,demo
+SYN-000697,2025-07-14 16:14:38,Uber*ORDER,Uber,2408.92,Transport,debit,1,demo
+SYN-000698,2025-07-14 21:49:14,BURGER KING,Burger King,324.99,Food & Dining,debit,0,demo
+SYN-000699,2025-07-15 09:34:30,Amit Kulkarni,Amit Kulkarni,772.0,Transfers,debit,0,demo
+SYN-000700,2025-07-15 12:34:03,Sneha Iyer PVT LTD,Sneha Iyer,1633.24,Transfers,debit,0,demo
+SYN-000701,2025-07-15 13:59:40,DMART,DMart,1133.2,Groceries,debit,0,demo
+SYN-000702,2025-07-15 15:21:24,MedPlus PUNE,MedPlus,670.51,Health,debit,0,demo
+SYN-000703,2025-07-15 19:18:04,DOMINO'S PIZZA,Domino's Pizza,346.8,Food & Dining,debit,0,demo
+SYN-000704,2025-07-15 20:14:08,Domino's Pizza,Domino's Pizza,258.05,Food & Dining,debit,0,demo
+SYN-000705,2025-07-16 07:24:57,FASTAG RECHARGE PVT LTD,FASTag Recharge,389.97,Transport,debit,0,demo
+SYN-000706,2025-07-16 08:08:04,PMPML BUS PASS,PMPML Bus Pass,239.63,Transport,debit,0,demo
+SYN-000707,2025-07-16 12:05:26,Reliance Smart BLR,Reliance Smart,562.92,Groceries,debit,0,demo
+SYN-000708,2025-07-16 12:13:24,Burger King MUMBAI,Burger King,406.22,Food & Dining,refund,0,demo
+SYN-000709,2025-07-16 15:07:54,Domino's Pizza ONLINE,Domino's Pizza,278.71,Food & Dining,debit,0,demo
+SYN-000710,2025-07-16 17:13:21,More Supermarket,More Supermarket,734.35,Groceries,debit,0,demo
+SYN-000711,2025-07-16 19:07:59,Starbucks,Starbucks,589.41,Food & Dining,debit,0,demo
+SYN-000712,2025-07-16 19:31:39,Uber PUNE,Uber,138.32,Transport,debit,0,demo
+SYN-000713,2025-07-16 21:09:34,BARBEQUE NATION ONLINE,Barbeque Nation,948.15,Food & Dining,debit,0,demo
+SYN-000714,2025-07-16 22:58:43,Starbucks,Starbucks,262.2,Food & Dining,debit,0,demo
+SYN-000715,2025-07-17 06:21:10,PMPML BUS PASS PUNE,PMPML Bus Pass,100.42,Transport,debit,0,demo
+SYN-000716,2025-07-17 08:00:02,FASTag Recharge,FASTag Recharge,213.64,Transport,debit,0,demo
+SYN-000717,2025-07-17 09:26:45,Udemy,Udemy,372.59,Education,debit,0,demo
+SYN-000718,2025-07-17 09:36:30,FASTag Recharge PUNE,FASTag Recharge,86.73,Transport,debit,0,demo
+SYN-000719,2025-07-17 10:45:40,UBER,Uber,124.18,Transport,debit,0,demo
+SYN-000720,2025-07-17 13:38:32,BigBasket BLR,BigBasket,702.64,Groceries,debit,0,demo
+SYN-000721,2025-07-17 20:03:03,Burger King*ORDER,Burger King,569.76,Food & Dining,debit,0,demo
+SYN-000722,2025-07-18 03:55:00,Domino's Pizza BLR,Domino's Pizza,186.73,Food & Dining,debit,0,demo
+SYN-000723,2025-07-18 04:35:00,Chai Point MUMBAI,Chai Point,1833.42,Food & Dining,debit,1,demo
+SYN-000724,2025-07-18 09:11:46,Local Kirana Store,Local Kirana Store,471.91,Groceries,debit,0,demo
+SYN-000725,2025-07-18 13:16:12,PARADISE BIRYANI,Paradise Biryani,401.16,Food & Dining,debit,0,demo
+SYN-000726,2025-07-18 14:14:39,SNEHA IYER BLR,Sneha Iyer,687.45,Transfers,debit,0,demo
+SYN-000727,2025-07-18 15:43:42,BigBasket*ORDER,BigBasket,626.31,Groceries,debit,0,demo
+SYN-000728,2025-07-18 18:33:17,MYNTRA,Myntra,1842.13,Shopping,debit,0,demo
+SYN-000729,2025-07-18 20:21:59,McDonald's MUMBAI,McDonald's,706.48,Food & Dining,debit,0,demo
+SYN-000730,2025-07-18 21:39:44,Barbeque Nation MUMBAI,Barbeque Nation,125.07,Food & Dining,debit,0,demo
+SYN-000731,2025-07-19 08:56:21,Indian Oil*ORDER,Indian Oil,893.45,Fuel,debit,0,demo
+SYN-000732,2025-07-19 12:40:29,MORE SUPERMARKET BLR,More Supermarket,1927.91,Groceries,debit,0,demo
+SYN-000733,2025-07-19 15:06:42,BOOKSTORE PUNE,Bookstore Pune,1969.24,Education,debit,0,demo
+SYN-000734,2025-07-19 15:26:57,STARBUCKS MUMBAI,Starbucks,204.69,Food & Dining,debit,0,demo
+SYN-000735,2025-07-19 18:08:39,SWIGGY,Swiggy,334.3,Food & Dining,debit,0,demo
+SYN-000736,2025-07-20 07:02:39,Swiggy,Swiggy,1941.18,Food & Dining,debit,1,demo
+SYN-000737,2025-07-20 10:05:11,Rapido BLR,Rapido,57.95,Transport,debit,0,demo
+SYN-000738,2025-07-20 12:41:03,Amazon BLR,Amazon,1165.75,Shopping,debit,0,demo
+SYN-000739,2025-07-20 17:34:04,ACT Fibernet,ACT Fibernet,790.94,Bills & Utilities,debit,0,demo
+SYN-000740,2025-07-20 18:31:20,Decathlon UPI,Decathlon,658.37,Shopping,debit,0,demo
+SYN-000741,2025-07-20 19:13:44,Croma PVT LTD,Croma,1042.77,Shopping,debit,0,demo
+SYN-000742,2025-07-20 20:48:45,MYNTRA,Myntra,728.79,Shopping,debit,0,demo
+SYN-000743,2025-07-20 21:02:48,Starbucks MUMBAI,Starbucks,251.66,Food & Dining,debit,0,demo
+SYN-000744,2025-07-20 21:20:51,Amazon,Amazon,291.31,Shopping,debit,0,demo
+SYN-000745,2025-07-21 04:28:00,STARBUCKS PVT LTD,Starbucks,1127.39,Food & Dining,debit,1,demo
+SYN-000746,2025-07-21 09:33:52,RAHUL SHARMA,Rahul Sharma,196.68,Transfers,debit,0,demo
+SYN-000747,2025-07-21 09:58:25,CITY DIAGNOSTICS LAB,City Diagnostics Lab,282.94,Health,debit,0,demo
+SYN-000748,2025-07-21 10:58:50,MYNTRA,Myntra,2436.15,Shopping,debit,0,demo
+SYN-000749,2025-07-21 13:19:06,ZEPTO BLR,Zepto,414.79,Groceries,debit,0,demo
+SYN-000750,2025-07-21 14:31:56,LOCAL KIRANA STORE PVT LTD,Local Kirana Store,625.89,Groceries,debit,0,demo
+SYN-000751,2025-07-21 15:46:06,LOCAL KIRANA STORE UPI,Local Kirana Store,494.5,Groceries,debit,0,demo
+SYN-000752,2025-07-21 17:42:21,HOTSTAR*ORDER,Hotstar,853.23,Entertainment,debit,0,demo
+SYN-000753,2025-07-22 03:46:00,Rahul Sharma PVT LTD,Rahul Sharma,3396.23,Transfers,debit,1,demo
+SYN-000754,2025-07-22 16:40:15,PUNE METRO,Pune Metro,115.4,Transport,debit,0,demo
+SYN-000755,2025-07-22 19:32:05,DMart MUMBAI,DMart,741.47,Groceries,debit,0,demo
+SYN-000756,2025-07-22 20:57:27,MCDONALD'S*ORDER,McDonald's,200.16,Food & Dining,debit,0,demo
+SYN-000757,2025-07-23 04:42:00,LOCAL KIRANA STORE ONLINE,Local Kirana Store,6958.47,Groceries,debit,1,demo
+SYN-000758,2025-07-23 07:47:29,Local Kirana Store,Local Kirana Store,904.27,Groceries,debit,0,demo
+SYN-000759,2025-07-23 14:52:11,REDBUS,RedBus,1517.18,Travel,debit,0,demo
+SYN-000760,2025-07-23 17:16:59,Chai Point UPI,Chai Point,235.28,Food & Dining,debit,0,demo
+SYN-000761,2025-07-23 17:42:09,SWIGGY UPI,Swiggy,235.13,Food & Dining,debit,0,demo
+SYN-000762,2025-07-23 18:51:46,Chai Point PVT LTD,Chai Point,1014.3,Food & Dining,debit,0,demo
+SYN-000763,2025-07-23 20:28:21,STARBUCKS UPI,Starbucks,189.16,Food & Dining,debit,0,demo
+SYN-000764,2025-07-23 22:15:19,Rapido PVT LTD,Rapido,107.81,Transport,debit,0,demo
+SYN-000765,2025-07-24 07:26:27,DMart,DMart,945.49,Groceries,debit,0,demo
+SYN-000766,2025-07-24 07:30:17,BigBasket,BigBasket,474.81,Groceries,debit,0,demo
+SYN-000767,2025-07-24 11:18:14,CHAI POINT MUMBAI,Chai Point,498.81,Food & Dining,debit,0,demo
+SYN-000768,2025-07-24 11:45:00,Zomato MUMBAI,Zomato,395.04,Food & Dining,debit,0,demo
+SYN-000769,2025-07-24 18:16:21,FASTAG RECHARGE,FASTag Recharge,486.05,Transport,debit,0,demo
+SYN-000770,2025-07-24 20:31:04,Pune Metro PVT LTD,Pune Metro,135.25,Transport,debit,0,demo
+SYN-000771,2025-07-24 21:13:28,Hotstar PUNE,Hotstar,300.66,Entertainment,debit,0,demo
+SYN-000772,2025-07-25 03:58:19,Swiggy BLR,Swiggy,73.58,Food & Dining,debit,0,demo
+SYN-000773,2025-07-25 07:06:22,BARBEQUE NATION,Barbeque Nation,385.93,Food & Dining,debit,0,demo
+SYN-000774,2025-07-25 08:00:24,ZEPTO,Zepto,1367.14,Groceries,debit,0,demo
+SYN-000775,2025-07-25 10:51:00,OLA,Ola,226.31,Transport,debit,0,demo
+SYN-000776,2025-07-25 14:12:39,1mg*ORDER,1mg,887.29,Health,debit,0,demo
+SYN-000777,2025-07-25 14:37:56,Domino's Pizza UPI,Domino's Pizza,525.75,Food & Dining,debit,0,demo
+SYN-000778,2025-07-25 14:48:53,DOMINO'S PIZZA,Domino's Pizza,633.65,Food & Dining,debit,0,demo
+SYN-000779,2025-07-25 21:36:14,PARADISE BIRYANI,Paradise Biryani,676.21,Food & Dining,debit,0,demo
+SYN-000780,2025-07-26 07:26:38,Rapido,Rapido,1348.09,Transport,debit,1,demo
+SYN-000781,2025-07-26 07:49:44,BURGER KING PUNE,Burger King,122.96,Food & Dining,debit,0,demo
+SYN-000782,2025-07-26 08:01:10,Domino's Pizza PUNE,Domino's Pizza,284.24,Food & Dining,debit,0,demo
+SYN-000783,2025-07-26 11:53:49,More Supermarket PVT LTD,More Supermarket,697.69,Groceries,debit,0,demo
+SYN-000784,2025-07-26 17:13:01,Bharat Petroleum ONLINE,Bharat Petroleum,880.98,Fuel,debit,0,demo
+SYN-000785,2025-07-26 19:22:38,Uber BLR,Uber,220.64,Transport,debit,0,demo
+SYN-000786,2025-07-26 19:31:55,Starbucks PUNE,Starbucks,4055.92,Food & Dining,debit,1,demo
+SYN-000787,2025-07-27 10:22:04,UBER,Uber,94.35,Transport,debit,0,demo
+SYN-000788,2025-07-27 15:29:26,PARADISE BIRYANI BLR,Paradise Biryani,281.31,Food & Dining,debit,0,demo
+SYN-000789,2025-07-27 17:50:24,RAPIDO PVT LTD,Rapido,25.56,Transport,debit,0,demo
+SYN-000790,2025-07-27 20:33:17,MCDONALD'S*ORDER,McDonald's,603.23,Food & Dining,debit,0,demo
+SYN-000791,2025-07-27 21:32:12,Hotstar UPI,Hotstar,746.1,Entertainment,debit,0,demo
+SYN-000792,2025-07-28 06:35:57,Ola*ORDER,Ola,97.06,Transport,debit,0,demo
+SYN-000793,2025-07-28 07:05:22,Paradise Biryani*ORDER,Paradise Biryani,121.56,Food & Dining,debit,0,demo
+SYN-000794,2025-07-28 13:58:31,FASTag Recharge PUNE,FASTag Recharge,128.28,Transport,debit,0,demo
+SYN-000795,2025-07-28 17:37:34,Nykaa*ORDER,Nykaa,1753.31,Shopping,debit,0,demo
+SYN-000796,2025-07-28 19:28:16,Rapido PUNE,Rapido,237.85,Transport,debit,0,demo
+SYN-000797,2025-07-28 20:01:01,ZOMATO UPI,Zomato,402.2,Food & Dining,debit,0,demo
+SYN-000798,2025-07-29 11:33:29,Zomato MUMBAI,Zomato,385.58,Food & Dining,debit,0,demo
+SYN-000799,2025-07-29 11:38:07,Burger King,Burger King,188.17,Food & Dining,debit,0,demo
+SYN-000800,2025-07-29 13:37:47,RELIANCE SMART ONLINE,Reliance Smart,613.06,Groceries,debit,0,demo
+SYN-000801,2025-07-29 13:53:45,SWIGGY BLR,Swiggy,268.11,Food & Dining,debit,0,demo
+SYN-000802,2025-07-29 14:33:38,Zepto PVT LTD,Zepto,571.14,Groceries,debit,0,demo
+SYN-000803,2025-07-29 17:12:20,Nykaa ONLINE,Nykaa,4542.79,Shopping,debit,0,demo
+SYN-000804,2025-07-29 20:10:04,Burger King PUNE,Burger King,234.27,Food & Dining,debit,0,demo
+SYN-000805,2025-07-29 23:43:15,AMAZON*ORDER,Amazon,5416.8,Shopping,debit,0,demo
+SYN-000806,2025-07-30 12:54:05,BARBEQUE NATION PUNE,Barbeque Nation,162.51,Food & Dining,debit,0,demo
+SYN-000807,2025-07-30 15:33:22,RELIANCE SMART BLR,Reliance Smart,405.77,Groceries,debit,0,demo
+SYN-000808,2025-07-31 08:42:30,OLA BLR,Ola,60.5,Transport,debit,0,demo
+SYN-000809,2025-07-31 10:07:35,Swiggy,Swiggy,589.28,Food & Dining,debit,0,demo
+SYN-000810,2025-07-31 10:57:49,SNEHA IYER,Sneha Iyer,1287.02,Transfers,debit,0,demo
+SYN-000811,2025-07-31 13:20:20,DMART,DMart,931.57,Groceries,debit,0,demo
+SYN-000812,2025-07-31 13:31:50,Barbeque Nation PUNE,Barbeque Nation,266.73,Food & Dining,debit,0,demo
+SYN-000813,2025-07-31 13:34:40,PVR Cinemas,PVR Cinemas,279.41,Entertainment,debit,0,demo
+SYN-000814,2025-07-31 19:14:57,Reliance Smart BLR,Reliance Smart,1644.08,Groceries,debit,0,demo
+SYN-000815,2025-07-31 19:37:28,CHAI POINT PUNE,Chai Point,736.67,Food & Dining,debit,0,demo
+SYN-000816,2025-07-31 19:43:58,FASTag Recharge UPI,FASTag Recharge,268.02,Transport,debit,0,demo
+SYN-000817,2025-07-31 19:44:02,Chai Point*ORDER,Chai Point,427.14,Food & Dining,debit,0,demo
+SYN-000818,2025-07-31 20:48:39,Barbeque Nation PUNE,Barbeque Nation,230.83,Food & Dining,debit,0,demo
+SYN-000819,2025-07-31 21:07:25,RAPIDO UPI,Rapido,137.37,Transport,debit,0,demo
+SYN-000820,2025-08-01 01:31:55,McDonald's ONLINE,McDonald's,240.43,Food & Dining,refund,0,demo
+SYN-000821,2025-08-01 06:33:30,Uber ONLINE,Uber,28.35,Transport,debit,0,demo
+SYN-000822,2025-08-01 07:31:04,Ola,Ola,434.44,Transport,debit,0,demo
+SYN-000823,2025-08-01 09:15:15,Swiggy BLR,Swiggy,228.0,Food & Dining,debit,0,demo
+SYN-000824,2025-08-01 13:37:48,PARADISE BIRYANI,Paradise Biryani,177.19,Food & Dining,refund,0,demo
+SYN-000825,2025-08-01 19:31:44,ZOMATO MUMBAI,Zomato,358.32,Food & Dining,debit,0,demo
+SYN-000826,2025-08-01 20:23:31,Starbucks UPI,Starbucks,609.71,Food & Dining,debit,0,demo
+SYN-000827,2025-08-02 04:25:00,LOCAL KIRANA STORE UPI,Local Kirana Store,3240.47,Groceries,debit,1,demo
+SYN-000828,2025-08-02 07:16:23,Swiggy PUNE,Swiggy,181.55,Food & Dining,debit,0,demo
+SYN-000829,2025-08-02 10:59:17,DMart ONLINE,DMart,1467.59,Groceries,debit,0,demo
+SYN-000830,2025-08-02 12:57:09,Swiggy PUNE,Swiggy,581.85,Food & Dining,debit,0,demo
+SYN-000831,2025-08-02 12:58:31,PARADISE BIRYANI PUNE,Paradise Biryani,485.99,Food & Dining,debit,0,demo
+SYN-000832,2025-08-02 13:51:56,DOMINO'S PIZZA BLR,Domino's Pizza,281.85,Food & Dining,debit,0,demo
+SYN-000833,2025-08-02 15:15:17,APOLLO PHARMACY PUNE,Apollo Pharmacy,180.6,Health,debit,0,demo
+SYN-000834,2025-08-02 22:25:05,CHAI POINT*ORDER,Chai Point,537.04,Food & Dining,debit,0,demo
+SYN-000835,2025-08-03 08:38:09,Paradise Biryani PUNE,Paradise Biryani,148.05,Food & Dining,debit,0,demo
+SYN-000836,2025-08-03 11:45:18,1mg*ORDER,1mg,1220.24,Health,debit,0,demo
+SYN-000837,2025-08-03 12:00:34,Reliance Smart PVT LTD,Reliance Smart,1335.02,Groceries,debit,0,demo
+SYN-000838,2025-08-03 12:34:01,Monthly Rent Landlord ONLINE,Monthly Rent Landlord,9485.0,Rent & EMI,debit,0,demo
+SYN-000839,2025-08-03 14:42:36,Flipkart MUMBAI,Flipkart,922.13,Shopping,debit,0,demo
+SYN-000840,2025-08-03 16:44:51,UDEMY ONLINE,Udemy,348.15,Education,debit,0,demo
+SYN-000841,2025-08-03 16:53:26,Reliance Smart*ORDER,Reliance Smart,615.47,Groceries,debit,0,demo
+SYN-000842,2025-08-03 19:18:25,RAPIDO*ORDER,Rapido,213.89,Transport,debit,0,demo
+SYN-000843,2025-08-04 09:09:21,Ola BLR,Ola,1430.02,Transport,debit,1,demo
+SYN-000844,2025-08-04 11:41:13,RAPIDO,Rapido,53.44,Transport,debit,0,demo
+SYN-000845,2025-08-04 12:32:53,Unacademy,Unacademy,1219.7,Education,debit,0,demo
+SYN-000846,2025-08-04 14:47:36,Rapido,Rapido,86.26,Transport,debit,0,demo
+SYN-000847,2025-08-04 17:32:11,DOMINO'S PIZZA*ORDER,Domino's Pizza,580.36,Food & Dining,debit,0,demo
+SYN-000848,2025-08-05 08:22:35,PMPML Bus Pass UPI,PMPML Bus Pass,670.69,Transport,debit,0,demo
+SYN-000849,2025-08-05 08:33:58,PVR Cinemas PUNE,PVR Cinemas,239.08,Entertainment,debit,0,demo
+SYN-000850,2025-08-05 10:42:04,OYO Rooms PUNE,OYO Rooms,1744.02,Travel,debit,0,demo
+SYN-000851,2025-08-05 13:50:06,Rapido,Rapido,203.79,Transport,debit,0,demo
+SYN-000852,2025-08-05 17:08:42,BARBEQUE NATION,Barbeque Nation,438.17,Food & Dining,debit,0,demo
+SYN-000853,2025-08-05 18:02:23,NYKAA ONLINE,Nykaa,530.18,Shopping,debit,0,demo
+SYN-000854,2025-08-05 20:36:30,Croma BLR,Croma,820.85,Shopping,debit,0,demo
+SYN-000855,2025-08-05 20:42:11,PARADISE BIRYANI,Paradise Biryani,343.2,Food & Dining,debit,0,demo
+SYN-000856,2025-08-06 10:07:10,BURGER KING ONLINE,Burger King,402.81,Food & Dining,debit,0,demo
+SYN-000857,2025-08-06 11:16:47,Blinkit,Blinkit,265.2,Groceries,debit,0,demo
+SYN-000858,2025-08-06 20:38:45,Rapido*ORDER,Rapido,52.15,Transport,debit,0,demo
+SYN-000859,2025-08-07 15:23:11,PHARMEASY*ORDER,PharmEasy,536.62,Health,debit,0,demo
+SYN-000860,2025-08-07 16:58:08,NETFLIX,Netflix,454.36,Entertainment,debit,0,demo
+SYN-000861,2025-08-07 17:03:43,Monthly Rent Landlord BLR,Monthly Rent Landlord,17657.0,Rent & EMI,debit,0,demo
+SYN-000862,2025-08-07 19:18:50,Domino's Pizza PVT LTD,Domino's Pizza,235.44,Food & Dining,debit,0,demo
+SYN-000863,2025-08-08 10:07:25,AJIO BLR,Ajio,2028.21,Shopping,debit,0,demo
+SYN-000864,2025-08-08 10:57:07,McDonald's MUMBAI,McDonald's,685.84,Food & Dining,debit,0,demo
+SYN-000865,2025-08-08 13:46:21,PUNE METRO PVT LTD,Pune Metro,158.25,Transport,debit,0,demo
+SYN-000866,2025-08-08 21:32:17,CROMA BLR,Croma,3003.07,Shopping,debit,0,demo
+SYN-000867,2025-08-08 22:25:32,Myntra PUNE,Myntra,1986.68,Shopping,debit,0,demo
+SYN-000868,2025-08-09 08:06:07,Zomato,Zomato,190.59,Food & Dining,debit,0,demo
+SYN-000869,2025-08-09 11:59:18,Burger King BLR,Burger King,5256.08,Food & Dining,debit,1,demo
+SYN-000870,2025-08-09 12:19:13,Zomato BLR,Zomato,289.37,Food & Dining,debit,0,demo
+SYN-000871,2025-08-09 13:29:38,Rapido PUNE,Rapido,428.01,Transport,debit,0,demo
+SYN-000872,2025-08-09 18:35:48,PARADISE BIRYANI UPI,Paradise Biryani,530.25,Food & Dining,debit,0,demo
+SYN-000873,2025-08-09 18:39:26,McDonald's,McDonald's,609.17,Food & Dining,debit,0,demo
+SYN-000874,2025-08-09 18:52:51,ZEPTO UPI,Zepto,1321.91,Groceries,debit,0,demo
+SYN-000875,2025-08-09 19:42:52,BURGER KING,Burger King,302.67,Food & Dining,debit,0,demo
+SYN-000876,2025-08-09 21:32:37,Ola PVT LTD,Ola,76.06,Transport,debit,0,demo
+SYN-000877,2025-08-09 22:57:40,Nykaa,Nykaa,1138.29,Shopping,debit,0,demo
+SYN-000878,2025-08-10 12:47:50,SWIGGY,Swiggy,299.79,Food & Dining,debit,0,demo
+SYN-000879,2025-08-10 14:43:22,PMPML Bus Pass MUMBAI,PMPML Bus Pass,126.44,Transport,debit,0,demo
+SYN-000880,2025-08-10 14:54:15,Chai Point ONLINE,Chai Point,328.73,Food & Dining,debit,0,demo
+SYN-000881,2025-08-10 18:52:54,AMAZON PUNE,Amazon,821.38,Shopping,debit,0,demo
+SYN-000882,2025-08-10 21:50:01,Pune Metro BLR,Pune Metro,230.41,Transport,debit,0,demo
+SYN-000883,2025-08-10 22:59:05,Starbucks,Starbucks,346.43,Food & Dining,debit,0,demo
+SYN-000884,2025-08-11 04:45:00,CROMA,Croma,4980.36,Shopping,debit,1,demo
+SYN-000885,2025-08-11 09:05:41,Burger King,Burger King,264.1,Food & Dining,debit,0,demo
+SYN-000886,2025-08-11 11:13:52,BHARAT PETROLEUM ONLINE,Bharat Petroleum,1505.42,Fuel,debit,0,demo
+SYN-000887,2025-08-11 12:26:58,Amazon PVT LTD,Amazon,895.91,Shopping,debit,0,demo
+SYN-000888,2025-08-11 16:33:01,PharmEasy,PharmEasy,455.63,Health,debit,0,demo
+SYN-000889,2025-08-11 16:36:39,RAHUL SHARMA,Rahul Sharma,621.07,Transfers,debit,0,demo
+SYN-000890,2025-08-11 17:49:12,CHAI POINT,Chai Point,330.21,Food & Dining,debit,0,demo
+SYN-000891,2025-08-11 19:58:54,DOMINO'S PIZZA PUNE,Domino's Pizza,462.96,Food & Dining,debit,0,demo
+SYN-000892,2025-08-11 22:58:07,MYNTRA ONLINE,Myntra,966.58,Shopping,debit,0,demo
+SYN-000893,2025-08-12 11:49:14,ACT Fibernet BLR,ACT Fibernet,1136.96,Bills & Utilities,debit,0,demo
+SYN-000894,2025-08-12 12:46:25,More Supermarket*ORDER,More Supermarket,1157.0,Groceries,debit,0,demo
+SYN-000895,2025-08-12 13:25:54,MORE SUPERMARKET*ORDER,More Supermarket,1355.07,Groceries,debit,0,demo
+SYN-000896,2025-08-12 13:31:33,HP Petrol Pump ONLINE,HP Petrol Pump,1132.4,Fuel,debit,0,demo
+SYN-000897,2025-08-12 13:44:40,DOMINO'S PIZZA,Domino's Pizza,579.22,Food & Dining,debit,0,demo
+SYN-000898,2025-08-12 13:53:03,BARBEQUE NATION UPI,Barbeque Nation,358.53,Food & Dining,debit,0,demo
+SYN-000899,2025-08-12 14:48:30,Barbeque Nation*ORDER,Barbeque Nation,215.43,Food & Dining,debit,0,demo
+SYN-000900,2025-08-12 16:01:30,AMAZON MUMBAI,Amazon,675.3,Shopping,debit,0,demo
+SYN-000901,2025-08-12 18:22:43,Starbucks ONLINE,Starbucks,2961.19,Food & Dining,debit,1,demo
+SYN-000902,2025-08-12 20:15:20,Swiggy PUNE,Swiggy,388.12,Food & Dining,debit,0,demo
+SYN-000903,2025-08-12 21:01:44,DECATHLON MUMBAI,Decathlon,729.43,Shopping,debit,0,demo
+SYN-000904,2025-08-12 21:13:58,Barbeque Nation,Barbeque Nation,408.78,Food & Dining,debit,0,demo
+SYN-000905,2025-08-12 21:34:42,McDonald's,McDonald's,596.93,Food & Dining,debit,0,demo
+SYN-000906,2025-08-12 22:54:22,Starbucks PVT LTD,Starbucks,427.1,Food & Dining,debit,0,demo
+SYN-000907,2025-08-13 07:15:21,RAPIDO,Rapido,78.01,Transport,debit,0,demo
+SYN-000908,2025-08-13 09:14:31,PMPML BUS PASS PUNE,PMPML Bus Pass,167.49,Transport,debit,0,demo
+SYN-000909,2025-08-13 14:32:00,MakeMyTrip,MakeMyTrip,2367.2,Travel,debit,0,demo
+SYN-000910,2025-08-13 14:46:15,CHAI POINT,Chai Point,239.75,Food & Dining,debit,0,demo
+SYN-000911,2025-08-13 18:49:27,Domino's Pizza MUMBAI,Domino's Pizza,268.8,Food & Dining,debit,0,demo
+SYN-000912,2025-08-14 07:20:50,DOMINO'S PIZZA PUNE,Domino's Pizza,455.34,Food & Dining,debit,0,demo
+SYN-000913,2025-08-14 09:57:55,FASTAG RECHARGE PVT LTD,FASTag Recharge,110.43,Transport,debit,0,demo
+SYN-000914,2025-08-14 12:38:50,Starbucks UPI,Starbucks,316.08,Food & Dining,debit,0,demo
+SYN-000915,2025-08-14 14:12:39,Starbucks,Starbucks,948.93,Food & Dining,debit,0,demo
+SYN-000916,2025-08-14 20:03:47,Chai Point,Chai Point,119.78,Food & Dining,debit,0,demo
+SYN-000917,2025-08-15 08:58:21,Uber,Uber,85.41,Transport,debit,0,demo
+SYN-000918,2025-08-15 08:59:55,PMPML Bus Pass UPI,PMPML Bus Pass,208.3,Transport,debit,0,demo
+SYN-000919,2025-08-15 11:48:41,McDonald's MUMBAI,McDonald's,136.81,Food & Dining,debit,0,demo
+SYN-000920,2025-08-15 13:19:20,DMart*ORDER,DMart,580.2,Groceries,debit,0,demo
+SYN-000921,2025-08-15 20:20:58,Burger King,Burger King,482.84,Food & Dining,debit,0,demo
+SYN-000922,2025-08-16 08:35:51,FASTAG RECHARGE,FASTag Recharge,89.27,Transport,debit,0,demo
+SYN-000923,2025-08-16 09:16:55,Swiggy,Swiggy,325.97,Food & Dining,debit,0,demo
+SYN-000924,2025-08-16 13:15:18,BigBasket,BigBasket,428.49,Groceries,debit,0,demo
+SYN-000925,2025-08-16 16:36:41,More Supermarket,More Supermarket,451.96,Groceries,debit,0,demo
+SYN-000926,2025-08-16 19:46:31,AMAZON ONLINE,Amazon,1350.6,Shopping,debit,0,demo
+SYN-000927,2025-08-17 08:10:03,MORE SUPERMARKET PUNE,More Supermarket,147.8,Groceries,debit,0,demo
+SYN-000928,2025-08-17 08:55:34,Barbeque Nation*ORDER,Barbeque Nation,176.26,Food & Dining,debit,0,demo
+SYN-000929,2025-08-17 09:24:55,Burger King ONLINE,Burger King,102.71,Food & Dining,debit,0,demo
+SYN-000930,2025-08-17 09:26:12,More Supermarket*ORDER,More Supermarket,640.08,Groceries,debit,0,demo
+SYN-000931,2025-08-17 10:23:27,Paradise Biryani BLR,Paradise Biryani,255.39,Food & Dining,debit,0,demo
+SYN-000932,2025-08-17 11:37:01,Chai Point BLR,Chai Point,592.81,Food & Dining,debit,0,demo
+SYN-000933,2025-08-17 13:21:47,Chai Point ONLINE,Chai Point,564.31,Food & Dining,debit,0,demo
+SYN-000934,2025-08-18 07:31:14,Rapido UPI,Rapido,124.94,Transport,debit,0,demo
+SYN-000935,2025-08-18 07:46:24,City Diagnostics Lab BLR,City Diagnostics Lab,234.08,Health,debit,0,demo
+SYN-000936,2025-08-18 12:53:23,HP PETROL PUMP ONLINE,HP Petrol Pump,1023.18,Fuel,debit,0,demo
+SYN-000937,2025-08-18 15:21:35,MakeMyTrip,MakeMyTrip,1821.25,Travel,debit,0,demo
+SYN-000938,2025-08-18 16:08:11,BookMyShow,BookMyShow,153.22,Entertainment,debit,0,demo
+SYN-000939,2025-08-18 19:21:25,CHAI POINT,Chai Point,313.37,Food & Dining,debit,0,demo
+SYN-000940,2025-08-18 19:30:48,Pune Metro,Pune Metro,71.98,Transport,debit,0,demo
+SYN-000941,2025-08-18 19:56:28,Bharat Petroleum PVT LTD,Bharat Petroleum,980.51,Fuel,debit,0,demo
+SYN-000942,2025-08-18 21:39:17,Paradise Biryani PVT LTD,Paradise Biryani,110.32,Food & Dining,debit,0,demo
+SYN-000943,2025-08-19 07:50:01,Ola MUMBAI,Ola,197.88,Transport,debit,0,demo
+SYN-000944,2025-08-19 13:13:47,OYO ROOMS ONLINE,OYO Rooms,3062.16,Travel,debit,0,demo
+SYN-000945,2025-08-19 19:13:37,FLIPKART UPI,Flipkart,2212.94,Shopping,debit,0,demo
+SYN-000946,2025-08-19 20:12:14,Pune Metro ONLINE,Pune Metro,498.98,Transport,debit,0,demo
+SYN-000947,2025-08-19 22:24:47,Swiggy MUMBAI,Swiggy,998.72,Food & Dining,debit,0,demo
+SYN-000948,2025-08-19 22:35:23,Amazon PUNE,Amazon,484.78,Shopping,debit,0,demo
+SYN-000949,2025-08-19 22:35:41,BARBEQUE NATION PUNE,Barbeque Nation,155.51,Food & Dining,debit,0,demo
+SYN-000950,2025-08-20 09:20:06,ZOMATO,Zomato,495.79,Food & Dining,debit,0,demo
+SYN-000951,2025-08-20 10:49:35,Jio Recharge BLR,Jio Recharge,304.16,Bills & Utilities,debit,0,demo
+SYN-000952,2025-08-20 11:15:09,Reliance Smart UPI,Reliance Smart,922.47,Groceries,debit,0,demo
+SYN-000953,2025-08-20 11:44:13,STARBUCKS*ORDER,Starbucks,79.3,Food & Dining,debit,0,demo
+SYN-000954,2025-08-20 14:20:20,More Supermarket UPI,More Supermarket,526.15,Groceries,debit,0,demo
+SYN-000955,2025-08-20 14:25:04,AMAZON,Amazon,1997.33,Shopping,debit,0,demo
+SYN-000956,2025-08-20 15:15:40,Myntra PUNE,Myntra,790.11,Shopping,debit,0,demo
+SYN-000957,2025-08-20 18:07:53,Burger King ONLINE,Burger King,245.79,Food & Dining,debit,0,demo
+SYN-000958,2025-08-20 21:04:20,STARBUCKS MUMBAI,Starbucks,240.23,Food & Dining,debit,0,demo
+SYN-000959,2025-08-20 21:21:46,UBER*ORDER,Uber,239.98,Transport,debit,0,demo
+SYN-000960,2025-08-20 23:52:45,SPOTIFY,Spotify,181.71,Entertainment,debit,0,demo
+SYN-000961,2025-08-21 09:04:02,SNEHA IYER,Sneha Iyer,606.8,Transfers,debit,0,demo
+SYN-000962,2025-08-21 09:22:40,FASTag Recharge PUNE,FASTag Recharge,178.5,Transport,debit,0,demo
+SYN-000963,2025-08-21 10:12:18,UNACADEMY*ORDER,Unacademy,831.83,Education,debit,0,demo
+SYN-000964,2025-08-21 12:12:09,FASTag Recharge ONLINE,FASTag Recharge,157.28,Transport,debit,0,demo
+SYN-000965,2025-08-21 14:03:09,Amazon BLR,Amazon,3649.13,Shopping,debit,0,demo
+SYN-000966,2025-08-21 14:57:14,BARBEQUE NATION BLR,Barbeque Nation,228.59,Food & Dining,debit,0,demo
+SYN-000967,2025-08-21 15:22:01,GOIBIBO ONLINE,Goibibo,1248.96,Travel,debit,0,demo
+SYN-000968,2025-08-21 15:47:06,CROMA ONLINE,Croma,23960.79,Shopping,debit,1,demo
+SYN-000969,2025-08-21 16:40:02,Blinkit,Blinkit,2211.15,Groceries,debit,0,demo
+SYN-000970,2025-08-21 20:30:32,PARADISE BIRYANI PUNE,Paradise Biryani,261.41,Food & Dining,debit,0,demo
+SYN-000971,2025-08-21 21:37:44,BURGER KING BLR,Burger King,200.15,Food & Dining,debit,0,demo
+SYN-000972,2025-08-22 10:44:06,Bookstore Pune MUMBAI,Bookstore Pune,1353.79,Education,debit,0,demo
+SYN-000973,2025-08-22 18:55:31,PUNE METRO MUMBAI,Pune Metro,77.31,Transport,debit,0,demo
+SYN-000974,2025-08-22 20:14:00,MCDONALD'S BLR,McDonald's,355.94,Food & Dining,debit,0,demo
+SYN-000975,2025-08-22 20:20:23,Barbeque Nation,Barbeque Nation,149.64,Food & Dining,debit,0,demo
+SYN-000976,2025-08-22 21:56:34,CHAI POINT ONLINE,Chai Point,404.41,Food & Dining,debit,0,demo
+SYN-000977,2025-08-23 11:35:17,PVR CINEMAS*ORDER,PVR Cinemas,515.31,Entertainment,debit,0,demo
+SYN-000978,2025-08-23 13:42:56,Paradise Biryani,Paradise Biryani,293.23,Food & Dining,debit,0,demo
+SYN-000979,2025-08-23 16:55:44,RAPIDO PUNE,Rapido,71.86,Transport,debit,0,demo
+SYN-000980,2025-08-23 20:34:46,Netflix MUMBAI,Netflix,586.39,Entertainment,debit,0,demo
+SYN-000981,2025-08-23 21:53:19,PUNE METRO,Pune Metro,217.53,Transport,debit,0,demo
+SYN-000982,2025-08-24 03:00:00,Burger King PUNE,Burger King,3230.57,Food & Dining,debit,1,demo
+SYN-000983,2025-08-24 07:03:24,SWIGGY PVT LTD,Swiggy,397.05,Food & Dining,debit,0,demo
+SYN-000984,2025-08-24 09:45:18,Domino's Pizza,Domino's Pizza,171.5,Food & Dining,debit,0,demo
+SYN-000985,2025-08-24 11:16:31,FLIPKART*ORDER,Flipkart,403.43,Shopping,debit,0,demo
+SYN-000986,2025-08-24 11:24:32,Barbeque Nation BLR,Barbeque Nation,302.5,Food & Dining,debit,0,demo
+SYN-000987,2025-08-24 13:33:50,BIGBASKET PUNE,BigBasket,246.86,Groceries,debit,0,demo
+SYN-000988,2025-08-24 15:30:38,HP Petrol Pump,HP Petrol Pump,1137.96,Fuel,debit,0,demo
+SYN-000989,2025-08-24 16:45:53,PUNE METRO UPI,Pune Metro,64.44,Transport,debit,0,demo
+SYN-000990,2025-08-24 16:47:23,MEDPLUS UPI,MedPlus,365.75,Health,debit,0,demo
+SYN-000991,2025-08-24 17:47:49,MCDONALD'S,McDonald's,287.66,Food & Dining,debit,0,demo
+SYN-000992,2025-08-24 17:50:58,PMPML Bus Pass PVT LTD,PMPML Bus Pass,85.63,Transport,debit,0,demo
+SYN-000993,2025-08-24 18:26:04,Uber UPI,Uber,389.85,Transport,debit,0,demo
+SYN-000994,2025-08-24 18:47:33,AJIO ONLINE,Ajio,1744.15,Shopping,debit,0,demo
+SYN-000995,2025-08-25 05:46:52,FASTAG RECHARGE BLR,FASTag Recharge,107.53,Transport,debit,0,demo
+SYN-000996,2025-08-25 09:50:14,UDEMY*ORDER,Udemy,1349.15,Education,debit,0,demo
+SYN-000997,2025-08-25 11:04:17,Starbucks PVT LTD,Starbucks,658.35,Food & Dining,debit,0,demo
+SYN-000998,2025-08-25 12:48:47,BLINKIT,Blinkit,969.66,Groceries,debit,0,demo
+SYN-000999,2025-08-25 14:40:35,McDonald's,McDonald's,171.24,Food & Dining,debit,0,demo
+SYN-001000,2025-08-25 14:57:00,OLA BLR,Ola,150.67,Transport,debit,0,demo
+SYN-001001,2025-08-25 15:30:02,RELIANCE SMART BLR,Reliance Smart,702.72,Groceries,debit,0,demo
+SYN-001002,2025-08-25 16:26:48,DMART PVT LTD,DMart,540.63,Groceries,debit,0,demo
+SYN-001003,2025-08-25 17:14:30,PMPML Bus Pass PVT LTD,PMPML Bus Pass,191.17,Transport,debit,0,demo
+SYN-001004,2025-08-25 17:31:08,PMPML BUS PASS ONLINE,PMPML Bus Pass,155.84,Transport,debit,0,demo
+SYN-001005,2025-08-25 19:42:32,Uber ONLINE,Uber,221.2,Transport,debit,0,demo
+SYN-001006,2025-08-26 09:56:08,DOMINO'S PIZZA,Domino's Pizza,645.38,Food & Dining,debit,0,demo
+SYN-001007,2025-08-26 10:22:55,Rapido MUMBAI,Rapido,117.05,Transport,debit,0,demo
+SYN-001008,2025-08-26 13:58:31,Paradise Biryani BLR,Paradise Biryani,595.36,Food & Dining,debit,0,demo
+SYN-001009,2025-08-26 15:44:54,LOCAL KIRANA STORE PVT LTD,Local Kirana Store,412.64,Groceries,debit,0,demo
+SYN-001010,2025-08-26 19:21:18,AMAZON,Amazon,755.04,Shopping,debit,0,demo
+SYN-001011,2025-08-26 20:39:21,Burger King*ORDER,Burger King,132.49,Food & Dining,debit,0,demo
+SYN-001012,2025-08-26 22:31:38,FLIPKART,Flipkart,754.31,Shopping,debit,0,demo
+SYN-001013,2025-08-27 07:17:27,BLINKIT*ORDER,Blinkit,327.26,Groceries,debit,0,demo
+SYN-001014,2025-08-27 08:09:42,OLA*ORDER,Ola,218.76,Transport,debit,0,demo
+SYN-001015,2025-08-27 10:40:49,Goibibo,Goibibo,3684.64,Travel,debit,0,demo
+SYN-001016,2025-08-27 16:39:39,Local Kirana Store MUMBAI,Local Kirana Store,567.67,Groceries,debit,0,demo
+SYN-001017,2025-08-28 07:17:13,ZOMATO,Zomato,510.89,Food & Dining,debit,0,demo
+SYN-001018,2025-08-28 10:16:20,Zepto ONLINE,Zepto,1015.38,Groceries,debit,0,demo
+SYN-001019,2025-08-28 11:12:39,ZEPTO MUMBAI,Zepto,1231.97,Groceries,debit,0,demo
+SYN-001020,2025-08-28 12:46:09,Myntra,Myntra,1187.7,Shopping,debit,0,demo
+SYN-001021,2025-08-28 13:41:24,MCDONALD'S MUMBAI,McDonald's,667.36,Food & Dining,debit,0,demo
+SYN-001022,2025-08-28 16:00:06,FLIPKART UPI,Flipkart,831.27,Shopping,debit,0,demo
+SYN-001023,2025-08-28 18:46:48,UBER UPI,Uber,102.96,Transport,debit,0,demo
+SYN-001024,2025-08-28 19:06:38,Starbucks,Starbucks,619.72,Food & Dining,debit,0,demo
+SYN-001025,2025-08-28 20:04:36,UBER ONLINE,Uber,201.38,Transport,debit,0,demo
+SYN-001026,2025-08-29 09:21:01,Shell Fuel Station BLR,Shell Fuel Station,2065.14,Fuel,debit,0,demo
+SYN-001027,2025-08-29 16:25:33,ZOMATO,Zomato,326.25,Food & Dining,debit,0,demo
+SYN-001028,2025-08-29 16:42:41,BIGBASKET,BigBasket,635.61,Groceries,debit,0,demo
+SYN-001029,2025-08-29 18:20:47,Decathlon*ORDER,Decathlon,1386.66,Shopping,refund,0,demo
+SYN-001030,2025-08-29 19:29:17,Ola UPI,Ola,42.53,Transport,debit,0,demo
+SYN-001031,2025-08-30 09:16:50,Barbeque Nation PUNE,Barbeque Nation,529.33,Food & Dining,debit,0,demo
+SYN-001032,2025-08-30 12:10:44,Blinkit,Blinkit,585.31,Groceries,debit,0,demo
+SYN-001033,2025-08-30 12:16:09,Zomato PUNE,Zomato,366.4,Food & Dining,debit,0,demo
+SYN-001034,2025-08-30 12:35:34,Domino's Pizza ONLINE,Domino's Pizza,402.94,Food & Dining,debit,0,demo
+SYN-001035,2025-08-30 12:36:25,Domino's Pizza PUNE,Domino's Pizza,377.08,Food & Dining,debit,0,demo
+SYN-001036,2025-08-30 14:44:35,Shell Fuel Station PVT LTD,Shell Fuel Station,7677.99,Fuel,debit,1,demo
+SYN-001037,2025-08-30 17:47:43,BHARAT PETROLEUM PVT LTD,Bharat Petroleum,1007.05,Fuel,debit,0,demo
+SYN-001038,2025-08-30 18:05:50,Hotstar PUNE,Hotstar,171.93,Entertainment,debit,0,demo
+SYN-001039,2025-08-30 19:54:59,Ola PVT LTD,Ola,135.1,Transport,debit,0,demo
+SYN-001040,2025-08-30 20:40:30,Swiggy MUMBAI,Swiggy,215.84,Food & Dining,debit,0,demo
+SYN-001041,2025-08-30 21:19:34,Zomato BLR,Zomato,215.94,Food & Dining,debit,0,demo
+SYN-001042,2025-08-30 23:33:57,Swiggy,Swiggy,359.65,Food & Dining,debit,0,demo
+SYN-001043,2025-08-31 09:35:36,More Supermarket,More Supermarket,494.3,Groceries,debit,0,demo
+SYN-001044,2025-08-31 10:12:47,Zepto PUNE,Zepto,3814.55,Groceries,debit,1,demo
+SYN-001045,2025-08-31 16:01:58,PRIYA PATIL PVT LTD,Priya Patil,345.57,Transfers,debit,0,demo
+SYN-001046,2025-08-31 19:46:41,Domino's Pizza PVT LTD,Domino's Pizza,213.1,Food & Dining,debit,0,demo
+SYN-001047,2025-09-01 06:26:39,UNACADEMY,Unacademy,1342.37,Education,debit,0,demo
+SYN-001048,2025-09-01 07:43:26,Sneha Iyer,Sneha Iyer,302.96,Transfers,debit,0,demo
+SYN-001049,2025-09-01 11:30:44,BLINKIT MUMBAI,Blinkit,1337.29,Groceries,debit,0,demo
+SYN-001050,2025-09-01 11:36:00,City Diagnostics Lab,City Diagnostics Lab,590.13,Health,debit,0,demo
+SYN-001051,2025-09-01 12:18:52,McDonald's,McDonald's,443.19,Food & Dining,debit,0,demo
+SYN-001052,2025-09-01 17:09:15,BARBEQUE NATION BLR,Barbeque Nation,1851.3,Food & Dining,debit,1,demo
+SYN-001053,2025-09-01 19:44:39,FASTAG RECHARGE UPI,FASTag Recharge,99.35,Transport,debit,0,demo
+SYN-001054,2025-09-01 20:20:42,Burger King,Burger King,455.34,Food & Dining,debit,0,demo
+SYN-001055,2025-09-01 20:42:13,SWIGGY,Swiggy,315.41,Food & Dining,debit,0,demo
+SYN-001056,2025-09-02 12:58:43,MakeMyTrip PVT LTD,MakeMyTrip,1409.14,Travel,debit,0,demo
+SYN-001057,2025-09-02 15:58:06,CROMA PUNE,Croma,1398.47,Shopping,debit,0,demo
+SYN-001058,2025-09-02 18:34:56,Decathlon PVT LTD,Decathlon,935.07,Shopping,debit,0,demo
+SYN-001059,2025-09-02 19:39:38,BURGER KING*ORDER,Burger King,314.77,Food & Dining,debit,0,demo
+SYN-001060,2025-09-02 20:33:09,STARBUCKS,Starbucks,514.61,Food & Dining,debit,0,demo
+SYN-001061,2025-09-02 22:32:51,BURGER KING PUNE,Burger King,698.03,Food & Dining,debit,0,demo
+SYN-001062,2025-09-03 07:20:27,Rapido PUNE,Rapido,180.12,Transport,debit,0,demo
+SYN-001063,2025-09-03 10:42:31,PMPML Bus Pass PUNE,PMPML Bus Pass,187.47,Transport,debit,0,demo
+SYN-001064,2025-09-03 13:41:41,Local Kirana Store MUMBAI,Local Kirana Store,527.12,Groceries,debit,0,demo
+SYN-001065,2025-09-03 14:43:12,PUNE METRO UPI,Pune Metro,106.93,Transport,debit,0,demo
+SYN-001066,2025-09-03 16:02:12,Myntra,Myntra,288.25,Shopping,debit,0,demo
+SYN-001067,2025-09-03 16:11:16,Priya Patil PUNE,Priya Patil,139.71,Transfers,debit,0,demo
+SYN-001068,2025-09-03 20:01:55,Rahul Sharma PVT LTD,Rahul Sharma,1878.3,Transfers,debit,0,demo
+SYN-001069,2025-09-03 20:23:23,HDFC Home Loan EMI BLR,HDFC Home Loan EMI,6973.0,Rent & EMI,debit,0,demo
+SYN-001070,2025-09-04 11:28:51,MORE SUPERMARKET,More Supermarket,1563.19,Groceries,debit,0,demo
+SYN-001071,2025-09-04 13:28:34,MAKEMYTRIP UPI,MakeMyTrip,756.83,Travel,debit,0,demo
+SYN-001072,2025-09-04 13:39:11,Burger King UPI,Burger King,170.4,Food & Dining,debit,0,demo
+SYN-001073,2025-09-04 17:39:57,Croma,Croma,1038.86,Shopping,debit,0,demo
+SYN-001074,2025-09-05 06:41:48,RAPIDO*ORDER,Rapido,211.84,Transport,debit,0,demo
+SYN-001075,2025-09-05 08:20:41,Jio Recharge BLR,Jio Recharge,198.41,Bills & Utilities,debit,0,demo
+SYN-001076,2025-09-05 11:13:02,Spotify PUNE,Spotify,272.49,Entertainment,debit,0,demo
+SYN-001077,2025-09-05 11:56:03,Uber*ORDER,Uber,59.79,Transport,debit,0,demo
+SYN-001078,2025-09-05 17:28:24,Barbeque Nation PVT LTD,Barbeque Nation,436.65,Food & Dining,debit,0,demo
+SYN-001079,2025-09-05 19:51:14,BARBEQUE NATION ONLINE,Barbeque Nation,114.17,Food & Dining,debit,0,demo
+SYN-001080,2025-09-05 21:57:21,Starbucks*ORDER,Starbucks,293.21,Food & Dining,debit,0,demo
+SYN-001081,2025-09-06 09:06:47,RedBus UPI,RedBus,1931.57,Travel,debit,0,demo
+SYN-001082,2025-09-06 11:01:58,APOLLO PHARMACY*ORDER,Apollo Pharmacy,1220.85,Health,debit,0,demo
+SYN-001083,2025-09-06 13:10:24,Domino's Pizza,Domino's Pizza,157.82,Food & Dining,debit,0,demo
+SYN-001084,2025-09-06 15:15:13,PMPML BUS PASS,PMPML Bus Pass,38.44,Transport,debit,0,demo
+SYN-001085,2025-09-06 16:02:37,Zepto,Zepto,806.47,Groceries,debit,0,demo
+SYN-001086,2025-09-06 16:59:46,BigBasket*ORDER,BigBasket,332.33,Groceries,debit,0,demo
+SYN-001087,2025-09-06 19:19:00,Sneha Iyer*ORDER,Sneha Iyer,2026.33,Transfers,debit,0,demo
+SYN-001088,2025-09-07 11:24:48,CROMA UPI,Croma,9266.39,Shopping,debit,1,demo
+SYN-001089,2025-09-07 11:59:43,RAPIDO UPI,Rapido,180.05,Transport,debit,0,demo
+SYN-001090,2025-09-07 12:22:28,Paradise Biryani MUMBAI,Paradise Biryani,701.84,Food & Dining,debit,0,demo
+SYN-001091,2025-09-07 13:29:36,FLIPKART PVT LTD,Flipkart,1630.55,Shopping,debit,0,demo
+SYN-001092,2025-09-07 14:36:40,BHARAT PETROLEUM PVT LTD,Bharat Petroleum,1394.16,Fuel,debit,0,demo
+SYN-001093,2025-09-07 17:06:07,Decathlon*ORDER,Decathlon,802.49,Shopping,debit,0,demo
+SYN-001094,2025-09-07 17:55:55,HDFC Home Loan EMI*ORDER,HDFC Home Loan EMI,8677.0,Rent & EMI,debit,0,demo
+SYN-001095,2025-09-07 18:28:29,OLA ONLINE,Ola,183.62,Transport,debit,0,demo
+SYN-001096,2025-09-07 19:47:00,SWIGGY,Swiggy,215.01,Food & Dining,debit,0,demo
+SYN-001097,2025-09-07 20:35:45,BARBEQUE NATION,Barbeque Nation,354.33,Food & Dining,debit,0,demo
+SYN-001098,2025-09-07 21:14:34,Domino's Pizza UPI,Domino's Pizza,185.52,Food & Dining,debit,0,demo
+SYN-001099,2025-09-08 22:53:56,Chai Point UPI,Chai Point,202.99,Food & Dining,debit,0,demo
+SYN-001100,2025-09-09 05:46:41,Uber PUNE,Uber,131.58,Transport,debit,0,demo
+SYN-001101,2025-09-09 07:00:21,More Supermarket,More Supermarket,928.96,Groceries,debit,0,demo
+SYN-001102,2025-09-09 09:58:34,PUNE METRO*ORDER,Pune Metro,174.69,Transport,debit,0,demo
+SYN-001103,2025-09-09 13:36:09,Swiggy PVT LTD,Swiggy,398.25,Food & Dining,debit,0,demo
+SYN-001104,2025-09-09 20:15:24,Amazon PVT LTD,Amazon,462.64,Shopping,debit,0,demo
+SYN-001105,2025-09-09 20:58:51,NETFLIX,Netflix,225.32,Entertainment,debit,0,demo
+SYN-001106,2025-09-10 06:34:17,RAPIDO*ORDER,Rapido,278.48,Transport,debit,0,demo
+SYN-001107,2025-09-10 09:42:39,ZEPTO PUNE,Zepto,4561.17,Groceries,debit,1,demo
+SYN-001108,2025-09-10 18:12:12,Zomato*ORDER,Zomato,127.88,Food & Dining,debit,0,demo
+SYN-001109,2025-09-10 18:12:38,Decathlon MUMBAI,Decathlon,352.29,Shopping,debit,0,demo
+SYN-001110,2025-09-10 19:51:48,DMart MUMBAI,DMart,344.49,Groceries,debit,0,demo
+SYN-001111,2025-09-10 20:40:38,Paradise Biryani*ORDER,Paradise Biryani,437.21,Food & Dining,debit,0,demo
+SYN-001112,2025-09-10 21:49:58,Chai Point,Chai Point,1170.41,Food & Dining,debit,0,demo
+SYN-001113,2025-09-11 06:04:17,More Supermarket ONLINE,More Supermarket,247.12,Groceries,debit,0,demo
+SYN-001114,2025-09-11 11:58:26,PVR Cinemas*ORDER,PVR Cinemas,120.46,Entertainment,debit,0,demo
+SYN-001115,2025-09-11 18:31:22,BURGER KING PUNE,Burger King,947.86,Food & Dining,debit,0,demo
+SYN-001116,2025-09-11 18:58:20,CHAI POINT,Chai Point,315.95,Food & Dining,debit,0,demo
+SYN-001117,2025-09-11 21:21:07,PMPML BUS PASS*ORDER,PMPML Bus Pass,41.44,Transport,debit,0,demo
+SYN-001118,2025-09-11 21:40:03,STARBUCKS,Starbucks,292.24,Food & Dining,debit,0,demo
+SYN-001119,2025-09-11 22:14:49,ZOMATO*ORDER,Zomato,625.94,Food & Dining,debit,0,demo
+SYN-001120,2025-09-11 22:53:40,NETFLIX,Netflix,196.2,Entertainment,debit,0,demo
+SYN-001121,2025-09-12 02:11:00,Chai Point,Chai Point,1762.62,Food & Dining,debit,1,demo
+SYN-001122,2025-09-12 14:06:04,Udemy,Udemy,703.88,Education,debit,0,demo
+SYN-001123,2025-09-12 17:30:31,Uber PVT LTD,Uber,86.49,Transport,debit,0,demo
+SYN-001124,2025-09-12 18:26:01,Domino's Pizza PVT LTD,Domino's Pizza,319.43,Food & Dining,debit,0,demo
+SYN-001125,2025-09-12 18:35:17,Netflix*ORDER,Netflix,384.52,Entertainment,debit,0,demo
+SYN-001126,2025-09-12 22:21:17,DECATHLON,Decathlon,2081.74,Shopping,debit,0,demo
+SYN-001127,2025-09-13 08:04:55,Nykaa UPI,Nykaa,558.52,Shopping,debit,0,demo
+SYN-001128,2025-09-13 11:38:59,Coursera BLR,Coursera,793.84,Education,debit,0,demo
+SYN-001129,2025-09-13 15:07:13,DMART UPI,DMart,436.77,Groceries,debit,0,demo
+SYN-001130,2025-09-13 16:11:58,Pune Metro PUNE,Pune Metro,215.47,Transport,debit,0,demo
+SYN-001131,2025-09-13 16:46:45,FASTag Recharge UPI,FASTag Recharge,156.05,Transport,debit,0,demo
+SYN-001132,2025-09-13 18:29:48,FASTag Recharge PUNE,FASTag Recharge,162.78,Transport,debit,0,demo
+SYN-001133,2025-09-13 19:07:23,MCDONALD'S MUMBAI,McDonald's,251.66,Food & Dining,debit,0,demo
+SYN-001134,2025-09-13 19:39:26,BARBEQUE NATION,Barbeque Nation,228.63,Food & Dining,debit,0,demo
+SYN-001135,2025-09-13 20:42:00,Netflix PUNE,Netflix,870.35,Entertainment,debit,0,demo
+SYN-001136,2025-09-13 22:41:25,FLIPKART,Flipkart,1221.73,Shopping,debit,0,demo
+SYN-001137,2025-09-14 12:26:25,Amazon UPI,Amazon,602.63,Shopping,debit,0,demo
+SYN-001138,2025-09-14 15:08:28,NYKAA PVT LTD,Nykaa,1217.71,Shopping,debit,0,demo
+SYN-001139,2025-09-14 18:23:21,DMart UPI,DMart,1179.3,Groceries,debit,0,demo
+SYN-001140,2025-09-14 20:24:32,Ajio BLR,Ajio,784.41,Shopping,debit,0,demo
+SYN-001141,2025-09-14 21:29:01,Burger King BLR,Burger King,210.77,Food & Dining,debit,0,demo
+SYN-001142,2025-09-14 21:48:30,Paradise Biryani*ORDER,Paradise Biryani,254.8,Food & Dining,debit,0,demo
+SYN-001143,2025-09-14 23:55:04,Ajio MUMBAI,Ajio,1589.71,Shopping,debit,0,demo
+SYN-001144,2025-09-15 07:45:41,Rapido UPI,Rapido,108.88,Transport,debit,0,demo
+SYN-001145,2025-09-15 10:51:40,UBER,Uber,216.82,Transport,debit,0,demo
+SYN-001146,2025-09-15 12:59:00,GOIBIBO,Goibibo,2238.76,Travel,debit,0,demo
+SYN-001147,2025-09-15 20:59:02,Decathlon PUNE,Decathlon,470.84,Shopping,debit,0,demo
+SYN-001148,2025-09-16 09:02:32,IRCTC,IRCTC,1513.84,Travel,debit,0,demo
+SYN-001149,2025-09-16 12:31:57,UBER*ORDER,Uber,140.06,Transport,debit,0,demo
+SYN-001150,2025-09-16 18:38:02,Paradise Biryani UPI,Paradise Biryani,261.14,Food & Dining,debit,0,demo
+SYN-001151,2025-09-16 18:39:07,BOOKMYSHOW BLR,BookMyShow,72.6,Entertainment,debit,0,demo
+SYN-001152,2025-09-16 18:46:24,Ajio,Ajio,2744.97,Shopping,debit,0,demo
+SYN-001153,2025-09-16 19:26:51,McDonald's,McDonald's,105.43,Food & Dining,debit,0,demo
+SYN-001154,2025-09-16 21:07:54,MCDONALD'S PVT LTD,McDonald's,242.5,Food & Dining,debit,0,demo
+SYN-001155,2025-09-17 12:23:50,Rahul Sharma ONLINE,Rahul Sharma,903.07,Transfers,debit,0,demo
+SYN-001156,2025-09-17 14:41:15,Blinkit,Blinkit,1448.12,Groceries,debit,0,demo
+SYN-001157,2025-09-17 17:37:20,NYKAA ONLINE,Nykaa,1653.22,Shopping,debit,0,demo
+SYN-001158,2025-09-18 07:05:14,PMPML Bus Pass*ORDER,PMPML Bus Pass,217.2,Transport,debit,0,demo
+SYN-001159,2025-09-18 09:02:24,UBER*ORDER,Uber,132.06,Transport,debit,0,demo
+SYN-001160,2025-09-18 12:00:19,PHARMEASY,PharmEasy,349.69,Health,debit,0,demo
+SYN-001161,2025-09-18 20:42:24,Paradise Biryani,Paradise Biryani,758.85,Food & Dining,debit,0,demo
+SYN-001162,2025-09-18 21:57:48,Starbucks,Starbucks,647.44,Food & Dining,debit,0,demo
+SYN-001163,2025-09-19 10:51:33,Reliance Smart UPI,Reliance Smart,160.19,Groceries,debit,0,demo
+SYN-001164,2025-09-19 20:13:35,Uber UPI,Uber,71.11,Transport,debit,0,demo
+SYN-001165,2025-09-19 20:32:32,Rapido*ORDER,Rapido,100.82,Transport,debit,0,demo
+SYN-001166,2025-09-19 21:06:56,BOOKMYSHOW PVT LTD,BookMyShow,316.55,Entertainment,debit,0,demo
+SYN-001167,2025-09-19 21:51:16,BURGER KING PUNE,Burger King,432.44,Food & Dining,debit,0,demo
+SYN-001168,2025-09-20 05:22:47,Uber,Uber,762.91,Transport,debit,0,demo
+SYN-001169,2025-09-20 06:59:59,MSEDCL Electricity*ORDER,MSEDCL Electricity,1004.96,Bills & Utilities,debit,0,demo
+SYN-001170,2025-09-20 08:40:04,BARBEQUE NATION,Barbeque Nation,693.84,Food & Dining,debit,0,demo
+SYN-001171,2025-09-20 08:58:41,Zomato,Zomato,398.34,Food & Dining,debit,0,demo
+SYN-001172,2025-09-20 09:26:14,BIGBASKET MUMBAI,BigBasket,304.61,Groceries,debit,0,demo
+SYN-001173,2025-09-20 12:16:22,SWIGGY UPI,Swiggy,285.59,Food & Dining,debit,0,demo
+SYN-001174,2025-09-20 16:17:37,BOOKMYSHOW PUNE,BookMyShow,650.11,Entertainment,debit,0,demo
+SYN-001175,2025-09-20 19:06:20,CROMA PVT LTD,Croma,2262.96,Shopping,debit,0,demo
+SYN-001176,2025-09-20 20:34:11,DOMINO'S PIZZA,Domino's Pizza,283.9,Food & Dining,debit,0,demo
+SYN-001177,2025-09-20 20:48:18,Zepto*ORDER,Zepto,190.1,Groceries,debit,0,demo
+SYN-001178,2025-09-21 13:09:13,CHAI POINT ONLINE,Chai Point,365.54,Food & Dining,debit,0,demo
+SYN-001179,2025-09-21 13:38:57,PUNE METRO ONLINE,Pune Metro,195.94,Transport,debit,0,demo
+SYN-001180,2025-09-21 13:59:00,SWIGGY,Swiggy,119.77,Food & Dining,debit,0,demo
+SYN-001181,2025-09-21 14:31:57,Reliance Smart,Reliance Smart,1112.02,Groceries,debit,0,demo
+SYN-001182,2025-09-21 16:10:14,Amit Kulkarni BLR,Amit Kulkarni,106.26,Transfers,debit,0,demo
+SYN-001183,2025-09-21 16:43:39,Local Kirana Store ONLINE,Local Kirana Store,819.82,Groceries,debit,0,demo
+SYN-001184,2025-09-21 19:47:31,STARBUCKS UPI,Starbucks,4600.69,Food & Dining,debit,1,demo
+SYN-001185,2025-09-21 20:30:05,SWIGGY,Swiggy,284.9,Food & Dining,debit,0,demo
+SYN-001186,2025-09-21 21:04:38,BookMyShow ONLINE,BookMyShow,581.06,Entertainment,debit,0,demo
+SYN-001187,2025-09-21 21:10:53,Ajio PUNE,Ajio,1181.11,Shopping,debit,0,demo
+SYN-001188,2025-09-22 09:19:26,Pune Metro,Pune Metro,481.22,Transport,debit,0,demo
+SYN-001189,2025-09-22 09:57:30,Swiggy PVT LTD,Swiggy,269.02,Food & Dining,debit,0,demo
+SYN-001190,2025-09-22 10:29:47,Zomato,Zomato,411.3,Food & Dining,debit,0,demo
+SYN-001191,2025-09-22 16:39:46,More Supermarket PUNE,More Supermarket,977.35,Groceries,debit,0,demo
+SYN-001192,2025-09-22 19:08:27,Local Kirana Store ONLINE,Local Kirana Store,198.47,Groceries,debit,0,demo
+SYN-001193,2025-09-23 07:57:17,ZOMATO PUNE,Zomato,941.17,Food & Dining,debit,0,demo
+SYN-001194,2025-09-23 10:02:44,1MG,1mg,5572.89,Health,debit,1,demo
+SYN-001195,2025-09-23 10:44:57,Zepto,Zepto,613.24,Groceries,debit,0,demo
+SYN-001196,2025-09-23 11:08:12,LOCAL KIRANA STORE ONLINE,Local Kirana Store,515.16,Groceries,debit,0,demo
+SYN-001197,2025-09-23 11:28:21,Rahul Sharma ONLINE,Rahul Sharma,503.26,Transfers,debit,0,demo
+SYN-001198,2025-09-23 14:41:31,PVR Cinemas UPI,PVR Cinemas,158.12,Entertainment,debit,0,demo
+SYN-001199,2025-09-23 19:19:08,RAPIDO,Rapido,220.67,Transport,debit,0,demo
+SYN-001200,2025-09-23 20:02:26,Ola PUNE,Ola,421.84,Transport,debit,0,demo
+SYN-001201,2025-09-23 21:08:57,NETFLIX PUNE,Netflix,340.53,Entertainment,debit,0,demo
+SYN-001202,2025-09-24 13:00:51,Burger King,Burger King,221.23,Food & Dining,debit,0,demo
+SYN-001203,2025-09-24 17:42:02,MCDONALD'S BLR,McDonald's,580.86,Food & Dining,debit,0,demo
+SYN-001204,2025-09-24 18:41:15,Swiggy,Swiggy,320.06,Food & Dining,debit,0,demo
+SYN-001205,2025-09-24 20:39:44,McDonald's UPI,McDonald's,680.97,Food & Dining,debit,0,demo
+SYN-001206,2025-09-25 09:18:32,RAHUL SHARMA PVT LTD,Rahul Sharma,509.07,Transfers,debit,0,demo
+SYN-001207,2025-09-25 14:17:14,PARADISE BIRYANI,Paradise Biryani,331.76,Food & Dining,debit,0,demo
+SYN-001208,2025-09-25 15:18:14,Blinkit MUMBAI,Blinkit,561.4,Groceries,debit,0,demo
+SYN-001209,2025-09-25 17:26:36,Goibibo,Goibibo,496.97,Travel,debit,0,demo
+SYN-001210,2025-09-25 17:57:01,BIGBASKET,BigBasket,545.51,Groceries,debit,0,demo
+SYN-001211,2025-09-25 19:13:14,PMPML BUS PASS PVT LTD,PMPML Bus Pass,89.38,Transport,debit,0,demo
+SYN-001212,2025-09-25 20:02:48,Paradise Biryani,Paradise Biryani,287.73,Food & Dining,debit,0,demo
+SYN-001213,2025-09-26 02:14:27,BURGER KING PUNE,Burger King,1448.44,Food & Dining,debit,1,demo
+SYN-001214,2025-09-26 09:42:03,Zomato,Zomato,344.9,Food & Dining,debit,0,demo
+SYN-001215,2025-09-26 09:55:40,Reliance Smart ONLINE,Reliance Smart,4040.68,Groceries,debit,0,demo
+SYN-001216,2025-09-26 14:48:52,PARADISE BIRYANI,Paradise Biryani,343.99,Food & Dining,debit,0,demo
+SYN-001217,2025-09-26 16:58:59,DMart ONLINE,DMart,775.66,Groceries,debit,0,demo
+SYN-001218,2025-09-26 18:29:07,Pune Metro*ORDER,Pune Metro,179.69,Transport,debit,0,demo
+SYN-001219,2025-09-26 18:36:21,Chai Point PVT LTD,Chai Point,467.46,Food & Dining,debit,0,demo
+SYN-001220,2025-09-26 19:15:15,Rapido BLR,Rapido,90.68,Transport,debit,0,demo
+SYN-001221,2025-09-26 23:42:21,Domino's Pizza PUNE,Domino's Pizza,741.28,Food & Dining,debit,0,demo
+SYN-001222,2025-09-27 04:39:00,SWIGGY*ORDER,Swiggy,1481.98,Food & Dining,debit,1,demo
+SYN-001223,2025-09-27 09:14:53,SWIGGY UPI,Swiggy,116.02,Food & Dining,debit,0,demo
+SYN-001224,2025-09-27 11:01:58,INOX,Inox,264.17,Entertainment,debit,0,demo
+SYN-001225,2025-09-27 14:26:25,Reliance Smart PUNE,Reliance Smart,1394.07,Groceries,debit,0,demo
+SYN-001226,2025-09-27 16:40:28,DMART,DMart,489.84,Groceries,debit,0,demo
+SYN-001227,2025-09-27 17:00:29,McDonald's*ORDER,McDonald's,535.99,Food & Dining,debit,0,demo
+SYN-001228,2025-09-27 18:09:58,LOCAL KIRANA STORE BLR,Local Kirana Store,629.54,Groceries,debit,0,demo
+SYN-001229,2025-09-28 07:10:50,Sneha Iyer UPI,Sneha Iyer,141.81,Transfers,debit,0,demo
+SYN-001230,2025-09-28 09:11:41,FASTag Recharge,FASTag Recharge,181.72,Transport,debit,0,demo
+SYN-001231,2025-09-28 09:46:24,PMPML Bus Pass,PMPML Bus Pass,174.05,Transport,debit,0,demo
+SYN-001232,2025-09-28 12:04:26,Shell Fuel Station MUMBAI,Shell Fuel Station,1710.53,Fuel,debit,0,demo
+SYN-001233,2025-09-28 14:27:39,PVR Cinemas MUMBAI,PVR Cinemas,523.74,Entertainment,debit,0,demo
+SYN-001234,2025-09-28 19:16:45,MCDONALD'S,McDonald's,1409.49,Food & Dining,debit,0,demo
+SYN-001235,2025-09-28 19:32:41,PARADISE BIRYANI PVT LTD,Paradise Biryani,235.95,Food & Dining,debit,0,demo
+SYN-001236,2025-09-28 20:38:52,DECATHLON*ORDER,Decathlon,935.59,Shopping,debit,0,demo
+SYN-001237,2025-09-28 21:39:32,Pune Metro UPI,Pune Metro,154.24,Transport,debit,0,demo
+SYN-001238,2025-09-28 22:55:03,Starbucks PUNE,Starbucks,516.59,Food & Dining,debit,0,demo
+SYN-001239,2025-09-29 10:55:41,Rapido,Rapido,101.73,Transport,debit,0,demo
+SYN-001240,2025-09-29 12:33:40,Rahul Sharma ONLINE,Rahul Sharma,1022.34,Transfers,debit,0,demo
+SYN-001241,2025-09-29 16:41:04,Flipkart BLR,Flipkart,892.33,Shopping,debit,0,demo
+SYN-001242,2025-09-29 21:39:41,FASTAG RECHARGE BLR,FASTag Recharge,304.89,Transport,debit,0,demo
+SYN-001243,2025-09-29 21:54:43,OLA MUMBAI,Ola,24.27,Transport,debit,0,demo
+SYN-001244,2025-09-30 07:46:24,OLA BLR,Ola,179.07,Transport,debit,0,demo
+SYN-001245,2025-09-30 08:48:26,Local Kirana Store PUNE,Local Kirana Store,392.28,Groceries,debit,0,demo
+SYN-001246,2025-09-30 10:37:50,RELIANCE SMART,Reliance Smart,527.42,Groceries,debit,0,demo
+SYN-001247,2025-09-30 10:49:24,PMPML BUS PASS UPI,PMPML Bus Pass,193.62,Transport,debit,0,demo
+SYN-001248,2025-09-30 12:48:51,INDIAN OIL,Indian Oil,632.74,Fuel,debit,0,demo
+SYN-001249,2025-09-30 13:26:31,Amit Kulkarni BLR,Amit Kulkarni,640.14,Transfers,debit,0,demo
+SYN-001250,2025-09-30 18:36:38,UBER,Uber,60.33,Transport,debit,0,demo
+SYN-001251,2025-09-30 21:47:40,Myntra,Myntra,2503.01,Shopping,debit,0,demo
+SYN-001252,2025-09-30 22:46:48,CROMA,Croma,414.57,Shopping,debit,0,demo

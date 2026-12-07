@@ -1,0 +1,36 @@
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+*.p12
+key.properties
+.env
+.env.*
+secrets.properties
+.DS_Store
+Thumbs.db
+.kotlin/
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+

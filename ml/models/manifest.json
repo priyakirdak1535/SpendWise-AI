@@ -1,0 +1,10 @@
+{
+  "categorizer": {
+    "sha256": "f4798c84deebc953b493309be71a7e25b5806aff02b657aa5a5773a2395492e5",
+    "sklearn": "1.7.2"
+  },
+  "anomaly": {
+    "sha256": "e3397e48b4dfbb5c1380cb78fe70b835a2b663f84946099f19898531001dd7dc",
+    "sklearn": "1.7.2"
+  }
+}

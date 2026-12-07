@@ -1,0 +1,155 @@
+SpendWise AI - test run log
+Run date: 2026-11-07T15:43Z
+Python: Python 3.12.3
+Command: python3 -m unittest discover -s tests -t . -v
+Environment: offline sandbox; FastAPI/httpx/argon2-cffi NOT installed (8 HTTP tests skipped)
+-----
+test_cross_field_validation (tests.test_backend_core.AIGuardTests.test_cross_field_validation) ... ok
+test_deterministic_insight_uses_verified_numbers_and_passes_own_validation (tests.test_backend_core.AIGuardTests.test_deterministic_insight_uses_verified_numbers_and_passes_own_validation) ... ok
+test_external_llm_never_called_without_external_consent (tests.test_backend_core.AIGuardTests.test_external_llm_never_called_without_external_consent) ... ok
+test_insufficient_data_is_stated (tests.test_backend_core.AIGuardTests.test_insufficient_data_is_stated) ... ok
+test_llm_output_with_invented_numbers_rejected (tests.test_backend_core.AIGuardTests.test_llm_output_with_invented_numbers_rejected) ... ok
+test_llm_payload_contains_only_aggregates (tests.test_backend_core.AIGuardTests.test_llm_payload_contains_only_aggregates) ... ok
+test_overspent_insight (tests.test_backend_core.AIGuardTests.test_overspent_insight) ... ok
+test_prompt_injection_text_cannot_alter_numbers (tests.test_backend_core.AIGuardTests.test_prompt_injection_text_cannot_alter_numbers) ... ok
+test_provider_output_validated_and_fallback_used (tests.test_backend_core.AIGuardTests.test_provider_output_validated_and_fallback_used) ... ok
+test_questions_are_answered_deterministically_and_never_sent_to_llm (tests.test_backend_core.AIGuardTests.test_questions_are_answered_deterministically_and_never_sent_to_llm) ... ok
+test_alg_none_token_rejected (tests.test_backend_core.AuthTests.test_alg_none_token_rejected) ... ok
+test_duplicate_registration_rejected (tests.test_backend_core.AuthTests.test_duplicate_registration_rejected) ... ok
+test_extra_fields_rejected (tests.test_backend_core.AuthTests.test_extra_fields_rejected) ... ok
+test_hash_is_salted_and_verifies (tests.test_backend_core.AuthTests.test_hash_is_salted_and_verifies) ... ok
+test_lockout_after_repeated_failures (tests.test_backend_core.AuthTests.test_lockout_after_repeated_failures) ... ok
+test_login_ok_and_wrong_password_same_error_as_unknown_user (tests.test_backend_core.AuthTests.test_login_ok_and_wrong_password_same_error_as_unknown_user) ... ok
+test_logout_revokes_existing_tokens (tests.test_backend_core.AuthTests.test_logout_revokes_existing_tokens) ... ok
+test_password_is_hashed_not_stored_plain (tests.test_backend_core.AuthTests.test_password_is_hashed_not_stored_plain) ... ok
+test_token_tampering_expiry_and_wrong_secret (tests.test_backend_core.AuthTests.test_token_tampering_expiry_and_wrong_secret) ... ok
+test_weak_passwords_and_bad_emails_rejected (tests.test_backend_core.AuthTests.test_weak_passwords_and_bad_emails_rejected) ... ok
+test_cannot_delete_another_account (tests.test_backend_core.AuthorizationTests.test_cannot_delete_another_account) ... ok
+test_same_month_two_users_are_isolated (tests.test_backend_core.AuthorizationTests.test_same_month_two_users_are_isolated) ... ok
+test_user_cannot_read_other_users_summary_or_profile (tests.test_backend_core.AuthorizationTests.test_user_cannot_read_other_users_summary_or_profile) ... ok
+test_user_id_in_body_is_rejected_not_honoured (tests.test_backend_core.AuthorizationTests.test_user_id_in_body_is_rejected_not_honoured) ... ok
+test_missing_or_placeholder_secret_rejected (tests.test_backend_core.ConfigTests.test_missing_or_placeholder_secret_rejected) ... ok
+test_production_rejects_wildcard_cors_and_hides_docs (tests.test_backend_core.ConfigTests.test_production_rejects_wildcard_cors_and_hides_docs) ... ok
+test_consent_values_must_be_booleans (tests.test_backend_core.ConsentTests.test_consent_values_must_be_booleans) ... ok
+test_everything_needs_consent_by_default (tests.test_backend_core.ConsentTests.test_everything_needs_consent_by_default) ... ok
+test_external_requires_backend_and_withdrawing_sync_deletes_synced_data (tests.test_backend_core.ConsentTests.test_external_requires_backend_and_withdrawing_sync_deletes_synced_data) ... ok
+test_backup_notice_is_honest_when_backups_exist (tests.test_backend_core.DeletionTests.test_backup_notice_is_honest_when_backups_exist) ... ok
+test_delete_account_removes_all_rows_and_sessions (tests.test_backend_core.DeletionTests.test_delete_account_removes_all_rows_and_sessions) ... ok
+test_login_throttle_expires (tests.test_backend_core.LimiterTests.test_login_throttle_expires) ... ok
+test_sliding_window (tests.test_backend_core.LimiterTests.test_sliding_window) ... ok
+test_filter_applied_to_real_logger (tests.test_backend_core.LogRedactionTests.test_filter_applied_to_real_logger) ... ok
+test_redact_patterns (tests.test_backend_core.LogRedactionTests.test_redact_patterns) ... ok
+test_app_errors_map_to_expected_status (tests.test_backend_core.SecureErrorTests.test_app_errors_map_to_expected_status) ... ok
+test_db_errors_do_not_reach_clients (tests.test_backend_core.SecureErrorTests.test_db_errors_do_not_reach_clients) ... ok
+test_unknown_exception_leaks_nothing (tests.test_backend_core.SecureErrorTests.test_unknown_exception_leaks_nothing) ... ok
+test_bad_money (tests.test_backend_core.ValidationTests.test_bad_money) ... ok
+test_bad_months (tests.test_backend_core.ValidationTests.test_bad_months) ... ok
+test_categories_cannot_exceed_total (tests.test_backend_core.ValidationTests.test_categories_cannot_exceed_total) ... ok
+test_forecast_and_unusual_input_validation (tests.test_backend_core.ValidationTests.test_forecast_and_unusual_input_validation) ... ok
+test_sql_injection_strings_stored_inertly (tests.test_backend_core.ValidationTests.test_sql_injection_strings_stored_inertly) ... ok
+test_unknown_category_and_oversized_dict (tests.test_backend_core.ValidationTests.test_unknown_category_and_oversized_dict) ... ok
+test_allowance_stable_during_day (tests.test_budget.BudgetTests.test_allowance_stable_during_day) ... ok
+test_available_budget_formula (tests.test_budget.BudgetTests.test_available_budget_formula) ... ok
+test_credits_and_failed_do_not_count (tests.test_budget.BudgetTests.test_credits_and_failed_do_not_count) ... ok
+test_demo_data_excluded_by_default (tests.test_budget.BudgetTests.test_demo_data_excluded_by_default) ... ok
+test_fixed_plus_savings_exceed_income_warns (tests.test_budget.BudgetTests.test_fixed_plus_savings_exceed_income_warns) ... ok
+test_forecast_insufficient_data (tests.test_budget.BudgetTests.test_forecast_insufficient_data) ... ok
+test_forecast_method (tests.test_budget.BudgetTests.test_forecast_method) ... ok
+test_labels_never_say_bank_balance (tests.test_budget.BudgetTests.test_labels_never_say_bank_balance) ... ok
+test_last_day_of_month_divides_by_one (tests.test_budget.BudgetTests.test_last_day_of_month_divides_by_one) ... ok
+test_leap_year_february (tests.test_budget.BudgetTests.test_leap_year_february) ... ok
+test_money_precision_no_float_drift (tests.test_budget.BudgetTests.test_money_precision_no_float_drift) ... ok
+test_negative_inputs_rejected (tests.test_budget.BudgetTests.test_negative_inputs_rejected) ... ok
+test_other_month_ignored (tests.test_budget.BudgetTests.test_other_month_ignored) ... ok
+test_overspent_flag_and_zero_allowance (tests.test_budget.BudgetTests.test_overspent_flag_and_zero_allowance) ... ok
+test_refund_and_reversal_reduce_spending (tests.test_budget.BudgetTests.test_refund_and_reversal_reduce_spending) ... ok
+test_refund_cannot_make_spending_negative (tests.test_budget.BudgetTests.test_refund_cannot_make_spending_negative) ... ok
+test_rejects_nan_bool_none (tests.test_budget.BudgetTests.test_rejects_nan_bool_none) ... ok
+test_remaining_and_daily (tests.test_budget.BudgetTests.test_remaining_and_daily) ... ok
+test_rollover_method (tests.test_budget.BudgetTests.test_rollover_method) ... ok
+test_unknown_method_rejected (tests.test_budget.BudgetTests.test_unknown_method_rejected) ... ok
+test_cross_user_isolation_over_http (tests.test_http_api.HttpTests.test_cross_user_isolation_over_http) ... skipped 'fastapi/httpx not installed'
+test_delete_me (tests.test_http_api.HttpTests.test_delete_me) ... skipped 'fastapi/httpx not installed'
+test_error_body_has_no_internals (tests.test_http_api.HttpTests.test_error_body_has_no_internals) ... skipped 'fastapi/httpx not installed'
+test_invalid_json_is_422_not_500 (tests.test_http_api.HttpTests.test_invalid_json_is_422_not_500) ... skipped 'fastapi/httpx not installed'
+test_oversized_body_rejected (tests.test_http_api.HttpTests.test_oversized_body_rejected) ... skipped 'fastapi/httpx not installed'
+test_rate_limit (tests.test_http_api.HttpTests.test_rate_limit) ... skipped 'fastapi/httpx not installed'
+test_requires_auth (tests.test_http_api.HttpTests.test_requires_auth) ... skipped 'fastapi/httpx not installed'
+test_security_headers_and_no_docs_in_production (tests.test_http_api.HttpTests.test_security_headers_and_no_docs_in_production) ... skipped 'fastapi/httpx not installed'
+test_alerts_always_have_reasons (tests.test_ml_reports.AnomalyTests.test_alerts_always_have_reasons) ... ok
+test_huge_amount_flagged_with_reason (tests.test_ml_reports.AnomalyTests.test_huge_amount_flagged_with_reason) ... ok
+test_insufficient_history_refuses_to_fit (tests.test_ml_reports.AnomalyTests.test_insufficient_history_refuses_to_fit) ... ok
+test_invalid_input (tests.test_ml_reports.AnomalyTests.test_invalid_input) ... ok
+test_normal_spend_not_flagged (tests.test_ml_reports.AnomalyTests.test_normal_spend_not_flagged) ... ok
+test_stats_fallback_and_daily_spikes (tests.test_ml_reports.AnomalyTests.test_stats_fallback_and_daily_spikes) ... ok
+test_invalid_input_falls_back_safely (tests.test_ml_reports.CategorizerTests.test_invalid_input_falls_back_safely) ... ok
+test_no_train_test_row_overlap_in_temporal_split (tests.test_ml_reports.CategorizerTests.test_no_train_test_row_overlap_in_temporal_split) ... ok
+test_rules_and_model (tests.test_ml_reports.CategorizerTests.test_rules_and_model) ... ok
+test_unfitted_model_still_works_via_rules (tests.test_ml_reports.CategorizerTests.test_unfitted_model_still_works_via_rules) ... ok
+test_complete_month_and_validation (tests.test_ml_reports.ForecastTests.test_complete_month_and_validation) ... ok
+test_early_month_uses_history (tests.test_ml_reports.ForecastTests.test_early_month_uses_history) ... ok
+test_insufficient_data (tests.test_ml_reports.ForecastTests.test_insufficient_data) ... ok
+test_never_projects_below_already_spent (tests.test_ml_reports.ForecastTests.test_never_projects_below_already_spent) ... ok
+test_run_rate (tests.test_ml_reports.ForecastTests.test_run_rate) ... ok
+test_trend_with_enough_history (tests.test_ml_reports.ForecastTests.test_trend_with_enough_history) ... ok
+test_ml_service_falls_back_when_models_missing (tests.test_ml_reports.ModelStoreTests.test_ml_service_falls_back_when_models_missing) ... model categorizer unavailable; using fallback
+model anomaly unavailable; using fallback
+ok
+test_ml_service_uses_model_when_valid (tests.test_ml_reports.ModelStoreTests.test_ml_service_uses_model_when_valid) ... ok
+test_path_traversal_and_missing_refused (tests.test_ml_reports.ModelStoreTests.test_path_traversal_and_missing_refused) ... ok
+test_roundtrip (tests.test_ml_reports.ModelStoreTests.test_roundtrip) ... ok
+test_tampered_file_refused (tests.test_ml_reports.ModelStoreTests.test_tampered_file_refused) ... ok
+test_caps_fit_budget_and_keep_essentials (tests.test_ml_reports.PatternsAndRecommendTests.test_caps_fit_budget_and_keep_essentials) ... ok
+test_infeasible_cases (tests.test_ml_reports.PatternsAndRecommendTests.test_infeasible_cases) ... ok
+test_patterns (tests.test_ml_reports.PatternsAndRecommendTests.test_patterns) ... ok
+test_pdf_generated (tests.test_ml_reports.ReportTests.test_pdf_generated) ... ok
+test_contains_no_real_identifiers (tests.test_ml_reports.SynthTests.test_contains_no_real_identifiers) ... ok
+test_is_labelled_sample_data_and_reproducible (tests.test_ml_reports.SynthTests.test_is_labelled_sample_data_and_reproducible) ... ok
+test_allowlist_is_enforced_even_for_lookalikes (tests.test_parser.ParserTests.test_allowlist_is_enforced_even_for_lookalikes) ... ok
+test_ambiguous_direction_rejected (tests.test_parser.ParserTests.test_ambiguous_direction_rejected) ... ok
+test_bad_timestamps (tests.test_parser.ParserTests.test_bad_timestamps) ... ok
+test_balance_not_mistaken_for_amount (tests.test_parser.ParserTests.test_balance_not_mistaken_for_amount) ... ok
+test_bank_debit_credited_to_vpa (tests.test_parser.ParserTests.test_bank_debit_credited_to_vpa) ... ok
+test_credit_received (tests.test_parser.ParserTests.test_credit_received) ... ok
+test_empty_and_none_text (tests.test_parser.ParserTests.test_empty_and_none_text) ... ok
+test_failed_pending_declined_rejected (tests.test_parser.ParserTests.test_failed_pending_declined_rejected) ... ok
+test_hostile_input_does_not_crash (tests.test_parser.ParserTests.test_hostile_input_does_not_crash) ... ok
+test_indian_number_format_and_rupee_symbol (tests.test_parser.ParserTests.test_indian_number_format_and_rupee_symbol) ... ok
+test_legit_alert_with_do_not_share_boilerplate_is_kept (tests.test_parser.ParserTests.test_legit_alert_with_do_not_share_boilerplate_is_kept) ... ok
+test_masked_account_digits_not_mistaken_for_otp_code (tests.test_parser.ParserTests.test_masked_account_digits_not_mistaken_for_otp_code) ... ok
+test_merchant_length_capped (tests.test_parser.ParserTests.test_merchant_length_capped) ... ok
+test_merchant_optional (tests.test_parser.ParserTests.test_merchant_optional) ... ok
+test_missing_amount (tests.test_parser.ParserTests.test_missing_amount) ... ok
+test_negative_amount_not_parsed (tests.test_parser.ParserTests.test_negative_amount_not_parsed) ... ok
+test_no_transaction_verb (tests.test_parser.ParserTests.test_no_transaction_verb) ... ok
+test_otp_rejected (tests.test_parser.ParserTests.test_otp_rejected) ... ok
+test_phone_number_vpa_is_masked (tests.test_parser.ParserTests.test_phone_number_vpa_is_masked) ... ok
+test_pin_password_login_cvv_rejected (tests.test_parser.ParserTests.test_pin_password_login_cvv_rejected) ... ok
+test_promotional_rejected (tests.test_parser.ParserTests.test_promotional_rejected) ... ok
+test_raw_text_not_retained_in_result (tests.test_parser.ParserTests.test_raw_text_not_retained_in_result) ... ok
+test_refund (tests.test_parser.ParserTests.test_refund) ... ok
+test_reversal (tests.test_parser.ParserTests.test_reversal) ... ok
+test_same_amount_repeated_is_fine (tests.test_parser.ParserTests.test_same_amount_repeated_is_fine) ... ok
+test_title_and_text_combined (tests.test_parser.ParserTests.test_title_and_text_combined) ... ok
+test_two_different_amounts_is_ambiguous (tests.test_parser.ParserTests.test_two_different_amounts_is_ambiguous) ... ok
+test_unsupported_package_rejected_without_parsing (tests.test_parser.ParserTests.test_unsupported_package_rejected_without_parsing) ... ok
+test_upi_paid (tests.test_parser.ParserTests.test_upi_paid) ... ok
+test_zero_and_oversized_amounts_rejected (tests.test_parser.ParserTests.test_zero_and_oversized_amounts_rejected) ... ok
+test_cannot_enable_without_consent (tests.test_pipeline.PipelineTests.test_cannot_enable_without_consent) ... ok
+test_categorised_by_rules (tests.test_pipeline.PipelineTests.test_categorised_by_rules) ... ok
+test_dashboard_updates_after_valid_transactions (tests.test_pipeline.PipelineTests.test_dashboard_updates_after_valid_transactions) ... ok
+test_delete_all_physically_removes_rows (tests.test_pipeline.PipelineTests.test_delete_all_physically_removes_rows) ... ok
+test_deletion_leaves_no_bytes_on_disk (tests.test_pipeline.PipelineTests.test_deletion_leaves_no_bytes_on_disk) ... ok
+test_different_refs_same_amount_both_saved (tests.test_pipeline.PipelineTests.test_different_refs_same_amount_both_saved) ... ok
+test_disable_stops_processing (tests.test_pipeline.PipelineTests.test_disable_stops_processing) ... ok
+test_duplicate_same_ref_even_across_apps (tests.test_pipeline.PipelineTests.test_duplicate_same_ref_even_across_apps) ... ok
+test_duplicate_without_ref_within_window (tests.test_pipeline.PipelineTests.test_duplicate_without_ref_within_window) ... ok
+test_monitoring_is_off_by_default (tests.test_pipeline.PipelineTests.test_monitoring_is_off_by_default) ... ok
+test_offline_operation (tests.test_pipeline.PipelineTests.test_offline_operation) ... ok
+test_same_amount_far_apart_is_not_duplicate (tests.test_pipeline.PipelineTests.test_same_amount_far_apart_is_not_duplicate) ... ok
+test_unsupported_and_sensitive_not_stored (tests.test_pipeline.PipelineTests.test_unsupported_and_sensitive_not_stored) ... ok
+
+----------------------------------------------------------------------
+Ran 142 tests in 10.426s
+
+OK (skipped=8)

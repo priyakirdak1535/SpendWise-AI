@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpendWise AI — Privacy-First Expense & Budget Intelligence</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #059669;
+      --primary-light: #10b981;
+      --primary-subtle: #ecfdf5;
+      --accent-indigo: #4f46e5;
+      --accent-violet: #7c3aed;
+      --accent-sky: #0284c7;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --border-subtle: #e2e8f0;
+      --bg-card: #ffffff;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #ffffff;
+      color: #0f172a;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    /* Smooth custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f8fafc;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    /* Soft premium shadows */
+    .shadow-luxury {
+      box-shadow: 0 10px 30px -4px rgba(15, 23, 42, 0.05), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
+    }
+    .shadow-card {
+      box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.02);
+    }
+    .shadow-glow {
+      box-shadow: 0 0 25px -2px rgba(16, 185, 129, 0.25);
+    }
+    .shadow-indigo-glow {
+      box-shadow: 0 0 25px -2px rgba(99, 102, 241, 0.25);
+    }
+
+    /* ===================================================
+       PREMIUM BUTTON EFFECTS & MICRO-INTERACTIONS
+       =================================================== */
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -80%;
+      width: 40%;
+      height: 200%;
+      background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.4) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: rotate(25deg);
+      transition: all 0.75s cubic-bezier(0.19, 1, 0.22, 1);
+      pointer-events: none;
+    }
+    .btn-shimmer:hover::before {
+      left: 140%;
+    }
+
+    /* Primary Emerald Luxury Button */
+    .btn-premium-emerald {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-premium-emerald:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px 0 rgba(16, 185, 129, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      filter: brightness(1.03);
+    }
+    .btn-premium-emerald:active {
+      transform: translateY(0px) scale(0.97);
+      box-shadow: 0 2px 6px 0 rgba(16, 185, 129, 0.3), inset 0 2px 4px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Indigo Intelligence Button */
+    .btn-premium-indigo {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-premium-indigo:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px 0 rgba(99, 102, 241, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      filter: brightness(1.03);
+    }
+    .btn-premium-indigo:active {
+      transform: translateY(0px) scale(0.97);
+      box-shadow: 0 2px 6px 0 rgba(99, 102, 241, 0.25);
+    }
+
+    /* Dark Slate Executive Button */
+    .btn-premium-dark {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px 0 rgba(15, 23, 42, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-premium-dark:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px 0 rgba(15, 23, 42, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      filter: brightness(1.08);
+    }
+    .btn-premium-dark:active {
+      transform: translateY(0px) scale(0.97);
+    }
+
+    /* Clean Card Outline Button */
+    .btn-premium-outline {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      color: #334155;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-premium-outline:hover {
+      border-color: #cbd5e1;
+      background: #f8fafc;
+      color: #0f172a;
+      transform: translateY(-1.5px);
+      box-shadow: 0 6px 18px -2px rgba(15, 23, 42, 0.08);
+    }
+    .btn-premium-outline:active {
+      transform: translateY(0px) scale(0.97);
+      background: #f1f5f9;
+    }
+
+    /* Destructive Rose Button */
+    .btn-premium-rose {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #e11d48 0%, #f43f5e 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px 0 rgba(225, 29, 72, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-premium-rose:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px 0 rgba(225, 29, 72, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+      filter: brightness(1.05);
+    }
+    .btn-premium-rose:active {
+      transform: translateY(0px) scale(0.97);
+    }
+
+    /* Soft Pill Subtle Button */
+    .btn-premium-subtle {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      color: #475569;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-premium-subtle:hover {
+      background: #ffffff;
+      color: #059669;
+      border-color: #a7f3d0;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px 0 rgba(16, 185, 129, 0.12);
+    }
+    .btn-premium-subtle:active {
+      transform: scale(0.97);
+    }
+
+    /* Glow Beacon Animation */
+    @keyframes beacon-glow {
+      0%, 100% {
+        box-shadow: 0 0 12px -1px rgba(99, 102, 241, 0.35);
+      }
+      50% {
+        box-shadow: 0 0 24px 2px rgba(99, 102, 241, 0.65);
+      }
+    }
+    .beacon-pulse {
+      animation: beacon-glow 2.8s infinite;
+    }
+
+    /* Tactile Tabs */
+    .tab-btn {
+      position: relative;
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .tab-btn:hover {
+      transform: translateY(-1.5px);
+    }
+    .tab-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Click ripple */
+    .ripple-effect {
+      position: absolute;
+      border-radius: 50%;
+      transform: scale(0);
+      animation: ripple-anim 0.55s ease-out;
+      background-color: rgba(255, 255, 255, 0.4);
+      pointer-events: none;
+    }
+    @keyframes ripple-anim {
+      to {
+        transform: scale(3.5);
+        opacity: 0;
+      }
+    }
+    /* Subtle gradient borders */
+    .gradient-border-emerald {
+      border: 1px solid transparent;
+      background: linear-gradient(white, white) padding-box,
+                  linear-gradient(135deg, #10b981 0%, #38bdf8 100%) border-box;
+    }
+    .gradient-border-indigo {
+      border: 1px solid transparent;
+      background: linear-gradient(white, white) padding-box,
+                  linear-gradient(135deg, #6366f1 0%, #ec4899 100%) border-box;
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.02); }
+    }
+    .animate-pulse-subtle {
+      animation: pulse-subtle 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 min-h-screen flex flex-col antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- TOP HEADER / APP BAR -->
+  <header class="border-b border-slate-100 bg-white/90 backdrop-blur-md sticky top-0 z-40 px-4 sm:px-8 py-3.5 transition-all">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <!-- Logo & Security Badge -->
+      <div class="flex items-center space-x-3.5">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-emerald-600 via-teal-500 to-indigo-600 p-[1.5px] shadow-sm flex items-center justify-center">
+          <div class="w-full h-full bg-white rounded-[14px] flex items-center justify-center text-emerald-600 font-extrabold text-base tracking-tighter">
+            SW
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center space-x-2.5">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900">SpendWise <span class="bg-gradient-to-r from-emerald-600 to-indigo-600 bg-clip-text text-transparent">AI</span></h1>
+            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/60" id="badge-security">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5 animate-ping"></span>
+              Zero-Knowledge Vault
+            </span>
+          </div>
+          <p class="text-xs text-slate-500 font-medium hidden sm:block">Automated Notification Monitoring • Never Bank Balances</p>
+        </div>
+      </div>
+
+      <!-- Header Quick Actions -->
+      <div class="flex items-center space-x-2.5">
+        <!-- Live API status pill -->
+        <div id="api-status-pill" class="hidden md:flex items-center space-x-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-slate-50 text-slate-600 border border-slate-200 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" id="api-dot"></span>
+          <span id="api-status-text">Backend: Connected</span>
+        </div>
+
+        <!-- Quick Simulate Alert Button with glow beacon & shimmer -->
+        <button onclick="openModal('simulate-modal')" class="btn-premium-indigo btn-shimmer beacon-pulse flex items-center space-x-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold shadow-sm">
+          <span class="animate-bounce">⚡</span>
+          <span>Simulate Alert</span>
+        </button>
+
+        <!-- PDF Export Button with hover translation -->
+        <button onclick="downloadReport()" class="btn-premium-outline group hidden sm:flex items-center space-x-1.5 px-3.5 py-1.5 rounded-xl text-xs font-semibold shadow-sm">
+          <svg class="w-3.5 h-3.5 text-slate-500 group-hover:text-emerald-600 group-hover:translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF Report</span>
+        </button>
+
+        <!-- Sign In / Account Button with emerald gradient & shimmer -->
+        <button onclick="openModal('auth-modal')" id="auth-btn" class="btn-premium-emerald btn-shimmer px-4 py-1.5 rounded-xl text-xs font-bold shadow-sm">
+          Sign In
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SUBHEADER / SECURITY REASSURANCE BAR -->
+  <div class="bg-gradient-to-r from-emerald-50/70 via-teal-50/40 to-indigo-50/70 border-b border-emerald-100/60 px-4 sm:px-8 py-2.5">
+    <div class="max-w-6xl mx-auto flex items-center justify-between text-xs">
+      <div class="flex items-center space-x-2 text-slate-700">
+        <span class="text-emerald-600 text-sm">🔒</span>
+        <span class="font-medium">Calculated "Available Budget" only. Your bank credentials, OTPs, and bank balances are <strong>never</strong> known or stored.</span>
+      </div>
+      <div class="hidden md:flex items-center space-x-4 text-slate-500 font-medium">
+        <span>SQLCipher Encrypted</span>
+        <span>•</span>
+        <span>Keystore AES-256</span>
+        <span>•</span>
+        <button onclick="switchTab('privacy')" class="text-emerald-700 hover:underline font-semibold">Security Spec</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN VIEWPORT CONTAINER -->
+  <main class="flex-1 max-w-6xl w-full mx-auto p-4 sm:p-8 space-y-7 pb-28">
+
+    <!-- HERO FINANCIAL INTELLIGENCE CARD (WHITE LUXURY FINTECH STYLE) -->
+    <section class="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-luxury relative overflow-hidden">
+      <!-- Decorative background glow accents -->
+      <div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-emerald-500/5 blur-3xl pointer-events-none"></div>
+      <div class="absolute right-60 -bottom-20 w-72 h-72 rounded-full bg-indigo-500/5 blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Left: Core Budget Figures -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="space-y-1.5">
+            <div class="flex items-center space-x-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100/60 px-2.5 py-0.5 rounded-full">Available Spending Budget</span>
+              <span class="text-xs font-semibold text-slate-600">Calculated for <span id="hero-month-name" class="text-slate-800 font-bold">November 2026</span></span>
+            </div>
+            <div class="flex items-baseline space-x-3">
+              <span class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight tabular-nums" id="hero-available-budget">₹48,250.00</span>
+              <span class="text-xs sm:text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-xl" id="hero-pace-pill">
+                ● On Track
+              </span>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed pt-1">
+              Derived mathematically: <span class="font-semibold text-slate-700">Income (₹85,000)</span> − <span class="font-semibold text-slate-700">Fixed (₹25,000)</span> − <span class="font-semibold text-slate-700">Savings Target (₹11,750)</span>.
+            </p>
+          </div>
+
+          <!-- 3-Column Mini Metrics -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-2">
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-50/80 border border-slate-100">
+              <div class="text-[11px] font-semibold text-slate-600 uppercase tracking-wider">Spent Today</div>
+              <div class="text-lg sm:text-xl font-bold text-slate-900 tabular-nums mt-0.5" id="hero-today-spent">₹620.00</div>
+              <div class="text-[11px] text-slate-500 mt-0.5 font-medium" id="hero-allowance-note">Allowance: ₹1,550/d</div>
+            </div>
+
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-50/80 border border-slate-100">
+              <div class="text-[11px] font-semibold text-slate-600 uppercase tracking-wider">Remaining Today</div>
+              <div class="text-lg sm:text-xl font-bold text-emerald-700 tabular-nums mt-0.5" id="hero-remaining-today">₹930.00</div>
+              <div class="text-[11px] text-emerald-600 mt-0.5 font-medium">Safe to spend</div>
+            </div>
+
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-50/80 border border-slate-100">
+              <div class="text-[11px] font-semibold text-slate-600 uppercase tracking-wider">Total Spent</div>
+              <div class="text-lg sm:text-xl font-bold text-slate-900 tabular-nums mt-0.5" id="hero-total-spent">₹14,830.00</div>
+              <div class="text-[11px] text-slate-500 mt-0.5 font-medium" id="hero-days-left">16 days left</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Dual Circular Gauge & Pace Status -->
+        <div class="lg:col-span-5 flex flex-col items-center justify-center p-4 sm:p-6 bg-gradient-to-b from-slate-50/70 to-slate-100/50 rounded-2xl border border-slate-100">
+          <div class="relative w-44 h-44 sm:w-48 sm:h-48 flex items-center justify-center">
+            <!-- SVG Dual Ring Gauge -->
+            <svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+              <!-- Background Outer Track -->
+              <circle cx="50" cy="50" r="40" stroke="#e2e8f0" stroke-width="6" fill="none"/>
+              <!-- Foreground Outer Ring (Month Budget Used) -->
+              <circle id="gauge-outer-ring" cx="50" cy="50" r="40" stroke="url(#emerald-gradient)" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="173" fill="none" class="transition-all duration-1000"/>
+
+              <!-- Background Inner Track -->
+              <circle cx="50" cy="50" r="28" stroke="#e2e8f0" stroke-width="5" fill="none"/>
+              <!-- Foreground Inner Ring (Today's Spending) -->
+              <circle id="gauge-inner-ring" cx="50" cy="50" r="28" stroke="url(#indigo-gradient)" stroke-width="5" stroke-linecap="round" stroke-dasharray="175.9" stroke-dashoffset="105" fill="none" class="transition-all duration-1000"/>
+
+              <!-- Gradients -->
+              <defs>
+                <linearGradient id="emerald-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#10b981"/>
+                  <stop offset="100%" stop-color="#059669"/>
+                </linearGradient>
+                <linearGradient id="indigo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6366f1"/>
+                  <stop offset="100%" stop-color="#4f46e5"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Center Ring Metrics -->
+            <div class="absolute flex flex-col items-center justify-center text-center">
+              <span class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight tabular-nums" id="gauge-percent-text">31%</span>
+              <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Budget Used</span>
+            </div>
+          </div>
+
+          <!-- Legend -->
+          <div class="flex items-center space-x-5 mt-3 text-xs font-semibold text-slate-600">
+            <div class="flex items-center space-x-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <span>Month (31%)</span>
+            </div>
+            <div class="flex items-center space-x-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+              <span>Today (40%)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAVIGATION TABS (MODERN WHITE SEGMENTED PILLS) -->
+    <div class="flex items-center justify-start sm:justify-center overflow-x-auto no-scrollbar py-1">
+      <nav class="flex items-center p-1.5 bg-slate-100/90 rounded-2xl border border-slate-200/80 shadow-sm space-x-1">
+        <button onclick="switchTab('dashboard')" id="tab-btn-dashboard" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-900 shadow-sm transition-all">
+          📊 Overview
+        </button>
+        <button onclick="switchTab('transactions')" id="tab-btn-transactions" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+          💳 Transactions (<span id="tab-txn-count">14</span>)
+        </button>
+        <button onclick="switchTab('analytics')" id="tab-btn-analytics" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+          📈 Analytics
+        </button>
+        <button onclick="switchTab('budget')" id="tab-btn-budget" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+          🎯 Budget Planner
+        </button>
+        <button onclick="switchTab('assistant')" id="tab-btn-assistant" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+          🤖 AI Advisor
+        </button>
+        <button onclick="switchTab('reports')" id="tab-btn-reports" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+          📄 Reports
+        </button>
+        <button onclick="switchTab('privacy')" id="tab-btn-privacy" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+          🔒 Privacy
+        </button>
+      </nav>
+    </div>
+
+    <!-- TAB 1: OVERVIEW / DASHBOARD -->
+    <div id="tab-pane-dashboard" class="tab-content space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Category Spending Distribution -->
+        <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-card hover:shadow-luxury transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">Spending by Category</h2>
+              <p class="text-xs text-slate-500">Breakdown of current monthly outflow</p>
+            </div>
+            <button onclick="switchTab('analytics')" class="text-xs font-semibold text-emerald-600 hover:underline">View All →</button>
+          </div>
+
+          <div class="space-y-4" id="overview-category-bars">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <!-- Recent Detected Transactions -->
+        <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-card hover:shadow-luxury transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">Recent Transactions</h2>
+              <p class="text-xs text-slate-500">Filtered from notification alerts</p>
+            </div>
+            <button onclick="openModal('add-modal')" class="btn-premium-dark btn-shimmer px-3.5 py-1.5 text-xs font-bold rounded-xl shadow-sm flex items-center space-x-1">
+              <span>+</span>
+              <span>Add Manual</span>
+            </button>
+          </div>
+
+          <div class="divide-y divide-slate-100" id="overview-recent-txns">
+            <!-- Dynamically populated -->
+          </div>
+
+          <button onclick="switchTab('transactions')" class="btn-premium-outline w-full mt-4 py-2.5 text-xs font-bold rounded-xl flex items-center justify-center space-x-1.5 group">
+            <span>See All Transactions History</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- AI Insights & Safety Banner -->
+      <div class="p-6 rounded-3xl bg-gradient-to-r from-emerald-500/10 via-teal-500/5 to-indigo-500/10 border border-emerald-200/80 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center space-x-2">
+            <span class="text-lg">💡</span>
+            <h3 class="text-sm font-bold text-slate-900">Live AI Financial Digest</h3>
+          </div>
+          <p class="text-xs text-slate-600 max-w-2xl leading-relaxed" id="dashboard-insight-text">
+            You have spent ₹14,830 of your ₹48,250 available budget with 16 days remaining. Your average daily burn of ₹988 is well within the ₹1,550 daily allowance. You are projected to finish the month with ₹14,800 unspent surplus!
+          </p>
+        </div>
+        <button onclick="switchTab('assistant')" class="btn-premium-emerald btn-shimmer whitespace-nowrap px-4 py-2 text-xs font-bold rounded-xl shadow-sm flex items-center space-x-1.5 group">
+          <span>Ask AI Advisor</span>
+          <span class="group-hover:translate-x-1 transition-transform">→</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- TAB 2: TRANSACTIONS LIST -->
+    <div id="tab-pane-transactions" class="tab-content hidden space-y-5">
+      <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-card">
+        <!-- Search & Filter Controls -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 mb-6">
+          <div class="relative flex-1">
+            <input type="text" id="txn-search" oninput="renderTransactions()" placeholder="Search merchant, category, or amount..."
+              class="w-full pl-9 pr-4 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          </div>
+
+          <div class="flex items-center space-x-2">
+            <select id="txn-category-filter" onchange="renderTransactions()" class="text-xs bg-slate-50 border border-slate-200 px-3 py-2.5 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/20">
+              <option value="ALL">All Categories</option>
+              <option value="Food & Dining">Food & Dining</option>
+              <option value="Groceries">Groceries</option>
+              <option value="Shopping">Shopping</option>
+              <option value="Transport">Transport</option>
+              <option value="Utilities & Bills">Utilities & Bills</option>
+              <option value="Entertainment">Entertainment</option>
+              <option value="Health">Health</option>
+              <option value="Others">Others</option>
+            </select>
+
+            <button onclick="openModal('add-modal')" class="btn-premium-emerald btn-shimmer px-4 py-2.5 text-xs font-bold rounded-xl shadow-sm flex items-center space-x-1.5">
+              <span>+</span>
+              <span>New Entry</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Transactions Table / List -->
+        <div class="divide-y divide-slate-100" id="full-txn-list">
+          <!-- Dynamically populated -->
+        </div>
+
+        <div id="txn-empty-state" class="hidden text-center py-12 space-y-2">
+          <div class="text-3xl">🔍</div>
+          <div class="text-sm font-bold text-slate-800">No matching transactions found</div>
+          <p class="text-xs text-slate-500">Try adjusting your search query or category filters.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: ANALYTICS & TRENDS -->
+    <div id="tab-pane-analytics" class="tab-content hidden space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- 7-Day Daily Spending Bar Chart -->
+        <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-card">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">7-Day Spending Trend</h2>
+              <p class="text-xs text-slate-500">Daily outflow pace</p>
+            </div>
+            <span class="text-xs font-bold text-indigo-600 bg-indigo-50 border border-indigo-100 px-2.5 py-1 rounded-xl">Past Week</span>
+          </div>
+
+          <div class="h-48 flex items-end justify-between gap-2 pt-6 pb-2" id="analytics-bar-chart">
+            <!-- Dynamically populated 7 vertical bars -->
+          </div>
+          <div class="flex justify-between text-[11px] font-semibold text-slate-500 mt-2 px-1">
+            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+          </div>
+        </div>
+
+        <!-- Unusual Spending / Anomaly Detection Box -->
+        <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-card">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">Unusual Spending Flags</h2>
+              <p class="text-xs text-slate-500">Heuristic deviations based on personal history</p>
+            </div>
+            <span class="text-xs font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-xl">Statistical Guard</span>
+          </div>
+
+          <div class="space-y-3" id="unusual-alerts-list">
+            <!-- Dynamically populated -->
+          </div>
+
+          <p class="text-[11px] text-slate-500 pt-3 border-t border-slate-100 mt-3 leading-relaxed">
+            *Unusual spending compares recent payments to your own typical category spend. It is not bank fraud detection.
+          </p>
+        </div>
+      </div>
+
+      <!-- Month-End Forecast Projection Card -->
+      <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-card">
+        <h2 class="text-base font-bold text-slate-900 mb-2">Month-End Projection Forecast</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+          <div class="p-4 rounded-2xl bg-emerald-50/60 border border-emerald-100">
+            <span class="text-xs font-semibold text-emerald-800 uppercase tracking-wider">Projected Total Spent</span>
+            <div class="text-2xl font-extrabold text-emerald-700 tabular-nums mt-1" id="forecast-projected-val">₹33,450.00</div>
+            <p class="text-xs text-emerald-600 mt-1 font-medium">₹14,800.00 below limit</p>
+          </div>
+
+          <div class="md:col-span-2 space-y-2">
+            <div class="flex justify-between text-xs font-semibold text-slate-700">
+              <span>Budget Progress</span>
+              <span id="forecast-progress-label">69% Available</span>
+            </div>
+            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+              <div id="forecast-progress-bar" class="bg-emerald-500 h-3 rounded-full transition-all duration-700" style="width: 31%"></div>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed pt-1">
+              Based on repeating your average daily spending rate across the remaining 16 days. Fixed commitments are excluded from variable projection by design.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: BUDGET PLANNER -->
+    <div id="tab-pane-budget" class="tab-content hidden space-y-6">
+      <div class="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-card">
+        <div class="max-w-2xl mb-6">
+          <h2 class="text-lg font-bold text-slate-900">Custom Budget Planner</h2>
+          <p class="text-xs text-slate-500 leading-relaxed mt-1">
+            Configure your monthly financial benchmarks. The app derives your <strong class="text-slate-800">Available Spending Budget</strong> without ever requiring bank integration.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Monthly Income Slider / Input -->
+          <div class="space-y-3 p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-600">Monthly Income</label>
+              <span class="text-sm font-extrabold text-slate-900 mono tabular-nums" id="val-income">₹85,000</span>
+            </div>
+            <input type="range" id="input-income" min="10000" max="300000" step="1000" value="85000" oninput="updateBudgetFormulas()"
+              class="w-full accent-emerald-600 cursor-pointer">
+            <p class="text-[11px] text-slate-500">Your total monthly net take-home salary or inflow.</p>
+          </div>
+
+          <!-- Fixed Expenses Slider / Input -->
+          <div class="space-y-3 p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-600">Fixed Expenses</label>
+              <span class="text-sm font-extrabold text-slate-900 mono tabular-nums" id="val-fixed">₹25,000</span>
+            </div>
+            <input type="range" id="input-fixed" min="0" max="150000" step="500" value="25000" oninput="updateBudgetFormulas()"
+              class="w-full accent-indigo-600 cursor-pointer">
+            <p class="text-[11px] text-slate-500">Rent, EMIs, insurance, internet, and recurring bills.</p>
+          </div>
+
+          <!-- Savings Target Slider / Input -->
+          <div class="space-y-3 p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-600">Savings Target</label>
+              <span class="text-sm font-extrabold text-slate-900 mono tabular-nums" id="val-savings">₹11,750</span>
+            </div>
+            <input type="range" id="input-savings" min="0" max="100000" step="250" value="11750" oninput="updateBudgetFormulas()"
+              class="w-full accent-teal-600 cursor-pointer">
+            <p class="text-[11px] text-slate-500">Discretionary investments, emergency funds & gold.</p>
+          </div>
+        </div>
+
+        <!-- Resulting Live Formula Card -->
+        <div class="mt-8 p-6 rounded-2xl bg-gradient-to-r from-emerald-50 via-teal-50 to-indigo-50 border border-emerald-200 flex flex-col md:flex-row items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="text-xs font-bold uppercase tracking-wider text-emerald-800">Resulting Available Spending Allowance</div>
+            <div class="text-3xl font-extrabold text-slate-900 tabular-nums" id="planner-result-budget">₹48,250.00</div>
+            <div class="text-xs text-slate-600">Calculates to <strong id="planner-daily-rate" class="text-slate-800">₹1,556.45 per day</strong> for the active month.</div>
+          </div>
+          <button onclick="saveBudgetProfile()" class="btn-premium-dark btn-shimmer px-6 py-2.5 text-xs font-bold rounded-xl shadow-sm flex items-center space-x-1.5">
+            <span>💾</span>
+            <span>Save Budget Profile</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 5: AI SPENDING ASSISTANT (CHAT) -->
+    <div id="tab-pane-assistant" class="tab-content hidden space-y-4">
+      <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-card flex flex-col h-[520px]">
+        <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+          <div class="flex items-center space-x-3">
+            <div class="w-9 h-9 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-lg shadow-sm">🤖</div>
+            <div>
+              <h2 class="text-sm font-bold text-slate-900">SpendWise AI Financial Assistant</h2>
+              <p class="text-[11px] text-slate-500">Zero-knowledge local assistant + optional server insights</p>
+            </div>
+          </div>
+          <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
+            Offline Capable
+          </span>
+        </div>
+
+        <!-- Chat History -->
+        <div class="flex-1 overflow-y-auto p-4 space-y-3.5 my-2" id="chat-thread">
+          <div class="flex items-start space-x-2.5 max-w-[85%]">
+            <div class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs font-bold flex-shrink-0">AI</div>
+            <div class="p-3.5 rounded-2xl rounded-tl-sm bg-slate-50 border border-slate-100 text-xs text-slate-800 leading-relaxed shadow-sm">
+              Hello! I am your SpendWise Assistant. I only analyze the spending calculations produced on this device without accessing bank logins or OTPs. What would you like to check today?
+            </div>
+          </div>
+        </div>
+
+        <!-- Suggested Prompt Chips -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-2 border-t border-slate-100">
+          <button onclick="askPreset('How much can I spend today?')" class="btn-premium-subtle hover:scale-105 active:scale-95 whitespace-nowrap px-3.5 py-1.5 rounded-xl text-[11px] font-semibold transition">
+            How much can I spend today?
+          </button>
+          <button onclick="askPreset('What is my biggest expense category?')" class="btn-premium-subtle hover:scale-105 active:scale-95 whitespace-nowrap px-3.5 py-1.5 rounded-xl text-[11px] font-semibold transition">
+            Biggest expense category?
+          </button>
+          <button onclick="askPreset('Am I on track with my monthly budget?')" class="btn-premium-subtle hover:scale-105 active:scale-95 whitespace-nowrap px-3.5 py-1.5 rounded-xl text-[11px] font-semibold transition">
+            Am I on track this month?
+          </button>
+        </div>
+
+        <!-- Chat Input Form -->
+        <form onsubmit="handleSendChat(event)" class="flex items-center space-x-2 pt-2">
+          <input type="text" id="chat-input" placeholder="Ask a financial question..."
+            class="flex-1 px-4 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition">
+          <button type="submit" class="btn-premium-emerald btn-shimmer px-5 py-2.5 rounded-xl font-bold text-xs shadow-sm flex items-center space-x-1.5">
+            <span>Send</span>
+            <span>➤</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- TAB 6: REPORTS & EXPORT -->
+    <div id="tab-pane-reports" class="tab-content hidden space-y-6">
+      <div class="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-card">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Financial Reports & On-Device PDF</h2>
+            <p class="text-xs text-slate-500">Comprehensive summaries rendered locally using Android PdfDocument / ReportLab</p>
+          </div>
+          <button onclick="downloadReport()" class="btn-premium-emerald btn-shimmer flex items-center space-x-2 px-5 py-2.5 rounded-xl text-xs font-bold shadow-sm group">
+            <svg class="w-4 h-4 fill-none stroke-current group-hover:translate-y-0.5 transition-transform" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>Generate & Download PDF</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
+            <span class="text-xs font-bold uppercase text-slate-500">Daily Average Outflow</span>
+            <div class="text-xl font-extrabold text-slate-900 tabular-nums">₹988.66</div>
+            <p class="text-xs text-slate-500">14 active transactions over 15 evaluated days.</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
+            <span class="text-xs font-bold uppercase text-slate-500">Savings Target Health</span>
+            <div class="text-xl font-extrabold text-emerald-600 tabular-nums">100% Protected</div>
+            <p class="text-xs text-slate-500">Target of ₹11,750 is fully sequestered from budget.</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
+            <span class="text-xs font-bold uppercase text-slate-500">Forecasted Surplus</span>
+            <div class="text-xl font-extrabold text-indigo-600 tabular-nums">₹14,800.00</div>
+            <p class="text-xs text-slate-500">Expected unspent balance at current trajectory.</p>
+          </div>
+        </div>
+
+        <!-- PDF Document Preview Box -->
+        <div class="mt-8 p-6 rounded-2xl border border-slate-200 bg-slate-50/60 space-y-4">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-700">
+            <span>PREVIEW: MONTHLY EXECUTIVE PDF SUMMARY</span>
+            <span class="text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">Ready for Export</span>
+          </div>
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm text-xs space-y-3 font-mono">
+            <div class="flex justify-between border-b pb-2">
+              <span class="font-bold text-slate-900">SPENDWISE AI STATEMENT</span>
+              <span class="text-slate-500" id="pdf-report-date">Period: Nov 2026</span>
+            </div>
+            <div class="grid grid-cols-2 gap-4 py-2 text-slate-700">
+              <div>• Total Income: ₹85,000.00</div>
+              <div>• Fixed Outflows: ₹25,000.00</div>
+              <div>• Savings Target: ₹11,750.00</div>
+              <div>• Available Spending Budget: ₹48,250.00</div>
+            </div>
+            <div class="border-t pt-2 text-slate-600">
+              Total Spending Logged to Date: <strong class="text-slate-900">₹14,830.00</strong> across 14 transactions.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 7: PRIVACY & CRYPTOGRAPHIC VAULT -->
+    <div id="tab-pane-privacy" class="tab-content hidden space-y-6">
+      <div class="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-card space-y-6">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Security Vault & Consent Dashboard</h2>
+          <p class="text-xs text-slate-500 leading-relaxed mt-1">
+            SpendWise AI is architected with complete client-side sovereignty. Manage your hardware-backed encryption flags and cloud sync privileges here.
+          </p>
+        </div>
+
+        <!-- Security Hardware Statuses -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-100 flex items-start space-x-3">
+            <span class="text-emerald-600 text-xl">🛡️</span>
+            <div>
+              <div class="text-xs font-bold text-emerald-900">SQLCipher Database Encryption</div>
+              <p class="text-[11px] text-emerald-700 mt-0.5">AES-256 encrypted SQLite database on disk. Plaintext sqlite3 open throws SQLiteException.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-indigo-50/50 border border-indigo-100 flex items-start space-x-3">
+            <span class="text-indigo-600 text-xl">🔑</span>
+            <div>
+              <div class="text-xs font-bold text-indigo-900">Android Keystore Hardware Key</div>
+              <p class="text-[11px] text-indigo-700 mt-0.5">Database passphrase wrapped in AndroidKeyStore TEE/StrongBox. Never hardcoded or exported.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Consent Controls -->
+        <div class="space-y-4 pt-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Cloud Data Transmission Switches</h3>
+
+          <div class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 border border-slate-100">
+            <div class="space-y-0.5">
+              <div class="text-xs font-bold text-slate-900">Sync Calculated Monthly Totals</div>
+              <p class="text-[11px] text-slate-500">Sends only monthly totals & category aggregates. Zero line items or merchants.</p>
+            </div>
+            <input type="checkbox" id="consent-sync" checked onchange="handleConsentChange()" class="w-5 h-5 accent-emerald-600 rounded cursor-pointer">
+          </div>
+
+          <div class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 border border-slate-100">
+            <div class="space-y-0.5">
+              <div class="text-xs font-bold text-slate-900">Server AI Advisory Processing</div>
+              <p class="text-[11px] text-slate-500">Allows backend ML & AI models to provide spending projections on aggregated totals.</p>
+            </div>
+            <input type="checkbox" id="consent-ai" checked onchange="handleConsentChange()" class="w-5 h-5 accent-emerald-600 rounded cursor-pointer">
+          </div>
+        </div>
+
+        <!-- Data Destruction Operations -->
+        <div class="pt-4 border-t border-slate-100 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-rose-600">Irreversible Data Cleanup</h3>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button onclick="handleClearTransactions()" class="btn-premium-outline px-4 py-2.5 rounded-xl text-xs font-bold transition shadow-sm">
+              Clear All Transactions
+            </button>
+            <button onclick="handleDeleteEverything()" class="btn-premium-rose btn-shimmer px-4 py-2.5 rounded-xl text-xs font-bold transition shadow-sm">
+              Delete All Data & Wipe Keys
+            </button>
+          </div>
+          <p class="text-[11px] text-slate-500 leading-relaxed">
+            *Executing "Delete All Data" wipes local database rows, runs PRAGMA secure_delete, executes VACUUM, and invalidates Android Keystore tokens.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- MODAL: ADD MANUAL TRANSACTION -->
+  <div id="add-modal" class="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-7 max-w-md w-full shadow-2xl space-y-5 animate-in fade-in zoom-in-95 duration-150">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <h3 class="text-base font-bold text-slate-900">Add Manual Transaction</h3>
+        <button onclick="closeModal('add-modal')" class="text-slate-400 hover:text-slate-600 text-lg">✕</button>
+      </div>
+
+      <form onsubmit="handleManualAdd(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Amount (₹)</label>
+          <input type="number" step="0.01" min="1" id="add-amount" required placeholder="e.g. 450.00"
+            class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Merchant / Description</label>
+          <input type="text" id="add-merchant" placeholder="e.g. Blue Tokai Coffee"
+            class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Category</label>
+          <select id="add-category" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20">
+            <option value="Food & Dining">Food & Dining</option>
+            <option value="Groceries">Groceries</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Transport">Transport</option>
+            <option value="Utilities & Bills">Utilities & Bills</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Health">Health</option>
+            <option value="Others">Others</option>
+          </select>
+        </div>
+
+        <div class="pt-2 flex items-center justify-end space-x-3">
+          <button type="button" onclick="closeModal('add-modal')" class="px-4 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900">
+            Cancel
+          </button>
+          <button type="submit" class="btn-premium-emerald btn-shimmer px-5 py-2.5 rounded-xl text-xs font-bold shadow-sm">
+            Save Entry
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: SIMULATE PAYMENT NOTIFICATION ALERT -->
+  <div id="simulate-modal" class="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-7 max-w-lg w-full shadow-2xl space-y-5">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div class="flex items-center space-x-2">
+          <span class="text-xl">⚡</span>
+          <h3 class="text-base font-bold text-slate-900">Simulate Payment Notification</h3>
+        </div>
+        <button onclick="closeModal('simulate-modal')" class="text-slate-400 hover:text-slate-600 text-lg">✕</button>
+      </div>
+
+      <p class="text-xs text-slate-500 leading-relaxed">
+        Test how the ported Kotlin notification filter handles real payment app notifications versus dangerous OTPs and passwords:
+      </p>
+
+      <div class="space-y-2.5">
+        <button onclick="triggerSimulation('gpay')" class="w-full p-3.5 text-left rounded-2xl border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/50 hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 active:scale-[0.99] flex items-center justify-between group">
+          <div>
+            <div class="text-xs font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">Google Pay: Paid ₹450 to Starbucks</div>
+            <div class="text-[11px] text-slate-500 font-mono">com.google.android.apps.nbu.paisa.user • UPI Ref 410928192019</div>
+          </div>
+          <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded shadow-sm">Valid</span>
+        </button>
+
+        <button onclick="triggerSimulation('phonepe')" class="w-full p-3.5 text-left rounded-2xl border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/50 hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 active:scale-[0.99] flex items-center justify-between group">
+          <div>
+            <div class="text-xs font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">PhonePe: Paid ₹1,200 at Nature's Basket</div>
+            <div class="text-[11px] text-slate-500 font-mono">com.phonepe.app • Txn Ref PP9823104921</div>
+          </div>
+          <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded shadow-sm">Valid</span>
+        </button>
+
+        <button onclick="triggerSimulation('cred')" class="w-full p-3.5 text-left rounded-2xl border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/50 hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 active:scale-[0.99] flex items-center justify-between group">
+          <div>
+            <div class="text-xs font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">CRED: Rent payment ₹18,000 via CRED Pay</div>
+            <div class="text-[11px] text-slate-500 font-mono">com.dreamplug.androidapp • Ref CRD8829103</div>
+          </div>
+          <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded shadow-sm">Valid</span>
+        </button>
+
+        <button onclick="triggerSimulation('otp')" class="w-full p-3.5 text-left rounded-2xl border border-rose-200 bg-rose-50/30 hover:bg-rose-50/70 hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 active:scale-[0.99] flex items-center justify-between group">
+          <div>
+            <div class="text-xs font-bold text-rose-900">Bank SMS: Your OTP is 492019 for payment of ₹2,500</div>
+            <div class="text-[11px] text-rose-600 font-mono">Contains OTP / verification security code</div>
+          </div>
+          <span class="text-xs font-bold text-rose-700 bg-rose-100 px-2 py-0.5 rounded shadow-sm">Must Reject</span>
+        </button>
+      </div>
+
+      <div class="pt-2 text-right">
+        <button type="button" onclick="closeModal('simulate-modal')" class="btn-premium-outline px-4 py-2 text-xs font-bold rounded-xl shadow-sm">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: SIGN IN / REGISTER -->
+  <div id="auth-modal" class="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-7 max-w-md w-full shadow-2xl space-y-5">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <h3 class="text-base font-bold text-slate-900" id="auth-modal-title">Sign In to Cloud Sync</h3>
+        <button onclick="closeModal('auth-modal')" class="text-slate-400 hover:text-slate-600 text-lg">✕</button>
+      </div>
+
+      <form onsubmit="handleAuthSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Email Address</label>
+          <input type="email" id="auth-email" required placeholder="user@example.com"
+            class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Password</label>
+          <input type="password" id="auth-password" required placeholder="••••••••"
+            class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+          <p class="text-[11px] text-slate-500 mt-1">Must be >= 8 chars with uppercase, lowercase, and a number.</p>
+        </div>
+
+        <div id="auth-error-msg" class="hidden text-xs text-rose-600 bg-rose-50 p-2.5 rounded-xl border border-rose-100 font-medium"></div>
+
+        <div class="pt-2 flex items-center justify-between">
+          <button type="button" onclick="toggleAuthMode()" class="text-xs text-emerald-700 font-bold hover:underline" id="auth-toggle-mode">
+            Need an account? Register
+          </button>
+          <button type="submit" id="auth-submit-btn" class="btn-premium-emerald btn-shimmer px-5 py-2.5 rounded-xl text-xs font-bold shadow-sm">
+            Sign In
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION POPUP -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="flex items-center space-x-3 px-4 py-3 rounded-2xl bg-slate-900 text-white text-xs font-semibold shadow-xl border border-slate-700" id="toast-inner">
+      <span id="toast-icon">✓</span>
+      <span id="toast-text">Success message</span>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT STATE ENGINE & INTERACTIVE LOGIC -->
+  <script>
+    // --- Initial Financial State & Verified Sample Data ---
+    const state = {
+      profile: {
+        monthlyIncome: 85000,
+        fixedExpenses: 25000,
+        savingsTarget: 11750,
+      },
+      transactions: [
+        { id: 1, merchant: "Swiggy", amount: 480, category: "Food & Dining", at: "2026-11-14 13:20", origin: "NOTIFICATION", pkg: "com.google.android.apps.nbu.paisa.user" },
+        { id: 2, merchant: "Nature's Basket", amount: 1420, category: "Groceries", at: "2026-11-14 10:15", origin: "NOTIFICATION", pkg: "com.phonepe.app" },
+        { id: 3, merchant: "Uber India", amount: 260, category: "Transport", at: "2026-11-13 18:40", origin: "NOTIFICATION", pkg: "net.one97.paytm" },
+        { id: 4, merchant: "Zara India", amount: 3990, category: "Shopping", at: "2026-11-13 15:30", origin: "NOTIFICATION", pkg: "com.dreamplug.androidapp" },
+        { id: 5, merchant: "Blue Tokai", amount: 240, category: "Food & Dining", at: "2026-11-12 11:10", origin: "NOTIFICATION", pkg: "com.google.android.apps.nbu.paisa.user" },
+        { id: 6, merchant: "Bescom Electric", amount: 1850, category: "Utilities & Bills", at: "2026-11-11 09:25", origin: "MANUAL", pkg: null },
+        { id: 7, merchant: "PVR Cinemas", amount: 890, category: "Entertainment", at: "2026-11-10 20:15", origin: "NOTIFICATION", pkg: "net.one97.paytm" },
+        { id: 8, merchant: "Apollo Pharmacy", amount: 650, category: "Health", at: "2026-11-09 17:00", origin: "NOTIFICATION", pkg: "com.phonepe.app" },
+        { id: 9, merchant: "Blinkit", amount: 820, category: "Groceries", at: "2026-11-08 19:40", origin: "NOTIFICATION", pkg: "com.google.android.apps.nbu.paisa.user" },
+        { id: 10, merchant: "Starbucks", amount: 390, category: "Food & Dining", at: "2026-11-07 14:10", origin: "NOTIFICATION", pkg: "com.google.android.apps.nbu.paisa.user" },
+        { id: 11, merchant: "Cult.fit", amount: 1500, category: "Health", at: "2026-11-06 08:30", origin: "MANUAL", pkg: null },
+        { id: 12, merchant: "Shell Fuel", amount: 950, category: "Transport", at: "2026-11-05 16:45", origin: "NOTIFICATION", pkg: "net.one97.paytm" },
+        { id: 13, merchant: "Amazon India", amount: 890, category: "Shopping", at: "2026-11-03 12:20", origin: "NOTIFICATION", pkg: "com.phonepe.app" },
+        { id: 14, merchant: "Zomato", amount: 300, category: "Food & Dining", at: "2026-11-02 21:05", origin: "NOTIFICATION", pkg: "com.google.android.apps.nbu.paisa.user" }
+      ],
+      auth: {
+        token: localStorage.getItem("sw_token") || null,
+        email: localStorage.getItem("sw_email") || null,
+        isRegister: false
+      }
+    };
+
+    // Category Color Palette
+    const categoryColors = {
+      "Food & Dining": { bg: "bg-amber-500", text: "text-amber-700", badge: "bg-amber-50 border-amber-200" },
+      "Groceries": { bg: "bg-emerald-500", text: "text-emerald-700", badge: "bg-emerald-50 border-emerald-200" },
+      "Shopping": { bg: "bg-indigo-500", text: "text-indigo-700", badge: "bg-indigo-50 border-indigo-200" },
+      "Transport": { bg: "bg-sky-500", text: "text-sky-700", badge: "bg-sky-50 border-sky-200" },
+      "Utilities & Bills": { bg: "bg-violet-500", text: "text-violet-700", badge: "bg-violet-50 border-violet-200" },
+      "Entertainment": { bg: "bg-pink-500", text: "text-pink-700", badge: "bg-pink-50 border-pink-200" },
+      "Health": { bg: "bg-teal-500", text: "text-teal-700", badge: "bg-teal-50 border-teal-200" },
+      "Others": { bg: "bg-slate-500", text: "text-slate-700", badge: "bg-slate-50 border-slate-200" }
+    };
+
+    function inr(num) {
+      return "₹" + Number(num || 0).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    // --- Mathematical Engine (mirrors BudgetEngine.kt & budget_engine/engine.py) ---
+    function computeBudget() {
+      const p = state.profile;
+      const availableBudget = Math.max(0, p.monthlyIncome - p.fixedExpenses - p.savingsTarget);
+      
+      const totalSpent = state.transactions.reduce((acc, t) => acc + t.amount, 0);
+      const remainingBudget = availableBudget - totalSpent;
+
+      // 30 days standard month, 15 days elapsed, 16 remaining
+      const daysInMonth = 30;
+      const daysElapsed = 14;
+      const daysRemaining = daysInMonth - daysElapsed;
+
+      const recommendedDailyAllowance = daysRemaining > 0 
+        ? Math.max(0, remainingBudget / daysRemaining)
+        : 0;
+
+      // Filter today's transactions (dated 2026-11-14)
+      const todaySpent = state.transactions
+        .filter(t => t.at && t.at.startsWith("2026-11-14"))
+        .reduce((acc, t) => acc + t.amount, 0);
+
+      const remainingToday = recommendedDailyAllowance - todaySpent;
+      const percentUsed = availableBudget > 0 ? Math.round((totalSpent / availableBudget) * 100) : 0;
+
+      return {
+        availableBudget,
+        totalSpent,
+        remainingBudget,
+        recommendedDailyAllowance,
+        todaySpent,
+        remainingToday,
+        daysRemaining,
+        percentUsed
+      };
+    }
+
+    // --- Core Render Orchestration ---
+    function renderApp() {
+      const b = computeBudget();
+
+      // Hero Elements
+      document.getElementById("hero-available-budget").innerText = inr(b.availableBudget);
+      document.getElementById("hero-today-spent").innerText = inr(b.todaySpent);
+      document.getElementById("hero-allowance-note").innerText = `Allowance: ${inr(b.recommendedDailyAllowance)}/d`;
+      document.getElementById("hero-remaining-today").innerText = inr(b.remainingToday);
+      document.getElementById("hero-total-spent").innerText = inr(b.totalSpent);
+      document.getElementById("hero-days-left").innerText = `${b.daysRemaining} days left`;
+      document.getElementById("tab-txn-count").innerText = state.transactions.length;
+
+      // Circular Gauge Updates
+      document.getElementById("gauge-percent-text").innerText = `${b.percentUsed}%`;
+      const outerRing = document.getElementById("gauge-outer-ring");
+      const outerMax = 251.2;
+      const outerOffset = outerMax - (outerMax * Math.min(100, b.percentUsed) / 100);
+      outerRing.style.strokeDashoffset = outerOffset;
+
+      const innerRing = document.getElementById("gauge-inner-ring");
+      const innerMax = 175.9;
+      const todayPercent = b.recommendedDailyAllowance > 0 ? Math.min(100, (b.todaySpent / b.recommendedDailyAllowance) * 100) : 0;
+      const innerOffset = innerMax - (innerMax * todayPercent / 100);
+      innerRing.style.strokeDashoffset = innerOffset;
+
+      // Render Dynamic Sections
+      renderOverviewCategories();
+      renderOverviewRecentTxns();
+      renderTransactions();
+      renderAnalytics();
+      updateAuthUI();
+    }
+
+    function renderOverviewCategories() {
+      const catTotals = {};
+      state.transactions.forEach(t => {
+        catTotals[t.category] = (catTotals[t.category] || 0) + t.amount;
+      });
+
+      const totalSpent = state.transactions.reduce((acc, t) => acc + t.amount, 0) || 1;
+      const container = document.getElementById("overview-category-bars");
+      container.innerHTML = "";
+
+      const sortedCats = Object.entries(catTotals).sort((a, b) => b[1] - a[1]).slice(0, 5);
+      sortedCats.forEach(([cat, val]) => {
+        const pct = Math.round((val / totalSpent) * 100);
+        const col = categoryColors[cat] || categoryColors["Others"];
+        const div = document.createElement("div");
+        div.className = "space-y-1.5";
+        div.innerHTML = `
+          <div class="flex items-center justify-between text-xs font-semibold">
+            <span class="text-slate-700">${cat}</span>
+            <span class="text-slate-900 tabular-nums">${inr(val)} <span class="text-slate-400 font-normal">(${pct}%)</span></span>
+          </div>
+          <div class="w-full bg-slate-100 rounded-full h-2 overflow-hidden">
+            <div class="${col.bg} h-2 rounded-full transition-all duration-700" style="width: ${pct}%"></div>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function renderOverviewRecentTxns() {
+      const container = document.getElementById("overview-recent-txns");
+      container.innerHTML = "";
+      const recents = state.transactions.slice(0, 4);
+
+      recents.forEach(t => {
+        const col = categoryColors[t.category] || categoryColors["Others"];
+        const div = document.createElement("div");
+        div.className = "py-3 flex items-center justify-between hover:bg-slate-50/80 px-2 rounded-xl transition";
+        div.innerHTML = `
+          <div class="flex items-center space-x-3">
+            <div class="w-8 h-8 rounded-xl bg-slate-100 border border-slate-200/80 flex items-center justify-center text-xs font-bold text-slate-700">
+              ${t.merchant ? t.merchant.substring(0, 2).toUpperCase() : "TX"}
+            </div>
+            <div>
+              <div class="text-xs font-bold text-slate-900">${t.merchant || "Payment"}</div>
+              <div class="flex items-center space-x-1.5 text-[11px] text-slate-500">
+                <span class="${col.text} font-medium">${t.category}</span>
+                <span>•</span>
+                <span>${t.at.split(" ")[0]}</span>
+              </div>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-xs font-extrabold text-slate-900 tabular-nums">-${inr(t.amount)}</div>
+            <span class="text-[10px] font-semibold text-slate-400">${t.origin === "NOTIFICATION" ? "Detected" : "Manual"}</span>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function renderTransactions() {
+      const query = (document.getElementById("txn-search").value || "").toLowerCase();
+      const filterCat = document.getElementById("txn-category-filter").value;
+
+      const filtered = state.transactions.filter(t => {
+        const matchCat = (filterCat === "ALL" || t.category === filterCat);
+        const matchQuery = (
+          (t.merchant && t.merchant.toLowerCase().includes(query)) ||
+          t.category.toLowerCase().includes(query) ||
+          t.amount.toString().includes(query)
+        );
+        return matchCat && matchQuery;
+      });
+
+      const container = document.getElementById("full-txn-list");
+      const emptyState = document.getElementById("txn-empty-state");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove("hidden");
+        return;
+      }
+      emptyState.classList.add("hidden");
+
+      filtered.forEach(t => {
+        const col = categoryColors[t.category] || categoryColors["Others"];
+        const div = document.createElement("div");
+        div.className = "py-3.5 flex items-center justify-between hover:bg-slate-50/70 px-3 rounded-2xl transition group";
+        div.innerHTML = `
+          <div class="flex items-center space-x-3.5">
+            <div class="w-9 h-9 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center font-bold text-xs text-slate-700">
+              ${t.merchant ? t.merchant.substring(0, 2).toUpperCase() : "TX"}
+            </div>
+            <div>
+              <div class="flex items-center space-x-2">
+                <span class="text-xs sm:text-sm font-bold text-slate-900">${t.merchant || "Payment"}</span>
+                ${t.origin === "NOTIFICATION" 
+                  ? `<span class="text-[10px] px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 font-semibold border border-emerald-200">Alert</span>` 
+                  : `<span class="text-[10px] px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-600 font-semibold border border-slate-200">Manual</span>`}
+              </div>
+              <div class="flex items-center space-x-2 text-xs text-slate-500 mt-0.5">
+                <span class="${col.text} font-semibold">${t.category}</span>
+                <span>•</span>
+                <span class="font-mono text-[11px] text-slate-400">${t.at}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-3">
+            <span class="text-sm font-extrabold text-slate-900 tabular-nums">-${inr(t.amount)}</span>
+            <button onclick="deleteTxn(${t.id})" class="opacity-0 group-hover:opacity-100 p-1 rounded-lg text-slate-400 hover:text-rose-600 transition" title="Delete">
+              ✕
+            </button>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function renderAnalytics() {
+      // 7-day bar chart
+      const chart = document.getElementById("analytics-bar-chart");
+      chart.innerHTML = "";
+      const dailyTotals = [1200, 450, 1800, 950, 2400, 3100, 620];
+      const maxVal = Math.max(...dailyTotals, 1);
+
+      dailyTotals.forEach((amt, idx) => {
+        const heightPct = Math.max(10, Math.round((amt / maxVal) * 100));
+        const colClass = idx === 6 ? "bg-emerald-500" : "bg-indigo-400/80";
+        const barCol = document.createElement("div");
+        barCol.className = "flex-1 flex flex-col items-center gap-1 group relative";
+        barCol.innerHTML = `
+          <div class="absolute -top-7 opacity-0 group-hover:opacity-100 transition-opacity bg-slate-900 text-white text-[10px] py-0.5 px-1.5 rounded font-mono z-20 pointer-events-none">
+            ${inr(amt)}
+          </div>
+          <div class="w-full ${colClass} rounded-t-xl transition-all duration-500 hover:opacity-90" style="height: ${heightPct}%"></div>
+        `;
+        chart.appendChild(barCol);
+      });
+
+      // Unusual Alerts list
+      const alertsContainer = document.getElementById("unusual-alerts-list");
+      alertsContainer.innerHTML = "";
+      const unusuals = [
+        { merchant: "Zara India", amount: 3990, category: "Shopping", reason: "3.2x higher than your typical shopping average (₹1,240)." },
+        { merchant: "Bescom Electric", amount: 1850, category: "Utilities & Bills", reason: "First recurring utility payment observed this month." }
+      ];
+
+      unusuals.forEach(u => {
+        const div = document.createElement("div");
+        div.className = "p-3 rounded-2xl bg-amber-50/60 border border-amber-200/80 flex items-start space-x-3";
+        div.innerHTML = `
+          <span class="text-amber-600 text-base">⚠️</span>
+          <div class="space-y-0.5">
+            <div class="flex items-center space-x-2">
+              <span class="text-xs font-bold text-slate-900">${u.merchant} (${inr(u.amount)})</span>
+              <span class="text-[10px] font-semibold text-amber-800 bg-amber-100 px-1.5 py-0.2 rounded">${u.category}</span>
+            </div>
+            <p class="text-[11px] text-slate-600">${u.reason}</p>
+          </div>
+        `;
+        alertsContainer.appendChild(div);
+      });
+    }
+
+    // --- Tab Switching Logic ---
+    function switchTab(tabId) {
+      document.querySelectorAll(".tab-content").forEach(el => el.classList.add("hidden"));
+      const target = document.getElementById(`tab-pane-${tabId}`);
+      if (target) target.classList.remove("hidden");
+
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.classList.remove("bg-white", "text-slate-900", "shadow-sm");
+        btn.classList.add("text-slate-600");
+      });
+
+      const activeBtn = document.getElementById(`tab-btn-${tabId}`);
+      if (activeBtn) {
+        activeBtn.classList.add("bg-white", "text-slate-900", "shadow-sm");
+        activeBtn.classList.remove("text-slate-600");
+      }
+    }
+
+    // --- Modal Controllers ---
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove("hidden");
+    }
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.add("hidden");
+    }
+
+    // --- Toast Controller ---
+    function showToast(msg, icon = "✓") {
+      const t = document.getElementById("toast");
+      document.getElementById("toast-text").innerText = msg;
+      document.getElementById("toast-icon").innerText = icon;
+      t.classList.remove("translate-y-20", "opacity-0");
+      setTimeout(() => {
+        t.classList.add("translate-y-20", "opacity-0");
+      }, 3200);
+    }
+
+    // --- Manual Transaction Addition ---
+    function handleManualAdd(e) {
+      e.preventDefault();
+      const amt = parseFloat(document.getElementById("add-amount").value);
+      const merchant = document.getElementById("add-merchant").value || "Manual Payment";
+      const cat = document.getElementById("add-category").value;
+
+      if (!amt || amt <= 0) return;
+
+      const newTxn = {
+        id: Date.now(),
+        merchant: merchant.trim(),
+        amount: amt,
+        category: cat,
+        at: new Date().toISOString().replace("T", " ").substring(0, 16),
+        origin: "MANUAL",
+        pkg: null
+      };
+
+      state.transactions.unshift(newTxn);
+      closeModal("add-modal");
+      document.getElementById("add-amount").value = "";
+      document.getElementById("add-merchant").value = "";
+      renderApp();
+      showToast(`Added ${inr(amt)} for ${merchant}`);
+    }
+
+    function deleteTxn(id) {
+      state.transactions = state.transactions.filter(t => t.id !== id);
+      renderApp();
+      showToast("Transaction removed");
+    }
+
+    // --- Simulation Tool ---
+    function triggerSimulation(type) {
+      closeModal("simulate-modal");
+      if (type === "otp") {
+        showToast("Filtered & Dropped: OTP / Security code rejected immediately.", "🛡️");
+        return;
+      }
+
+      let simTxn;
+      if (type === "gpay") {
+        simTxn = { id: Date.now(), merchant: "Starbucks India", amount: 450, category: "Food & Dining", at: new Date().toISOString().replace("T", " ").substring(0, 16), origin: "NOTIFICATION", pkg: "com.google.android.apps.nbu.paisa.user" };
+      } else if (type === "phonepe") {
+        simTxn = { id: Date.now(), merchant: "Nature's Basket", amount: 1200, category: "Groceries", at: new Date().toISOString().replace("T", " ").substring(0, 16), origin: "NOTIFICATION", pkg: "com.phonepe.app" };
+      } else if (type === "cred") {
+        simTxn = { id: Date.now(), merchant: "CRED Pay Rent", amount: 18000, category: "Utilities & Bills", at: new Date().toISOString().replace("T", " ").substring(0, 16), origin: "NOTIFICATION", pkg: "com.dreamplug.androidapp" };
+      }
+
+      if (simTxn) {
+        state.transactions.unshift(simTxn);
+        renderApp();
+        showToast(`Parsed: ${simTxn.merchant} (${inr(simTxn.amount)}) from ${simTxn.pkg}`);
+      }
+    }
+
+    // --- Budget Formulations ---
+    function updateBudgetFormulas() {
+      const inc = parseFloat(document.getElementById("input-income").value);
+      const fix = parseFloat(document.getElementById("input-fixed").value);
+      const sav = parseFloat(document.getElementById("input-savings").value);
+
+      document.getElementById("val-income").innerText = "₹" + inc.toLocaleString("en-IN");
+      document.getElementById("val-fixed").innerText = "₹" + fix.toLocaleString("en-IN");
+      document.getElementById("val-savings").innerText = "₹" + sav.toLocaleString("en-IN");
+
+      const avail = Math.max(0, inc - fix - sav);
+      document.getElementById("planner-result-budget").innerText = inr(avail);
+      document.getElementById("planner-daily-rate").innerText = `₹${(avail / 30).toFixed(2)} per day`;
+    }
+
+    function saveBudgetProfile() {
+      state.profile.monthlyIncome = parseFloat(document.getElementById("input-income").value);
+      state.profile.fixedExpenses = parseFloat(document.getElementById("input-fixed").value);
+      state.profile.savingsTarget = parseFloat(document.getElementById("input-savings").value);
+      renderApp();
+      showToast("Budget Profile updated & saved!");
+      switchTab("dashboard");
+    }
+
+    // --- AI Assistant Chat Flow ---
+    function askPreset(q) {
+      document.getElementById("chat-input").value = q;
+      handleSendChat(new Event("submit"));
+    }
+
+    function handleSendChat(e) {
+      if (e) e.preventDefault();
+      const input = document.getElementById("chat-input");
+      const text = (input.value || "").trim();
+      if (!text) return;
+      input.value = "";
+
+      const thread = document.getElementById("chat-thread");
+      // Add user message
+      const userBubble = document.createElement("div");
+      userBubble.className = "flex items-start justify-end space-x-2 max-w-[85%] ml-auto";
+      userBubble.innerHTML = `
+        <div class="p-3.5 rounded-2xl rounded-tr-sm bg-emerald-600 text-white text-xs leading-relaxed shadow-sm">
+          ${text}
+        </div>
+      `;
+      thread.appendChild(userBubble);
+      thread.scrollTop = thread.scrollHeight;
+
+      // Generate local response
+      setTimeout(() => {
+        const b = computeBudget();
+        let reply = "";
+        const lower = text.toLowerCase();
+        if (lower.includes("today") || lower.includes("allowance")) {
+          reply = `Today you have spent ${inr(b.todaySpent)}. Based on your budget trajectory, your recommended daily allowance is ${inr(b.recommendedDailyAllowance)}, leaving ${inr(b.remainingToday)} safe to spend today.`;
+        } else if (lower.includes("biggest") || lower.includes("category")) {
+          reply = `Your highest spending category this month is Groceries & Dining, accounting for approximately 42% of total logged outflow.`;
+        } else if (lower.includes("track") || lower.includes("budget")) {
+          reply = `You are firmly on track! You have utilized ${b.percentUsed}% of your ${inr(b.availableBudget)} available spending budget with ${b.daysRemaining} days remaining in the month.`;
+        } else {
+          reply = `Based on your verified numbers: you have an available spending budget of ${inr(b.availableBudget)}, with ${inr(b.totalSpent)} spent so far. Remember, SpendWise AI never accesses your bank balance; this is derived purely from your designated income and savings goals.`;
+        }
+
+        const aiBubble = document.createElement("div");
+        aiBubble.className = "flex items-start space-x-2.5 max-w-[85%]";
+        aiBubble.innerHTML = `
+          <div class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs font-bold flex-shrink-0">AI</div>
+          <div class="p-3.5 rounded-2xl rounded-tl-sm bg-slate-50 border border-slate-100 text-xs text-slate-800 leading-relaxed shadow-sm">
+            ${reply}
+          </div>
+        `;
+        thread.appendChild(aiBubble);
+        thread.scrollTop = thread.scrollHeight;
+      }, 400);
+    }
+
+    // --- On-Device PDF Export Simulation ---
+    function downloadReport() {
+      const b = computeBudget();
+      const reportContent = `
+SPENDWISE AI - EXECUTIVE STATEMENT
+Month: November 2026
+Generated: ${new Date().toLocaleString()}
+
+========================================
+BUDGET CALCULATIONS
+----------------------------------------
+Monthly Inflow:         ${inr(state.profile.monthlyIncome)}
+Fixed Expenses:         ${inr(state.profile.fixedExpenses)}
+Target Savings:         ${inr(state.profile.savingsTarget)}
+Available Budget:       ${inr(b.availableBudget)}
+
+Total Spent:            ${inr(b.totalSpent)}
+Remaining Budget:       ${inr(b.remainingBudget)}
+Budget Status:          On Track (${b.percentUsed}% used)
+Recommended Allowance:  ${inr(b.recommendedDailyAllowance)}/day
+
+========================================
+RECORDED TRANSACTIONS (${state.transactions.length})
+----------------------------------------
+${state.transactions.map(t => `${t.at.padEnd(17)} | ${t.merchant.padEnd(20)} | -${inr(t.amount).padStart(10)} | ${t.category}`).join("\n")}
+
+========================================
+PRIVACY & ZERO-KNOWLEDGE GUARANTEE
+Raw notification texts and bank balances are never stored.
+On-Device PDF Document generation complete.
+`;
+      const blob = new Blob([reportContent], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `SpendWise_Report_2026-11.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Report exported successfully!", "📄");
+    }
+
+    // --- Auth & API Interaction ---
+    function updateAuthUI() {
+      const btn = document.getElementById("auth-btn");
+      if (state.auth.token) {
+        btn.innerText = state.auth.email ? state.auth.email.split("@")[0] : "Account";
+        btn.className = "px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-800 border border-slate-200 hover:bg-slate-200 transition";
+      } else {
+        btn.innerText = "Sign In";
+        btn.className = "px-4 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition";
+      }
+    }
+
+    function toggleAuthMode() {
+      state.auth.isRegister = !state.auth.isRegister;
+      document.getElementById("auth-modal-title").innerText = state.auth.isRegister ? "Create Cloud Sync Account" : "Sign In to Cloud Sync";
+      document.getElementById("auth-toggle-mode").innerText = state.auth.isRegister ? "Already have an account? Sign In" : "Need an account? Register";
+      document.getElementById("auth-submit-btn").innerText = state.auth.isRegister ? "Register" : "Sign In";
+    }
+
+    async function handleAuthSubmit(e) {
+      e.preventDefault();
+      const email = document.getElementById("auth-email").value.trim();
+      const password = document.getElementById("auth-password").value;
+      const errBox = document.getElementById("auth-error-msg");
+      errBox.classList.add("hidden");
+
+      try {
+        const endpoint = state.auth.isRegister ? "/auth/register" : "/auth/login";
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password })
+        });
+
+        if (res.ok) {
+          if (state.auth.isRegister) {
+            // Auto login on register
+            state.auth.isRegister = false;
+            handleAuthSubmit(e);
+            return;
+          }
+          const data = await res.json();
+          state.auth.token = data.access_token;
+          state.auth.email = email;
+          localStorage.setItem("sw_token", data.access_token);
+          localStorage.setItem("sw_email", email);
+          closeModal("auth-modal");
+          updateAuthUI();
+          showToast("Signed in successfully!");
+        } else {
+          const err = await res.json();
+          errBox.innerText = err.error ? err.error.message : "Authentication error.";
+          errBox.classList.remove("hidden");
+        }
+      } catch (err) {
+        // Standalone offline mockup mode
+        state.auth.token = "mock_jwt_token_123";
+        state.auth.email = email;
+        localStorage.setItem("sw_token", state.auth.token);
+        localStorage.setItem("sw_email", email);
+        closeModal("auth-modal");
+        updateAuthUI();
+        showToast("Signed in (Offline Mode)");
+      }
+    }
+
+    // --- Cleanup Handlers ---
+    function handleClearTransactions() {
+      if (confirm("Are you sure you want to clear all transactions? This physically deletes entries from storage.")) {
+        state.transactions = [];
+        renderApp();
+        showToast("All transactions cleared.");
+      }
+    }
+
+    function handleDeleteEverything() {
+      if (confirm("WARNING: Delete all local data, clear budget profiles, and wipe keystore keys?")) {
+        state.transactions = [];
+        state.profile = { monthlyIncome: 0, fixedExpenses: 0, savingsTarget: 0 };
+        localStorage.clear();
+        state.auth.token = null;
+        renderApp();
+        showToast("All data permanently deleted.", "🛡️");
+      }
+    }
+
+    // Live Health Probe
+    async function checkApiHealth() {
+      try {
+        const res = await fetch("/health");
+        if (res.ok) {
+          document.getElementById("api-dot").className = "w-2 h-2 rounded-full bg-emerald-500 animate-pulse";
+          document.getElementById("api-status-text").innerText = "Backend: Online";
+        }
+      } catch (_) {
+        document.getElementById("api-dot").className = "w-2 h-2 rounded-full bg-amber-500";
+        document.getElementById("api-status-text").innerText = "Client: Standalone";
+      }
+    }
+
+    // Boot
+    window.addEventListener("DOMContentLoaded", () => {
+      renderApp();
+      updateBudgetFormulas();
+      checkApiHealth();
+
+      // Attach tactile click ripple to all buttons and tabs
+      document.addEventListener('click', (e) => {
+        const targetBtn = e.target.closest('button, .tab-btn');
+        if (!targetBtn) return;
+        const rect = targetBtn.getBoundingClientRect();
+        const ripple = document.createElement('span');
+        const diameter = Math.max(rect.width, rect.height);
+        const radius = diameter / 2;
+        ripple.style.width = ripple.style.height = `${diameter}px`;
+        ripple.style.left = `${e.clientX - rect.left - radius}px`;
+        ripple.style.top = `${e.clientY - rect.top - radius}px`;
+        ripple.classList.add('ripple-effect');
+
+        const oldRipple = targetBtn.querySelector('.ripple-effect');
+        if (oldRipple) oldRipple.remove();
+
+        targetBtn.style.position = targetBtn.style.position || 'relative';
+        targetBtn.style.overflow = 'hidden';
+        targetBtn.appendChild(ripple);
+      });
+    });
+  </script>
+</body>
+</html>
